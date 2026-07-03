@@ -1,0 +1,533 @@
+{
+  "_comment": "ملف بيانات مرض إنفلونزا الطيور - من أخطر الأمراض الفيروسية",
+  "_usage": "يتم استدعاء هذا الملف عبر المعرّف من ملفات الأعراض",
+  "id": "avian_influenza",
+  "name": "إنفلونزا الطيور",
+  "section": "respiratory",
+  "description": "إنفلونزا الطيور مرض فيروسي شديد العدوى يصيب الدواجن ويؤثر بشكل رئيسي على الجهاز التنفسي، ويمكن أن يمتد تأثيره إلى الجهاز الهضمي والعصبي. يتميز بارتفاع معدل النفوق وسرعة الانتشار، خاصة في العترات عالية الضراوة.\n\nيوجد نوعان رئيسيان:\n• عترات عالية الضراوة: قد تسبب نفوقا مرتفعا جدا وقد يصل إلى معظم القطيع.\n• عترات منخفضة الضراوة: أعراضها أخف غالبا، لكنها قد تضعف القطيع أو تختلط بعدوى أخرى، وبعضها قد يتحور.\n\nيمثل خطرا على صحة الإنسان في بعض السلالات، لذلك التعامل معه يحتاج أمن حيوي صارم ومنع حركة الطيور عند الاشتباه.",
+  "anatomical_description": [
+    {
+      "title": "القصبة الهوائية",
+      "findings": [
+        "احتقان شديد في الغشاء المخاطي",
+        "وجود نزيف نقطي أو منتشر",
+        "إفرازات مخاطية أو مختلطة بالدم داخل التجويف",
+        "التهاب مع زيادة سمك الجدار"
+      ]
+    },
+    {
+      "title": "الرئتين",
+      "findings": [
+        "احتقان شديد وتغير اللون إلى الأحمر الداكن",
+        "وذمة داخل نسيج الرئة",
+        "نزيف منتشر",
+        "قد يحدث التهاب رئوي حاد"
+      ]
+    },
+    {
+      "title": "الأكياس الهوائية",
+      "findings": [
+        "تعكر الأكياس الهوائية",
+        "وجود إفرازات مخاطية أو ليفية",
+        "زيادة سمك الجدار",
+        "التهاب واضح خاصة مع العدوى الثانوية"
+      ]
+    },
+    {
+      "title": "الرأس والعرف والدلايات",
+      "findings": [
+        "تورم شديد في الرأس والعرف والدلايات",
+        "زرقة واضحة",
+        "تغير اللون إلى الأزرق أو الأسود",
+        "قد يحدث تلف في الأنسجة في الحالات الشديدة"
+      ]
+    },
+    {
+      "title": "الأرجل والسيقان",
+      "findings": [
+        "نزيف تحت الجلد",
+        "ظهور كدمات",
+        "تورم واضح",
+        "تغير اللون إلى الأحمر الداكن أو المزرق"
+      ]
+    },
+    {
+      "title": "الكبد",
+      "findings": [
+        "تضخم واحتقان شديد",
+        "نزيف منتشر على السطح",
+        "وجود مناطق تالفة في النسيج",
+        "القوام هش وسهل التمزق"
+      ]
+    },
+    {
+      "title": "الطحال",
+      "findings": [
+        "تضخم الطحال",
+        "احتقان شديد",
+        "مظهر مبقع",
+        "قد يحدث تلف في بعض الأجزاء"
+      ]
+    },
+    {
+      "title": "القلب",
+      "findings": [
+        "نزيف على عضلة القلب",
+        "التهاب غشاء القلب",
+        "وجود سوائل داخل الكيس التاموري",
+        "احتقان في الأوعية الدموية"
+      ]
+    },
+    {
+      "title": "الأعضاء الداخلية",
+      "findings": [
+        "نزيف نقطي منتشر في عدة أعضاء",
+        "تورم في الأنسجة",
+        "تلف في الخلايا",
+        "إصابة معظم أعضاء الجسم لأن المرض عام"
+      ]
+    },
+    {
+      "title": "الجهاز العصبي",
+      "findings": [
+        "احتقان في المخ",
+        "نزيف خفيف",
+        "تورم في الأنسجة العصبية",
+        "مرتبط بأعراض عصبية مثل التواء الرقبة"
+      ]
+    },
+    {
+      "title": "الجهاز التناسلي",
+      "findings": [
+        "التهاب قناة البيض",
+        "وجود إفرازات داخل القناة",
+        "ضمور المبيض",
+        "تمزق البويضات ووجود صفار في التجويف البطني"
+      ]
+    },
+    {
+      "title": "الكلى",
+      "findings": [
+        "تضخم الكلى",
+        "ترسب مواد بيضاء داخل الكلى",
+        "فشل كلوي في الحالات الشديدة",
+        "احتقان ونزيف"
+      ]
+    },
+    {
+      "title": "الحالات فوق الحادة",
+      "findings": [
+        "نفوق مفاجئ بدون أعراض واضحة",
+        "قد لا تظهر أي تغييرات تشريحية",
+        "موت سريع خلال وقت قصير"
+      ]
+    }
+  ],
+  "complications": [
+    {
+      "title": "العدوى الثانوية",
+      "findings": [
+        "زيادة شدة العدوى البكتيرية مثل الإي كولاي",
+        "الاشتراك مع فيروسات أخرى مثل النيوكاسل والالتهاب الشعبي المعدي",
+        "تدهور الحالة العامة",
+        "زيادة معدل النفوق"
+      ]
+    },
+    {
+      "title": "فشل الأجهزة الحيوية",
+      "findings": [
+        "فشل في التنفس",
+        "فشل كلوي",
+        "تلف في الكبد",
+        "اضطراب في الدورة الدموية"
+      ]
+    },
+    {
+      "title": "مضاعفات عصبية",
+      "findings": [
+        "التواء الرقبة",
+        "شلل جزئي أو كامل",
+        "عدم الاتزان",
+        "ارتخاء الأجنحة"
+      ]
+    },
+    {
+      "title": "مضاعفات تناسلية",
+      "findings": [
+        "انخفاض إنتاج البيض",
+        "تشوه البيض",
+        "انخفاض الخصوبة",
+        "انخفاض نسبة الفقس"
+      ]
+    },
+    {
+      "title": "النفوق الحاد",
+      "findings": [
+        "معدل نفوق مرتفع جدًا خاصة في العترات الشديدة",
+        "نفوق سريع خلال أيام قليلة",
+        "خسائر كبيرة في القطيع"
+      ]
+    },
+    {
+      "title": "الخسائر الاقتصادية",
+      "findings": [
+        "خسائر بسبب النفوق",
+        "انخفاض الإنتاج",
+        "تكاليف العلاج والتطهير",
+        "إعدام الطيور المصابة"
+      ]
+    }
+  ],
+  "symptoms": [
+    "صعوبة شديدة في التنفس مع أصوات صفير",
+    "سعال وعطس متكرر",
+    "إفرازات أنفية وعينية مائية أو دموية",
+    "انتفاخ الرأس والوجه والعُرف والدلايات",
+    "زرقة في العُرف والدلايات والأرجل",
+    "إسهال أخضر مائي",
+    "انخفاض حاد في إنتاج البيض أو توقفه",
+    "تشنجات عصبية في بعض الحالات",
+    "نفوق مفاجئ ومرتفع"
+  ],
+  "causes": [
+    "فيروس إنفلونزا الطيور",
+    "ينتمي إلى عائلة فيروسات الإنفلونزا",
+    "فيروس مغلف يحتوي على مادة وراثية ريبية",
+    "الجينوم مكوّن من 8 أجزاء",
+    "يصيب أنواع متعددة من الطيور وقد يصيب الإنسان",
+    "يوجد نوعان رئيسيان: منخفض الضراوة وعالي الضراوة",
+    "العترات منخفضة الضراوة",
+    "تسبب أعراض خفيفة غالبًا",
+    "تؤثر أساسًا على الجهاز التنفسي",
+    "معدل النفوق منخفض إلى متوسط",
+    "قد تتحول إلى صورة شديدة في بعض الحالات",
+    "قد تشمل أنماطا متعددة حسب العترة والمنطقة",
+    "العترات عالية الضراوة",
+    "ترتبط غالبا ببعض عترات إتش 5 وإتش 7",
+    "تسبب مرض شديد وسريع الانتشار",
+    "تصيب معظم أجهزة الجسم",
+    "معدل النفوق مرتفع جدًا وقد يصل إلى 100%",
+    "تؤدي إلى نفوق سريع خلال أيام",
+    "في مصر والمنطقة قد تظهر عترات مثل إتش 5 إن 1 أو إتش 5 إن 8 أو إتش 9 إن 2 حسب الموسم ونتائج الرصد",
+    "ظهور عترات جديدة أو تغير العترات وارد بسبب التطور المستمر للفيروس",
+    "العترات الأقل ضراوة مثل إتش 9 إن 2 قد تفتح الباب لعدوى ثانوية وتدهور الأداء"
+  ],
+  "prevention": [
+    "منع دخول الطيور البرية إلى العنابر ومصادر المياه والعلف",
+    "منع دخول الزوار والمعدات غير المطهرة إلى المزرعة",
+    "تطهير الأحذية والملابس والأقفاص ووسائل النقل قبل الدخول",
+    "عزل المزارع المصابة والإبلاغ السريع عند الاشتباه في ارتفاع النفوق أو ظهور أعراض غير معتادة",
+    "في المناطق التي تعتمد التحصين الرسمي: يستخدم لقاح إتش 5 أو إتش 9 مناسب للعترة المحلية حسب البرنامج المعتمد",
+    "التخلص الآمن من النافق وعدم نقله بين المزارع",
+    "منع بيع الطيور أو نقلها أثناء الاشتباه حتى تتضح الحالة"
+  ],
+  "treatment": "إنفلونزا الطيور مرض خطر وسريع الانتشار. لا يوجد علاج مضاد للفيروسات معتمد أو موصى به للدواجن. في العترات عالية الضراوة تكون الأولوية للعزل، الإبلاغ، منع الحركة، والتخلص الصحي حسب قواعد السيطرة الرسمية. في العترات منخفضة الضراوة يمكن تقديم دعم عام للطيور والسيطرة على العدوى الثانوية فقط.",
+  "treatment_steps": [
+    "عزل العنبر أو المزرعة المصابة فورا ومنع حركة الطيور والمعدات",
+    "التخلص الآمن من النافق وتقليل التعامل المباشر مع الطيور",
+    "تطهير المداخل والمعدات ووسائل النقل",
+    "تقديم إلكتروليتات وفيتامينات لتحسين استهلاك الماء وتقليل الإجهاد في الحالات منخفضة الضراوة",
+    "استخدام مضاد بكتيري فقط عند ظهور عدوى ثانوية واضحة وفي الحالات التي يسمح فيها بالتعامل العلاجي",
+    "مراجعة برنامج الأمن الحيوي والتحصين بعد انتهاء الأزمة"
+  ],
+  "medications": [
+    {
+      "name": "لا يوجد مضاد فيروسي معتمد للدواجن",
+      "active_ingredient": "لا يوجد",
+      "route": "لا يوجد",
+      "dosage": "لا يوجد",
+      "duration": "لا يوجد",
+      "notes": "المضادات الفيروسية البشرية ليست برنامج علاج للدواجن ولا تستخدم كحل للقطيع"
+    },
+    {
+      "name": "إلكتروليتات وأملاح تعويضية",
+      "active_ingredient": "صوديوم + بوتاسيوم + بيكربونات أو سترات + جلوكوز",
+      "route": "في ماء الشرب",
+      "dosage": "1 جم/لتر ماء أو حسب تركيز المنتج",
+      "duration": "3 - 5 أيام",
+      "notes": "دعم عام في الحالات منخفضة الضراوة أو أثناء الإجهاد، ولا يعالج الفيروس"
+    },
+    {
+      "name": "فيتامينات ومضادات أكسدة",
+      "active_ingredient": "فيتامين أ + د3 + هـ + ج",
+      "route": "في ماء الشرب",
+      "dosage": "1 مل/لتر ماء أو حسب تركيز المنتج",
+      "duration": "3 - 5 أيام",
+      "notes": "دعم للحالة العامة فقط وليس علاجا للفيروس"
+    },
+    {
+      "name": "دوكسيسيكلين للعدوى الثانوية",
+      "active_ingredient": "دوكسيسيكلين",
+      "route": "في ماء الشرب",
+      "dosage": "10 - 20 مجم مادة فعالة/كجم وزن حي يوميا أو حسب تركيز المنتج",
+      "duration": "3 - 5 أيام",
+      "notes": "للعدوى البكتيرية الثانوية فقط في الحالات منخفضة الضراوة، مع الالتزام بفترة السحب"
+    },
+    {
+      "name": "أموكسيسيلين للعدوى الثانوية",
+      "active_ingredient": "أموكسيسيلين",
+      "route": "في ماء الشرب",
+      "dosage": "10 - 20 مجم مادة فعالة/كجم وزن حي يوميا أو حسب تركيز المنتج",
+      "duration": "3 - 5 أيام",
+      "notes": "بديل للعدوى البكتيرية الثانوية فقط، وليس علاجا لإنفلونزا الطيور نفسها"
+    },
+    {
+      "name": "تحصين إنفلونزا الطيور عند اعتماده رسميا",
+      "active_ingredient": "لقاح إتش 5 أو إتش 9 مطابق للعترة المحلية أو معتمد للمنطقة",
+      "route": "حقن عضلي أو تحت الجلد حسب نوع اللقاح",
+      "dosage": "غالبا 0.3 - 0.5 مل/طائر حسب كتالوج اللقاح",
+      "duration": "يحدد ضمن البرنامج الرسمي للمنطقة ونوع القطيع",
+      "notes": "التحصين لا يغني عن الأمن الحيوي والمراقبة، ويستخدم فقط ضمن سياسة بيطرية واضحة"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/1.jpg",
+      "label": "زرقة وتورم شديد في العرف والدلايات مع احتقان واضح"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/2.jpg",
+      "label": "نزيف وتلون أرجواني في الأرجل مع احتقان الأوعية الدموية"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/3.jpg",
+      "label": "تورم واضح في الرأس والوجه نتيجة تجمع السوائل بالأنسجة"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/4.jpg",
+      "label": "انخفاض ملحوظ في إنتاج البيض مع ضعف الحالة العامة"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/5.jpg",
+      "label": "بيض بقشرة ضعيفة ومشوهة مع تغير في الشكل الخارجي"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/6.jpg",
+      "label": "بيض بدون قشرة أو بقشرة رقيقة وسهلة الكسر"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/7.jpg",
+      "label": "اختلاف واضح في أحجام البيض مع عدم انتظام الشكل"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/8.jpg",
+      "label": "قشرة بيض خشنة مع ترسبات غير طبيعية على السطح"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/9.jpg",
+      "label": "تشققات وضعف واضح في قشرة البيض وسهولة الكسر"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/10.jpg",
+      "label": "بيض صغير الحجم مع تغير اللون وضعف التكوين"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/11.jpg",
+      "label": "نزيف في الأنسجة الداخلية مع احتقان شديد بالأعضاء"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/12.jpg",
+      "label": "احتقان الرئتين مع امتلاء الأوعية الدموية بالدم"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/13.jpg",
+      "label": "نزيف نقطي على جدار القصبة الهوائية مع التهاب"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/14.jpg",
+      "label": "إفرازات مخاطية داخل القصبة الهوائية مع احتقان واضح"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/15.jpg",
+      "label": "احتقان الأمعاء مع وجود نزيف بسيط في الجدار"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/16.jpg",
+      "label": "تجمع سوائل والتهابات في الأكياس الهوائية بشكل ملحوظ"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/17.jpg",
+      "label": "التواء الأمعاء مع احتقان وتغير لون الأنسجة الداخلية"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/18.jpg",
+      "label": "إفرازات ليفية على الأعضاء الداخلية مع التصاقات واضحة"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/19.jpg",
+      "label": "تضخم القلب مع احتقان شديد وتغير لون العضلة"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/20.jpg",
+      "label": "نزيف داخلي منتشر مع تلف واضح في الأعضاء الحيوية"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/21.jpg",
+      "label": "تضخم شديد في الأمعاء مع امتلاء غازي واضح"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/22.jpg",
+      "label": "نزيف نقطي منتشر على جدار الأمعاء مع التهاب"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/23.jpg",
+      "label": "بؤر نخرية صفراء في الأمعاء مع التهاب شديد"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/24.jpg",
+      "label": "ترسبات دهنية صفراء مع بؤر التهابية في التجويف"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/25.jpg",
+      "label": "إفرازات ليفية صفراء تغطي الأعضاء الداخلية بشكل واضح"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/26.jpg",
+      "label": "احتقان شديد ونزيف داخلي مع تلف الأنسجة"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/27.jpg",
+      "label": "إفرازات قيحية صفراء مع التهاب الأعضاء الداخلية"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/28.jpg",
+      "label": "نزيف تحت الجلد مع تغير لون الأنسجة المحيطة"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/29.jpg",
+      "label": "خمول شديد وانخفاض النشاط مع وقوف غير طبيعي"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/30.jpg",
+      "label": "طائر راقد مع فقدان التوازن وضعف عام واضح"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/31.jpg",
+      "label": "تورم حول العين مع نزيف وتغير لون الجلد"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/32.jpg",
+      "label": "زرقة شديدة في العرف والدلايات مع احتقان واضح"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/33.jpg",
+      "label": "تورم الرأس مع ازرقاق واضح في الدلايات"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/34.jpg",
+      "label": "زرقة شديدة في العرف مع نخر في الأنسجة"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/35.jpg",
+      "label": "نزيف في الأرجل مع احتقان وتغير لون الجلد"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/36.jpg",
+      "label": "تورم في الأرجل مع بقع نزفية واضحة"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/37.jpg",
+      "label": "صورة غير واضحة أو فارغة لا تحتوي على آفة"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/38.jpg",
+      "label": "نزيف شديد في الأعضاء الداخلية مع إفرازات صفراء"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/39.jpg",
+      "label": "نزيف منتشر مع احتقان شديد في الأنسجة الداخلية"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/40.jpg",
+      "label": "محتويات أمعاء صفراء مع التهاب ونزيف شديد"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/41.jpg",
+      "label": "نزيف داخل الأمعاء مع إفرازات مخاطية بيضاء"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/42.jpg",
+      "label": "احتقان الأمعاء مع نزيف نقطي منتشر على الجدار"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/43.jpg",
+      "label": "احتقان شديد في الرئتين مع تصلب الفصوص"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/44.jpg",
+      "label": "أكياس هوائية بها بؤر نخرية وترسبات صفراء"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/45.jpg",
+      "label": "نزيف داخلي شديد مع احتقان الأعضاء الحيوية"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/46.jpg",
+      "label": "التهاب تامور القلب مع ترسبات ليفية صفراء"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/47.jpg",
+      "label": "انتفاخ البطن مع نزيف واضح في الأعضاء"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/48.jpg",
+      "label": "احتقان الأمعاء مع تضخم الطحال وتغير اللون"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/49.jpg",
+      "label": "نزيف ممتد داخل الأمعاء مع تمزق الأنسجة"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/50.jpg",
+      "label": "تضخم الطحال مع احتقان دموي شديد"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/51.jpg",
+      "label": "نزيف خطي في الأمعاء مع التهاب حاد"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/52.jpg",
+      "label": "احتقان شديد في التجويف البطني مع نزيف"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/53.jpg",
+      "label": "التهاب بريتوني مع إفرازات صفراء ليفية كثيفة"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/54.jpg",
+      "label": "نزيف شديد بالأعضاء الداخلية مع تغير لون واضح"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/55.jpg",
+      "label": "خمول الطائر مع فقدان الريش وتأخر النمو"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/56.jpg",
+      "label": "تشوه في منقار الكتكوت مع ضعف عام"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/57.jpg",
+      "label": "تورم حول العين مع احمرار والتهاب واضح"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/58.jpg",
+      "label": "إفرازات عينية مع عتامة القرنية وتورم الوجه"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/59.jpg",
+      "label": "تورم الوجه مع صعوبة التنفس وانخفاض النشاط"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/avian_influenza/60.jpg",
+      "label": "طائر خامل جالس مع ضعف عام وفقدان شهية"
+    }
+  ],
+  "severity": "شديد جداً",
+  "contagious": true,
+  "mortality_rate": "قد تصل إلى 100% في العترات عالية الضراوة",
+  "incubation_period": "3 - 7 أيام",
+  "infection_age": "جميع الأعمار",
+  "economic_impact": "كارثي - نفوق مرتفع، توقف الإنتاج، إعدام القطعان، قيود تجارية",
+  "treatment_cost": "مرتفع جداً - إجراءات السيطرة والإعدام أكثر من العلاج",
+  "recovery_time": "غالباً نفوق أو التخلص من القطيع"
+}

@@ -1,0 +1,7 @@
+{
+    "CodeGPT.apiKey": "OpenAI",
+    "editor.wordWrap": "on",
+    "[json]": {
+        "editor.wordWrap": "on"
+    }
+}

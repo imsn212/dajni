@@ -1,0 +1,178 @@
+{
+  "id": "brain",
+  "label": "المخ / الدماغ",
+  "description": "المخ والجهاز العصبي مسؤولان عن التوازن والحركة والسلوك، وأعراضهما تظهر كترنح أو شلل أو التواء رقبة أو رعشة أو نفوق عصبي.",
+  "normal_images": [
+    {
+      "id": "brain_normal",
+      "label": "مخ طبيعي",
+      "path": "assets/images/head/brain/normal_brain.jpg"
+    }
+  ],
+  "diseases": [
+    {
+      "id": "avian_encephalomyelitis_brain",
+      "disease_id": "avian_encephalomyelitis",
+      "part_id": "brain",
+      "section": "nervous",
+      "label": "التهاب الدماغ والنخاع",
+      "name": "التهاب الدماغ والنخاع الوبائي",
+      "quick_view": {
+        "quick_treatment": "لا يوجد علاج نوعي؛ رعاية داعمة وإلكتروليتات وفيتامينات ب، والوقاية بتحصين الأمهات أو البياض قبل الإنتاج.",
+        "short_description": "مرض فيروسي يصيب الكتاكيت الصغيرة غالبا، ويسبب رعشة وترنح وضعف حركة وقد يظهر عمى أو إعتام في العين.",
+        "main_symptoms": [
+          "رعشة في الرأس والرقبة",
+          "ترنح وعدم توازن",
+          "شلل أو ضعف في الأرجل",
+          "إعتام عدسة أو ضعف رؤية في بعض الحالات"
+        ],
+        "key_action": "دعم الكتاكيت الضعيفة وتقليل الإجهاد، ومراجعة برنامج تحصين الأمهات للدفعات التالية.",
+        "severity": "متوسط إلى شديد",
+        "contagious": true,
+        "incubation_period": "7 - 14 يوم"
+      },
+      "images": [
+        {
+          "path": "assets/images/head/brain/avian_encephalomyelitis/avian_encephalomyelitis.jpg",
+          "label": "التهاب الدماغ والنخاع - كتكوت بأعراض عصبية"
+        },
+        {
+          "path": "assets/images/head/brain/avian_encephalomyelitis/avian_encephalomyelitis_2.jpg",
+          "label": "التهاب الدماغ والنخاع - ترنح وضعف حركة"
+        }
+      ]
+    },
+    {
+      "id": "vitamin_e_deficiency_brain",
+      "disease_id": "vitamin_e_deficiency",
+      "part_id": "brain",
+      "section": "nutritional_metabolic",
+      "label": "نقص فيتامين هـ والسيلينيوم",
+      "name": "نقص فيتامين هـ وتأثيره على المخ",
+      "quick_view": {
+        "quick_treatment": "فيتامين هـ مع سيلينيوم حسب المنتج + تغيير العلف القديم أو المؤكسد + تصحيح مضادات الأكسدة.",
+        "short_description": "نقص فيتامين هـ والسيلينيوم قد يسبب تليين المخ في الكتاكيت مع ترنح والتواء رقبة وفقدان توازن.",
+        "main_symptoms": [
+          "التواء الرأس أو الرقبة",
+          "فقدان التوازن والسقوط",
+          "رعشة أو حركات غير طبيعية",
+          "ضعف حركة أو شلل في الحالات الشديدة"
+        ],
+        "key_action": "غيّر العلف المشتبه فيه وادعم بفيتامين هـ وسيلينيوم حسب المنتج مع الحذر من زيادة السيلينيوم.",
+        "severity": "متوسط إلى شديد",
+        "contagious": false,
+        "incubation_period": "يتطور خلال أسابيع حسب شدة النقص"
+      },
+      "images": [
+        {
+          "path": "assets/images/head/brain/vitamin_e_deficiency/vitamin_e_deficiency_1.jpg",
+          "label": "نقص فيتامين هـ - التواء الرأس"
+        },
+        {
+          "path": "assets/images/head/brain/vitamin_e_deficiency/vitamin_e_deficiency_2.jpg",
+          "label": "نقص فيتامين هـ - فقدان التوازن"
+        },
+        {
+          "path": "assets/images/head/brain/vitamin_e_deficiency/vitamin_e_deficiency_3.jpg",
+          "label": "نقص فيتامين هـ - وضعية غير طبيعية"
+        },
+        {
+          "path": "assets/images/head/brain/vitamin_e_deficiency/vitamin_e_deficiency_4.jpg",
+          "label": "نقص فيتامين هـ - تشنجات"
+        }
+      ]
+    },
+    {
+      "id": "marek_brain",
+      "disease_id": "marek",
+      "part_id": "brain",
+      "section": "nervous",
+      "label": "مرض ماريك",
+      "name": "مرض ماريك والأعراض العصبية",
+      "quick_view": {
+        "quick_treatment": "لا يوجد علاج للحالات العصبية؛ الوقاية بالتحصين في عمر الفقس وتحسين الأمن الحيوي وتقليل الغبار.",
+        "short_description": "ماريك يسبب شللا أو فرد رجل للأمام وأخرى للخلف، وقد يظهر كضعف حركة أو تغيرات في العين أو أورام داخلية.",
+        "main_symptoms": [
+          "شلل في رجل أو جناح",
+          "وضعية رجل للأمام وأخرى للخلف",
+          "هزال تدريجي",
+          "تغيرات في العين في بعض الحالات"
+        ],
+        "key_action": "مراجعة تاريخ التحصين وعزل الحالات الضعيفة وتقليل الغبار؛ العلاج لا يعيد الأعصاب المتضررة.",
+        "severity": "شديد ومزمن",
+        "contagious": true,
+        "incubation_period": "أسابيع إلى أشهر"
+      },
+      "images": []
+    },
+    {
+      "id": "newcastle_brain",
+      "disease_id": "newcastle",
+      "part_id": "brain",
+      "section": "respiratory",
+      "label": "النيوكاسل",
+      "name": "النيوكاسل والأعراض العصبية",
+      "quick_view": {
+        "quick_treatment": "لا يوجد علاج نوعي للفيروس؛ دعم عام وإلكتروليتات وتقليل الإجهاد والسيطرة على العدوى الثانوية.",
+        "short_description": "النيوكاسل قد يسبب أعراضا عصبية مثل التواء الرقبة أو شلل أو دوران، غالبا مع أعراض تنفسية أو هضمية.",
+        "main_symptoms": [
+          "التواء الرقبة",
+          "دوران أو ترنح",
+          "شلل جزئي",
+          "إسهال أخضر أو أعراض تنفسية مصاحبة"
+        ],
+        "key_action": "عزل الحالات ومراجعة التحصين ودعم القطيع وتقليل الإجهاد.",
+        "severity": "شديد",
+        "contagious": true,
+        "incubation_period": "2 - 15 يوم"
+      },
+      "images": []
+    },
+    {
+      "id": "botulism_brain",
+      "disease_id": "botulism",
+      "part_id": "brain",
+      "section": "nervous",
+      "label": "التسمم السجقي",
+      "name": "التسمم السجقي والشلل الرخو",
+      "quick_view": {
+        "quick_treatment": "إزالة مصدر السم فورا مثل النافق أو العلف الفاسد أو المياه الراكدة + فحم نشط ودعم مياه عند الإمكان.",
+        "short_description": "تسمم بسموم بكتيرية يسبب شللا رخوا وضعف رقبة وأجنحة وأرجل، وغالبا يرتبط بنافق متحلل أو مياه ملوثة.",
+        "main_symptoms": [
+          "شلل رخو",
+          "ارتخاء الرقبة",
+          "ضعف الأجنحة والأرجل",
+          "نفوق عند استمرار التعرض للسم"
+        ],
+        "key_action": "ابحث عن النافق أو مصدر التلوث وأزله فورا، وادعم الطيور التي ما زالت قادرة على الشرب.",
+        "severity": "شديد",
+        "contagious": false,
+        "incubation_period": "ساعات إلى أيام"
+      },
+      "images": []
+    },
+    {
+      "id": "sodium_toxicosis_brain",
+      "disease_id": "sodium_toxicosis",
+      "part_id": "brain",
+      "section": "nervous",
+      "label": "تسمم الملح",
+      "name": "تسمم الملح والأعراض العصبية",
+      "quick_view": {
+        "quick_treatment": "توفير ماء نظيف تدريجيا ومراجعة ملوحة المياه والعلف؛ تجنب الحرمان من الماء ثم الشرب المفاجئ بكميات كبيرة.",
+        "short_description": "زيادة الملح أو حرمان الطيور من الماء قد تسبب عطشا شديدا وإسهالا مائيا وأعراضا عصبية ونفوقا.",
+        "main_symptoms": [
+          "عطش شديد",
+          "إسهال مائي",
+          "ترنح أو تشنجات",
+          "نفوق مفاجئ في الحالات الشديدة"
+        ],
+        "key_action": "افحص مصدر المياه والملح في العلف، ووفّر ماء نظيفا بطريقة لا تسبب شربا مفاجئا مفرطا.",
+        "severity": "متوسط إلى شديد",
+        "contagious": false,
+        "incubation_period": "ساعات إلى أيام حسب التعرض"
+      },
+      "images": []
+    }
+  ]
+}

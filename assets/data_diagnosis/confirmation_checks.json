@@ -1,0 +1,2089 @@
+{
+  "version": 1,
+  "id": "broiler_confirmation_checks",
+  "name": "فحوصات تأكيد التشخيص في بداري التسمين",
+  "purpose": "أسئلة وفحوصات قصيرة تظهر بعد التشخيص المبدئي لرفع أو خفض ثقة التشخيص حسب العلامات الظاهرية أو التشريحية.",
+  "target_flock": {
+    "type": "broiler",
+    "name": "دواجن التسمين",
+    "age_days_range": {
+      "min": 1,
+      "max": 49
+    },
+    "age_weeks_range": {
+      "min": 1,
+      "max": 7
+    }
+  },
+  "usage_notes": [
+    "الفحوصات التأكيدية لا تستبدل التشخيص المعملي، لكنها تساعد المستخدم على التفريق العملي بين الأمراض المتشابهة.",
+    "قيمة yes_boost ترفع الثقة عند وجود العلامة، وقيمة no_penalty تخفضها عند غياب علامة مهمة.",
+    "كل سؤال مكتوب بلغة عملية مناسبة للمزرعة، مع فصل العلامات الظاهرية عن التشريحية قدر الإمكان."
+  ],
+  "checks": [
+    {
+      "disease_id": "newcastle",
+      "disease_name": "النيوكاسل",
+      "priority": 1,
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "intro_text": "لرفع أو خفض احتمال النيوكاسل في بداري التسمين، افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "green_diarrhea_with_nervous",
+          "type": "visible",
+          "question": "هل يوجد إسهال أخضر مع التواء رقبة أو شلل أو رعشة؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.1,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "infectious_bronchitis",
+            "mycoplasma",
+            "coryza"
+          ]
+        },
+        {
+          "id": "proventriculus_hemorrhage",
+          "type": "postmortem",
+          "question": "عند فتح المعدة الغدية، هل توجد نقاط نزفية واضحة؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.15,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "infectious_bronchitis",
+            "mycoplasma"
+          ]
+        },
+        {
+          "id": "cecal_tonsil_hemorrhage",
+          "type": "postmortem",
+          "question": "هل يوجد نزف أو احتقان في الأعورين أو البقع اللمفاوية بالأمعاء؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.1,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "coccidiosis",
+            "necrotic_enteritis"
+          ]
+        },
+        {
+          "id": "respiratory_plus_high_spread",
+          "type": "flock",
+          "question": "هل انتشرت الأعراض التنفسية بسرعة في القطيع مع نفوق ملحوظ؟",
+          "yes_boost": 0.15,
+          "no_penalty": -0.05,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "mycoplasma"
+          ]
+        },
+        {
+          "id": "newcastle_vaccination_history",
+          "type": "history",
+          "question": "هل القطيع لم يتم تحصينه ضد النيوكاسل أو التحصين غير مكتمل؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.15,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "infectious_bronchitis",
+            "mycoplasma"
+          ]
+        },
+        {
+          "id": "newcastle_geneva_comb",
+          "type": "visible",
+          "question": "هل العرف والدلايات شاحبة أو متورمة أو بها بقع نزفية؟",
+          "yes_boost": 0.15,
+          "no_penalty": -0.05,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "avian_influenza",
+            "coryza"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "avian_influenza",
+      "disease_name": "إنفلونزا الطيور",
+      "priority": 2,
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "intro_text": "لرفع أو خفض احتمال إنفلونزا الطيور، ركز على النفوق المفاجئ والزرقة والنزف العام:",
+      "checks": [
+        {
+          "id": "cyanosis_comb_wattles",
+          "type": "visible",
+          "question": "هل العرف أو الدلايات لونهم أزرق أو بنفسجي؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.1,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "newcastle",
+            "coryza"
+          ]
+        },
+        {
+          "id": "head_face_swelling",
+          "type": "visible",
+          "question": "هل يوجد تورم واضح في الرأس أو الوجه مع خمول شديد؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "newcastle",
+            "mycoplasma"
+          ]
+        },
+        {
+          "id": "general_hemorrhage",
+          "type": "postmortem",
+          "question": "هل توجد نزيفات تحت الجلد أو في العضلات أو الأعضاء؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "heat_stress",
+            "coryza"
+          ]
+        },
+        {
+          "id": "sudden_high_mortality",
+          "type": "flock",
+          "question": "هل النفوق مفاجئ ومرتفع خلال وقت قصير؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "mycoplasma",
+            "infectious_bronchitis"
+          ]
+        },
+        {
+          "id": "ai_swollen_kidneys",
+          "type": "postmortem",
+          "question": "هل الكلى متضخمة أو شاحبة أو بها نزيف واضح؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "newcastle",
+            "infectious_bronchitis"
+          ]
+        },
+        {
+          "id": "ai_petechiae_heart",
+          "type": "postmortem",
+          "question": "هل توجد بقع نزفية صغيرة على عضلة القلب أو الأمعاء؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.1,
+          "importance": "مميز",
+          "supports_differentiation_against": [
+            "pasteurella",
+            "heat_stress"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "gumboro",
+      "disease_name": "جمبورو",
+      "priority": 3,
+      "age_days_range": {
+        "min": 21,
+        "max": 42
+      },
+      "age_weeks_range": {
+        "min": 3,
+        "max": 6
+      },
+      "intro_text": "لتأكيد جمبورو في بداري التسمين، أهم نقطة هي عمر القطيع وغدة فابريشيوس:",
+      "checks": [
+        {
+          "id": "bursa_swollen_hemorrhagic",
+          "type": "postmortem",
+          "question": "هل غدة فابريشيوس متضخمة أو بها نزف أو سوائل حولها؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.25,
+          "importance": "العلامة الأساسية",
+          "supports_differentiation_against": [
+            "coccidiosis",
+            "infectious_bronchitis",
+            "mycotoxicosis"
+          ]
+        },
+        {
+          "id": "watery_diarrhea_ruffled",
+          "type": "visible",
+          "question": "هل يوجد إسهال مائي مع خمول وانتفاش ريش؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "heat_stress"
+          ]
+        },
+        {
+          "id": "muscle_hemorrhage",
+          "type": "postmortem",
+          "question": "هل توجد نزيفات في عضلات الصدر أو الفخذ؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مساعد قوي",
+          "supports_differentiation_against": [
+            "infectious_bronchitis"
+          ]
+        },
+        {
+          "id": "age_3_to_6_weeks",
+          "type": "flock",
+          "question": "هل عمر القطيع بين 3 و6 أسابيع؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.2,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "omphalitis_yolk_sac"
+          ]
+        },
+        {
+          "id": "gumboro_vent_picking",
+          "type": "visible",
+          "question": "هل الطيور تلتهم بعضها عند منطقة المجمع أو توجد ريش ملطخ بالبراز؟",
+          "yes_boost": 0.15,
+          "no_penalty": -0.05,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "coccidiosis",
+            "necrotic_enteritis"
+          ]
+        },
+        {
+          "id": "gumboro_bursa_size",
+          "type": "postmortem",
+          "question": "هل غدة فابريشيوس أكبر من الطبيعي أو متورمة بوضوح؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.2,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "chicken_anemia",
+            "mycotoxicosis"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "coccidiosis",
+      "disease_name": "الكوكسيديا",
+      "priority": 4,
+      "age_days_range": {
+        "min": 14,
+        "max": 42
+      },
+      "age_weeks_range": {
+        "min": 2,
+        "max": 6
+      },
+      "intro_text": "لتأكيد الكوكسيديا، اربط الإسهال الدموي أو البلل بآفات الأمعاء أو الأعورين:",
+      "checks": [
+        {
+          "id": "bloody_droppings",
+          "type": "visible",
+          "question": "هل يوجد إسهال دموي أو بقع دم في الفرشة؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "gumboro",
+            "mycotoxicosis"
+          ]
+        },
+        {
+          "id": "cecal_or_intestinal_blood",
+          "type": "postmortem",
+          "question": "هل يوجد دم أو نزف واضح داخل الأعورين أو الأمعاء؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.2,
+          "importance": "العلامة الأساسية",
+          "supports_differentiation_against": [
+            "necrotic_enteritis",
+            "gumboro"
+          ]
+        },
+        {
+          "id": "wet_litter_coccidia_age",
+          "type": "flock",
+          "question": "هل الفرشة رطبة والعمر بين الأسبوع الثاني والسادس؟",
+          "yes_boost": 0.15,
+          "no_penalty": -0.05,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "salmonella"
+          ]
+        },
+        {
+          "id": "coccidiosis_tenesmus",
+          "type": "visible",
+          "question": "هل الطيور تبدو متألمة أثناء التبرز أو تكثر من الكبس؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.1,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "necrotic_enteritis",
+            "gumboro"
+          ]
+        },
+        {
+          "id": "coccidiosis_intestinal_thickening",
+          "type": "postmortem",
+          "question": "هل جدار الأمعاء سميك أو منتفخ أو مليء بالدم المتخثر؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.15,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "necrotic_enteritis",
+            "salmonella"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "necrotic_enteritis",
+      "disease_name": "التهاب الأمعاء النخري",
+      "priority": 5,
+      "age_days_range": {
+        "min": 14,
+        "max": 35
+      },
+      "age_weeks_range": {
+        "min": 2,
+        "max": 5
+      },
+      "intro_text": "لتأكيد التهاب الأمعاء النخري، ركز على النفوق المفاجئ وآفات بطانة الأمعاء:",
+      "checks": [
+        {
+          "id": "necrotic_intestinal_membrane",
+          "type": "postmortem",
+          "question": "هل بطانة الأمعاء عليها طبقة بنية أو صفراء خشنة؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.2,
+          "importance": "العلامة الأساسية",
+          "supports_differentiation_against": [
+            "coccidiosis",
+            "salmonella"
+          ]
+        },
+        {
+          "id": "foul_smell_intestine",
+          "type": "postmortem",
+          "question": "هل محتوى الأمعاء له رائحة كريهة واضحة مع انتفاخ الأمعاء؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "coccidiosis"
+          ]
+        },
+        {
+          "id": "sudden_mortality_age_2_5",
+          "type": "flock",
+          "question": "هل النفوق زاد فجأة في عمر 2 إلى 5 أسابيع؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "mycotoxicosis"
+          ]
+        },
+        {
+          "id": "previous_coccidia_or_feed_change",
+          "type": "history",
+          "question": "هل سبق ظهور كوكسيديا أو حصل تغيير علف قبل الحالة؟",
+          "yes_boost": 0.15,
+          "no_penalty": 0.0,
+          "importance": "مساعد",
+          "supports_differentiation_against": []
+        },
+        {
+          "id": "ne_depression_before_death",
+          "type": "visible",
+          "question": "هل الطيور تبدو خامل جدا أو ترفض الأكل قبل النفوق مباشرة؟",
+          "yes_boost": 0.15,
+          "no_penalty": -0.05,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "coccidiosis",
+            "heat_stress"
+          ]
+        },
+        {
+          "id": "ne_intestinal_gas",
+          "type": "postmortem",
+          "question": "هل الأمعاء منتفخة بالغازات أو رقيقة الجدار مع محتوى كريه الرائحة؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.1,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "coccidiosis",
+            "e_coli"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "infectious_bronchitis",
+      "disease_name": "الالتهاب الشعبي المعدي",
+      "priority": 6,
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "intro_text": "لتأكيد الالتهاب الشعبي المعدي في التسمين، اربط التنفس بسرعة الانتشار أو الصورة الكلوية:",
+      "checks": [
+        {
+          "id": "rapid_respiratory_spread",
+          "type": "flock",
+          "question": "هل العطس أو الخنفرة انتشرت بسرعة في معظم القطيع؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "mycoplasma"
+          ]
+        },
+        {
+          "id": "kidney_urates",
+          "type": "postmortem",
+          "question": "هل الكلى متضخمة أو عليها يورات بيضاء؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.1,
+          "importance": "مميز للصورة الكلوية",
+          "supports_differentiation_against": [
+            "mycoplasma",
+            "coryza"
+          ]
+        },
+        {
+          "id": "wet_litter_thirst",
+          "type": "visible",
+          "question": "هل يوجد عطش زائد أو فرشة مبتلة مع الأعراض التنفسية؟",
+          "yes_boost": 0.2,
+          "no_penalty": 0.0,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "mycoplasma"
+          ]
+        },
+        {
+          "id": "ib_age_pattern",
+          "type": "flock",
+          "question": "هل الأعراض أكثر حدة في الطيور الصغيرة وانتشرت بسرعة عبر القطيع؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "mycoplasma",
+            "coryza"
+          ]
+        },
+        {
+          "id": "ib_nasal_discharge_type",
+          "type": "visible",
+          "question": "هل الإفرازات الأنفية شفافة ومائية بدون رائحة كريهة؟",
+          "yes_boost": 0.15,
+          "no_penalty": -0.05,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "coryza",
+            "mycoplasma"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "mycoplasma",
+      "disease_name": "الميكوبلازما",
+      "priority": 7,
+      "age_days_range": {
+        "min": 7,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "intro_text": "لتأكيد الميكوبلازما، ابحث عن الطابع المزمن والرغوة بالعين والأكياس الهوائية:",
+      "checks": [
+        {
+          "id": "chronic_rales",
+          "type": "flock",
+          "question": "هل الخنفرة أو أصوات التنفس مزمنة أو بطيئة الانتشار؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "infectious_bronchitis",
+            "newcastle"
+          ]
+        },
+        {
+          "id": "eye_foam_or_sinus",
+          "type": "visible",
+          "question": "هل يوجد رغوة في العين أو تورم خفيف حول الجيوب؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.05,
+          "importance": "مميز",
+          "supports_differentiation_against": [
+            "infectious_bronchitis"
+          ]
+        },
+        {
+          "id": "airsacculitis",
+          "type": "postmortem",
+          "question": "هل الأكياس الهوائية معتمة أو سميكة أو بها إفرازات؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "coryza"
+          ]
+        },
+        {
+          "id": "low_mortality_without_cyanosis",
+          "type": "flock",
+          "question": "هل النفوق منخفض ولا توجد زرقة أو نفوق مفاجئ؟",
+          "yes_boost": 0.1,
+          "no_penalty": 0.0,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "avian_influenza",
+            "newcastle"
+          ]
+        },
+        {
+          "id": "mycoplasma_discharge_consistency",
+          "type": "visible",
+          "question": "هل الإفرازات الأنفية لزجة بيضاء أو صفراء (مخاطية صديدية)؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "infectious_bronchitis",
+            "newcastle"
+          ]
+        },
+        {
+          "id": "mycoplasma_caseous_exudate",
+          "type": "postmortem",
+          "question": "هل توجد مادة جبنية أو كيسية في الأكياس الهوائية أو الجيوب الأنفية؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "e_coli",
+            "coryza"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "coryza",
+      "disease_name": "الكوريزا المعدي",
+      "priority": 8,
+      "age_days_range": {
+        "min": 28,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 4,
+        "max": 7
+      },
+      "intro_text": "الكوريزا ليست أول احتمال في كل قطيع تسمين، لكنها ترتفع مع تورم الوجه والرائحة الكريهة:",
+      "checks": [
+        {
+          "id": "bad_smell_discharge",
+          "type": "visible",
+          "question": "هل الإفرازات الأنفية لها رائحة كريهة واضحة؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.2,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "mycoplasma",
+            "infectious_bronchitis"
+          ]
+        },
+        {
+          "id": "facial_sinus_swelling",
+          "type": "visible",
+          "question": "هل يوجد تورم شديد تحت العين أو في الجيوب الأنفية؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "mycoplasma"
+          ]
+        },
+        {
+          "id": "no_nervous_no_green_diarrhea",
+          "type": "flock",
+          "question": "هل لا توجد أعراض عصبية أو إسهال أخضر واضح؟",
+          "yes_boost": 0.1,
+          "no_penalty": -0.1,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "newcastle"
+          ]
+        },
+        {
+          "id": "coryza_lacrimation",
+          "type": "visible",
+          "question": "هل توجد دموع زائدة أو تورم حول العين مع التصاق الريش؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "mycoplasma",
+            "avian_influenza"
+          ]
+        },
+        {
+          "id": "coryza_sinus_exudate",
+          "type": "postmortem",
+          "question": "هل توجد إفرازات صديدية كريهة الرائحة داخل الجيوب الأنفية؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "mycoplasma",
+            "infectious_bronchitis"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "ilt",
+      "disease_name": "التهاب الحنجرة والقصبة الهوائية",
+      "priority": 9,
+      "age_days_range": {
+        "min": 21,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 3,
+        "max": 7
+      },
+      "intro_text": "لرفع احتمال التهاب الحنجرة والقصبة، أهم علامة هي الكحة العنيفة والدم أو السدادات في القصبة:",
+      "checks": [
+        {
+          "id": "bloody_tracheal_mucus",
+          "type": "visible",
+          "question": "هل توجد إفرازات مدممة أو دم مع الكحة؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.2,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "infectious_bronchitis",
+            "mycoplasma"
+          ]
+        },
+        {
+          "id": "tracheal_plugs",
+          "type": "postmortem",
+          "question": "هل توجد سدادات أو دم داخل القصبة؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.2,
+          "importance": "العلامة الأساسية",
+          "supports_differentiation_against": [
+            "newcastle",
+            "infectious_bronchitis"
+          ]
+        },
+        {
+          "id": "gasping_stretched_neck",
+          "type": "visible",
+          "question": "هل الطيور تمد رقبتها أو تفتح فمها للتنفس مع كحة عنيفة؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "heat_stress"
+          ]
+        },
+        {
+          "id": "ilt_gasping_spread",
+          "type": "flock",
+          "question": "هل انتشرت حالات الاختناق والكحة بسرعة مفاجئة في القطيع؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.1,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "mycoplasma",
+            "infectious_bronchitis"
+          ]
+        },
+        {
+          "id": "ilt_vaccination_history",
+          "type": "history",
+          "question": "هل سبق وأن تم تحصين القطيع بلقاح حي ضد التهاب الحنجرة والقصبة؟",
+          "yes_boost": 0.15,
+          "no_penalty": 0.0,
+          "importance": "مساعد",
+          "supports_differentiation_against": []
+        }
+      ]
+    },
+    {
+      "disease_id": "pasteurella",
+      "disease_name": "كوليرا الدواجن",
+      "priority": 10,
+      "age_days_range": {
+        "min": 28,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 4,
+        "max": 7
+      },
+      "intro_text": "في التسمين، كوليرا الدواجن ترتفع خصوصا مع النفوق المفاجئ وتغيرات الكبد:",
+      "checks": [
+        {
+          "id": "liver_necrotic_foci",
+          "type": "postmortem",
+          "question": "هل توجد نقاط بيضاء أو رمادية صغيرة أو نزف على الكبد؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "heat_stress",
+            "newcastle"
+          ]
+        },
+        {
+          "id": "sudden_death_good_body",
+          "type": "flock",
+          "question": "هل النفوق مفاجئ في طيور كانت بحالة جسم جيدة؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "mycotoxicosis"
+          ]
+        },
+        {
+          "id": "green_diarrhea_no_nervous",
+          "type": "visible",
+          "question": "هل يوجد إسهال أخضر بدون أعراض عصبية واضحة؟",
+          "yes_boost": 0.1,
+          "no_penalty": 0.0,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "newcastle"
+          ]
+        },
+        {
+          "id": "pasteurella_oral_discharge",
+          "type": "visible",
+          "question": "هل توجد إفرازات مخاطية زرقاء أو خضراء من الفم أو الأنف؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "newcastle",
+            "avian_influenza"
+          ]
+        },
+        {
+          "id": "pasteurella_heart_petechiae",
+          "type": "postmortem",
+          "question": "هل توجد بقع نزفية على القلب أو الكبد أو الطحال؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.1,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "e_coli",
+            "heat_stress"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "e_coli",
+      "disease_name": "الإي كولاي",
+      "priority": 11,
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "intro_text": "الإي كولاي غالبا عدوى ثانوية أو جهازية؛ تأكيدها يعتمد على الترسبات الداخلية والأكياس الهوائية:",
+      "checks": [
+        {
+          "id": "pericarditis_perihepatitis",
+          "type": "postmortem",
+          "question": "هل توجد ترسبات بيضاء أو ليفية حول القلب أو الكبد؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.2,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "mycoplasma",
+            "infectious_bronchitis"
+          ]
+        },
+        {
+          "id": "airsacculitis_e_coli",
+          "type": "postmortem",
+          "question": "هل الأكياس الهوائية سميكة أو معتمة أو بها إفرازات؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "mycotoxicosis"
+          ]
+        },
+        {
+          "id": "water_litter_stress",
+          "type": "history",
+          "question": "هل يوجد سوء مياه أو فرشة أو عدوى تنفسية سبقت الحالة؟",
+          "yes_boost": 0.15,
+          "no_penalty": 0.0,
+          "importance": "مساعد",
+          "supports_differentiation_against": []
+        },
+        {
+          "id": "ecoli_swollen_joints",
+          "type": "visible",
+          "question": "هل توجد تورمات في المفاصل أو ركود في الحركة مع خمول عام؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "staphylococcosis",
+            "viral_arthritis_reovirus"
+          ]
+        },
+        {
+          "id": "ecoli_peritonitis",
+          "type": "postmortem",
+          "question": "هل توجد إفرازات صديدية أو التهاب في التجويف البطني حول الأحشاء؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "mycoplasma",
+            "pasteurella"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "mycotoxicosis",
+      "disease_name": "السموم الفطرية",
+      "priority": 12,
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "intro_text": "السموم الفطرية لا تؤكد من عرض واحد؛ اربطها بالعلف والكبد والكلى والمناعة:",
+      "checks": [
+        {
+          "id": "bad_feed_history",
+          "type": "history",
+          "question": "هل العلف رطب أو متزنخ أو تغيرت دفعة العلف قبل المشكلة؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "coccidiosis",
+            "gumboro"
+          ]
+        },
+        {
+          "id": "liver_kidney_changes",
+          "type": "postmortem",
+          "question": "هل توجد تغيرات في الكبد أو الكلى مع ضعف نمو أو تفاوت؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "heat_stress"
+          ]
+        },
+        {
+          "id": "recurrent_secondary_disease",
+          "type": "flock",
+          "question": "هل توجد أمراض ثانوية متكررة أو استجابة ضعيفة للتحصين أو العلاج؟",
+          "yes_boost": 0.2,
+          "no_penalty": 0.0,
+          "importance": "مساعد قوي",
+          "supports_differentiation_against": [
+            "necrotic_enteritis"
+          ]
+        },
+        {
+          "id": "mycotoxicosis_pale_comb",
+          "type": "visible",
+          "question": "هل العرف والدلايات شاحبة جدا أو مصفرة مع ضعف عام؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "chicken_anemia",
+            "coccidiosis"
+          ]
+        },
+        {
+          "id": "mycotoxicosis_liver_pale",
+          "type": "postmortem",
+          "question": "هل الكبد شاحب أو منتفخ أو به بقع بيضاء أو صفراء؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "pasteurella",
+            "heat_stress"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "heat_stress",
+      "disease_name": "الإجهاد الحراري",
+      "priority": 13,
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "intro_text": "الإجهاد الحراري يعتمد بقوة على توقيت الحالة وسلوك الطيور داخل العنبر:",
+      "checks": [
+        {
+          "id": "panting_wings_spread",
+          "type": "visible",
+          "question": "هل الطيور تلهث أو تفرد أجنحتها؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.15,
+          "importance": "مميز",
+          "supports_differentiation_against": [
+            "infectious_bronchitis",
+            "mycoplasma"
+          ]
+        },
+        {
+          "id": "hot_hours_mortality",
+          "type": "history",
+          "question": "هل النفوق أو الأعراض ظهرت وقت الحر أو بعد موجة حرارة؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "avian_influenza",
+            "newcastle"
+          ]
+        },
+        {
+          "id": "thirst_wet_litter_heat",
+          "type": "visible",
+          "question": "هل يوجد شرب زائد وفرشة مبتلة مع حرارة عالية؟",
+          "yes_boost": 0.15,
+          "no_penalty": 0.0,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "sodium_toxicosis"
+          ]
+        },
+        {
+          "id": "heat_ventilation",
+          "type": "history",
+          "question": "هل التهوية في العنبر ضعيفة أو درجة الحرارة فوق 30 مؤخرا؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.15,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "avian_influenza",
+            "newcastle"
+          ]
+        },
+        {
+          "id": "heat_hyperemic_comb",
+          "type": "visible",
+          "question": "هل العرف والدلايات حمراء داكنة أو محمرة بشكل مفرط؟",
+          "yes_boost": 0.15,
+          "no_penalty": -0.05,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "coryza",
+            "pasteurella"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "sodium_toxicosis",
+      "disease_name": "تسمم الملح أو الصوديوم",
+      "priority": 14,
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "intro_text": "تسمم الملح يشتبه به عند اجتماع العطش والفرشة المبتلة والأعراض العصبية مع مشكلة مياه أو أملاح:",
+      "checks": [
+        {
+          "id": "water_salt_history",
+          "type": "history",
+          "question": "هل يوجد تغيير مصدر مياه أو ملوحة أو خلل أملاح في العلف؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.2,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "infectious_bronchitis",
+            "heat_stress"
+          ]
+        },
+        {
+          "id": "thirst_wet_litter_neuro",
+          "type": "visible",
+          "question": "هل يوجد عطش شديد وفرشة مبتلة مع ترنح أو تشنجات؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "heat_stress",
+            "vitamin_e_deficiency"
+          ]
+        },
+        {
+          "id": "no_respiratory_kidney_pattern",
+          "type": "flock",
+          "question": "هل لا توجد أعراض تنفسية واضحة تفسر بلل الفرشة؟",
+          "yes_boost": 0.1,
+          "no_penalty": 0.0,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "infectious_bronchitis"
+          ]
+        },
+        {
+          "id": "sodium_neuro_severity",
+          "type": "visible",
+          "question": "هل الأعراض العصبية شديدة (تشنجات، رعشة، شلل) مع استجابة ضعيفة للعلاج؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "botulism",
+            "vitamin_e_deficiency"
+          ]
+        },
+        {
+          "id": "sodium_water_deprivation",
+          "type": "history",
+          "question": "هل حدث انقطاع مياه أو نقص في الماء أو تغيير مصدر المياه مؤخرا؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "heat_stress",
+            "infectious_bronchitis"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "botulism",
+      "disease_name": "التسمم السجقي",
+      "priority": 15,
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "intro_text": "التسمم السجقي يشتبه به عند وجود شلل رخو ورقبة مرتخية مع مصدر سموم عضوية:",
+      "checks": [
+        {
+          "id": "flaccid_paralysis_neck",
+          "type": "visible",
+          "question": "هل يوجد شلل رخو أو رقبة مرتخية؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.2,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "newcastle",
+            "marek"
+          ]
+        },
+        {
+          "id": "carcass_or_spoiled_source",
+          "type": "history",
+          "question": "هل توجد جثث نافقة أو علف فاسد أو مياه راكدة ملوثة؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "vitamin_e_deficiency",
+            "sodium_toxicosis"
+          ]
+        },
+        {
+          "id": "no_inflammatory_lesions",
+          "type": "postmortem",
+          "question": "هل لا توجد آفات التهاب واضحة تفسر الحالة؟",
+          "yes_boost": 0.1,
+          "no_penalty": 0.0,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "staphylococcosis"
+          ]
+        },
+        {
+          "id": "botulism_progressive_paralysis",
+          "type": "visible",
+          "question": "هل الشلل تقدمي (بدأ من الأرجل ثم الأجنحة ثم الرقبة)؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "marek",
+            "newcastle"
+          ]
+        },
+        {
+          "id": "botulism_no_gross_lesions",
+          "type": "postmortem",
+          "question": "هل لا توجد آفات واضحة تفسر النفوق عند التشريح؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.1,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "pasteurella",
+            "e_coli"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "marek",
+      "disease_name": "ماريك",
+      "priority": 16,
+      "age_days_range": {
+        "min": 28,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 4,
+        "max": 7
+      },
+      "intro_text": "في التسمين، ماريك ليس أول احتمال دائما، لكنه يرتفع مع الشلل غير المتناظر وتضخم الأعصاب:",
+      "checks": [
+        {
+          "id": "asymmetric_leg_wing_paralysis",
+          "type": "visible",
+          "question": "هل الشلل غير متناظر في رجل أو جناح؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "botulism",
+            "rickets"
+          ]
+        },
+        {
+          "id": "enlarged_peripheral_nerves",
+          "type": "postmortem",
+          "question": "هل الأعصاب الطرفية متضخمة عند الفحص؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.2,
+          "importance": "العلامة الأساسية",
+          "supports_differentiation_against": [
+            "newcastle",
+            "botulism"
+          ]
+        },
+        {
+          "id": "eye_pupil_change",
+          "type": "visible",
+          "question": "هل يوجد تغير في لون العين أو شكل الحدقة؟",
+          "yes_boost": 0.15,
+          "no_penalty": 0.0,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "vitamin_e_deficiency"
+          ]
+        },
+        {
+          "id": "marek_iris_discoloration",
+          "type": "visible",
+          "question": "هل لون العين رمادي أو فاتح غير طبيعي أو الحدقة غير منتظمة؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مميز",
+          "supports_differentiation_against": [
+            "botulism",
+            "vitamin_e_deficiency"
+          ]
+        },
+        {
+          "id": "marek_nerve_pattern",
+          "type": "postmortem",
+          "question": "هل الأعصاب سميكة أو متورمة بشكل غير منتظم (غير متناظر)؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "botulism",
+            "viral_arthritis_reovirus"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "staphylococcosis",
+      "disease_name": "الستافيلوكوكس",
+      "priority": 17,
+      "age_days_range": {
+        "min": 14,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 2,
+        "max": 7
+      },
+      "intro_text": "لتأكيد الستافيلوكوكس، ابحث عن الجروح والصديد وتورم المفاصل أو القدم:",
+      "checks": [
+        {
+          "id": "pus_abscess_foot_joint",
+          "type": "visible",
+          "question": "هل يوجد صديد أو خراج أو قشرة سوداء في القدم أو الجلد؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "viral_arthritis_reovirus",
+            "footpad_dermatitis_hock_burn"
+          ]
+        },
+        {
+          "id": "painful_hot_swollen_joint",
+          "type": "visible",
+          "question": "هل المفصل متورم ومؤلم أو ساخن؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "perosis",
+            "rickets"
+          ]
+        },
+        {
+          "id": "wound_entry_history",
+          "type": "history",
+          "question": "هل توجد جروح أو فرشة خشنة أو رطبة كمصدر للعدوى؟",
+          "yes_boost": 0.15,
+          "no_penalty": 0.0,
+          "importance": "مساعد",
+          "supports_differentiation_against": []
+        },
+        {
+          "id": "staph_dermatitis",
+          "type": "visible",
+          "question": "هل توجد التهابات جلدية أو تقرحات حول الساقين أو القدمين؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "footpad_dermatitis_hock_burn",
+            "gangrenous_dermatitis"
+          ]
+        },
+        {
+          "id": "staph_septicemic_lesions",
+          "type": "postmortem",
+          "question": "هل توجد بؤر صديدية أو نزف في الأعضاء الداخلية (كبد، طحال، رئة)؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.1,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "e_coli",
+            "pasteurella"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "viral_arthritis_reovirus",
+      "disease_name": "التهاب المفاصل الفيروسي",
+      "priority": 18,
+      "age_days_range": {
+        "min": 14,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 2,
+        "max": 7
+      },
+      "intro_text": "لتأكيد التهاب المفاصل الفيروسي، ركز على تورم الأوتار والعرقوب وتمزق الوتر:",
+      "checks": [
+        {
+          "id": "hock_tendon_swelling",
+          "type": "visible",
+          "question": "هل يوجد تورم حول العرقوب أو الأوتار؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.1,
+          "importance": "مميز",
+          "supports_differentiation_against": [
+            "rickets",
+            "footpad_dermatitis_hock_burn"
+          ]
+        },
+        {
+          "id": "tendon_rupture",
+          "type": "visible",
+          "question": "هل يوجد تمزق أو ضعف واضح في وتر العرقوب؟",
+          "yes_boost": 0.3,
+          "no_penalty": 0.0,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "staphylococcosis",
+            "perosis"
+          ]
+        },
+        {
+          "id": "no_pus_joint",
+          "type": "visible",
+          "question": "هل لا يوجد صديد أو جرح واضح كمصدر للالتهاب؟",
+          "yes_boost": 0.1,
+          "no_penalty": 0.0,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "staphylococcosis"
+          ]
+        },
+        {
+          "id": "reovirus_reluctance_move",
+          "type": "visible",
+          "question": "هل الطيور ترفض الحركة أو تجلس باستمرار مع انتفاخ واضح في المفاصل؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "staphylococcosis",
+            "rickets"
+          ]
+        },
+        {
+          "id": "reovirus_hemorrhagic_tendon",
+          "type": "postmortem",
+          "question": "هل توجد نزيفات أو احتقان في غمد الوتر حول العرقوب؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "staphylococcosis",
+            "perosis"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "rickets",
+      "disease_name": "الكساح",
+      "priority": 19,
+      "age_days_range": {
+        "min": 7,
+        "max": 35
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 5
+      },
+      "intro_text": "لتأكيد الكساح، ركز على ليونة العظام واعوجاج الأرجل ومناطق النمو:",
+      "checks": [
+        {
+          "id": "soft_bowed_legs",
+          "type": "visible",
+          "question": "هل الأرجل لينة أو معوجة في أكثر من طائر؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.15,
+          "importance": "مميز",
+          "supports_differentiation_against": [
+            "staphylococcosis",
+            "viral_arthritis_reovirus"
+          ]
+        },
+        {
+          "id": "enlarged_growth_plates",
+          "type": "postmortem",
+          "question": "هل مناطق النمو قرب المفاصل متضخمة أو غير طبيعية؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "calcium_deficiency"
+          ]
+        },
+        {
+          "id": "feed_vitamin_mineral_issue",
+          "type": "history",
+          "question": "هل يوجد اشتباه في خلل علف أو فيتامين د أو الكالسيوم أو الفوسفور؟",
+          "yes_boost": 0.2,
+          "no_penalty": 0.0,
+          "importance": "مساعد",
+          "supports_differentiation_against": []
+        },
+        {
+          "id": "rickets_beak_rib_softness",
+          "type": "visible",
+          "question": "هل المنقار لين أو مرن أو الأضلاع سهلة الانحناء عند الضغط؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مميز",
+          "supports_differentiation_against": [
+            "perosis",
+            "staphylococcosis"
+          ]
+        },
+        {
+          "id": "rickets_costochondral_beading",
+          "type": "postmortem",
+          "question": "هل توجد تضخمات عظمية (خرز) على مفاصل الضلوع مع العظام اللينة؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "perosis",
+            "viral_arthritis_reovirus"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "perosis",
+      "disease_name": "انزلاق الوتر",
+      "priority": 20,
+      "age_days_range": {
+        "min": 7,
+        "max": 28
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 4
+      },
+      "intro_text": "لتأكيد انزلاق الوتر، ابحث عن انحراف العرقوب والوتر خارج مكانه في الأعمار الصغيرة:",
+      "checks": [
+        {
+          "id": "slipped_tendon_visible",
+          "type": "visible",
+          "question": "هل الوتر خارج مكانه أو العرقوب منحرف؟",
+          "yes_boost": 0.4,
+          "no_penalty": -0.2,
+          "importance": "العلامة الأساسية",
+          "supports_differentiation_against": [
+            "viral_arthritis_reovirus",
+            "staphylococcosis"
+          ]
+        },
+        {
+          "id": "young_age_no_pus",
+          "type": "flock",
+          "question": "هل الحالة في أعمار صغيرة ولا يوجد صديد أو جرح واضح؟",
+          "yes_boost": 0.2,
+          "no_penalty": 0.0,
+          "importance": "مساعد قوي",
+          "supports_differentiation_against": [
+            "staphylococcosis"
+          ]
+        },
+        {
+          "id": "perosis_walking_difficulty",
+          "type": "visible",
+          "question": "هل الطيور تسير بصعوبة أو بخطوات قصيرة أو تستخدم أجنحتها للتوازن؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "rickets",
+            "viral_arthritis_reovirus"
+          ]
+        },
+        {
+          "id": "perosis_diet_quality",
+          "type": "history",
+          "question": "هل العلف قديم أو مخزن بشكل سيئ أو يحتوي على نسب منخفضة من الفيتامينات؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "staphylococcosis",
+            "mycotoxicosis"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "footpad_dermatitis_hock_burn",
+      "disease_name": "التهاب وسادة القدم وحرق العرقوب",
+      "priority": 21,
+      "age_days_range": {
+        "min": 7,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "intro_text": "لتأكيد التهاب وسادة القدم وحرق العرقوب، اربط آفات القدم بجودة الفرشة والرطوبة:",
+      "checks": [
+        {
+          "id": "footpad_ulcer",
+          "type": "visible",
+          "question": "هل توجد قرح أو قشور أو اسمرار في وسادة القدم؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.2,
+          "importance": "العلامة الأساسية",
+          "supports_differentiation_against": [
+            "rickets",
+            "viral_arthritis_reovirus"
+          ]
+        },
+        {
+          "id": "hock_burn",
+          "type": "visible",
+          "question": "هل يوجد حرق أو اسمرار أو قشرة على العرقوب؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "staphylococcosis"
+          ]
+        },
+        {
+          "id": "wet_litter_ammonia",
+          "type": "history",
+          "question": "هل الفرشة رطبة أو يوجد أمونيا أو زرق ملتصق بالقدم؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.05,
+          "importance": "مميز إداري",
+          "supports_differentiation_against": []
+        },
+        {
+          "id": "fp_bilateral_symmetry",
+          "type": "visible",
+          "question": "هل الآفات متناظرة على كلا القدمين أو العرقوبين؟",
+          "yes_boost": 0.15,
+          "no_penalty": -0.05,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "staphylococcosis",
+            "fowl_pox"
+          ]
+        },
+        {
+          "id": "fp_litter_moisture",
+          "type": "history",
+          "question": "هل الفرشة مبتلة أو رطبة أو رائحتها أمونيا بشكل ملحوظ؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مميز إداري",
+          "supports_differentiation_against": [
+            "coccidiosis",
+            "necrotic_enteritis"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "gangrenous_dermatitis",
+      "disease_name": "التهاب الجلد الغنغريني",
+      "priority": 22,
+      "age_days_range": {
+        "min": 14,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 2,
+        "max": 7
+      },
+      "intro_text": "لتأكيد التهاب الجلد الغنغريني، ركز على التلون الداكن والرائحة والنفوق:",
+      "checks": [
+        {
+          "id": "dark_skin_bad_smell",
+          "type": "visible",
+          "question": "هل الجلد تحت الريش لونه داكن أو أزرق ومعه رائحة كريهة؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.2,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "dermatitis",
+            "fowl_pox"
+          ]
+        },
+        {
+          "id": "subcutaneous_fluid",
+          "type": "postmortem",
+          "question": "هل توجد سوائل أو نزف تحت الجلد؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "dermatitis"
+          ]
+        },
+        {
+          "id": "immune_suppression_history",
+          "type": "history",
+          "question": "هل سبق جمبورو أو سموم أو جروح أو نقر قبل الحالة؟",
+          "yes_boost": 0.15,
+          "no_penalty": 0.0,
+          "importance": "مساعد",
+          "supports_differentiation_against": []
+        },
+        {
+          "id": "gd_wing_tip_necrosis",
+          "type": "visible",
+          "question": "هل توجد نخر أو سواد في أطراف الأجنحة أو العرف أو الدلايات؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "fowl_pox",
+            "footpad_dermatitis_hock_burn"
+          ]
+        },
+        {
+          "id": "gd_emphysematous_subcutis",
+          "type": "postmortem",
+          "question": "هل توجد فقاعات هوائية أو غازات تحت الجلد مع رائحة كريهة نفاذة؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "staphylococcosis",
+            "botulism"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "fowl_pox",
+      "disease_name": "جدري الدواجن",
+      "priority": 23,
+      "age_days_range": {
+        "min": 7,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "intro_text": "لتأكيد جدري الدواجن، ابحث عن القشور الجلدية الجافة أو آفات الفم:",
+      "checks": [
+        {
+          "id": "dry_pox_scabs",
+          "type": "visible",
+          "question": "هل توجد بثور أو قشور بنية أو سوداء على الجلد المكشوف؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.2,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "dermatitis",
+            "gangrenous_dermatitis"
+          ]
+        },
+        {
+          "id": "wet_pox_mouth_plaques",
+          "type": "visible",
+          "question": "هل توجد آفات صفراء أو غشاء داخل الفم أو الحلق؟",
+          "yes_boost": 0.25,
+          "no_penalty": 0.0,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "candidiasis_thrush",
+            "trichomoniasis_canker"
+          ]
+        },
+        {
+          "id": "mosquito_history",
+          "type": "history",
+          "question": "هل توجد حشرات أو ناموس كثير في المكان؟",
+          "yes_boost": 0.15,
+          "no_penalty": 0.0,
+          "importance": "مساعد",
+          "supports_differentiation_against": []
+        },
+        {
+          "id": "fp_lesion_distribution",
+          "type": "visible",
+          "question": "هل الآفات موزعة على العرف والدلايات والجفون بشكل متعدد؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "gangrenous_dermatitis",
+            "coryza"
+          ]
+        },
+        {
+          "id": "fp_scab_color",
+          "type": "visible",
+          "question": "هل القشور بنية داكنة أو سوداء جافة وصلبة الملمس؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "gangrenous_dermatitis",
+            "staphylococcosis"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "chicken_anemia",
+      "disease_name": "أنيميا الدجاج",
+      "priority": 24,
+      "age_days_range": {
+        "min": 7,
+        "max": 28
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 4
+      },
+      "intro_text": "لتأكيد أنيميا الدجاج، ركز على الشحوب والكبت المناعي والنزف:",
+      "checks": [
+        {
+          "id": "pale_comb_muscles",
+          "type": "visible",
+          "question": "هل العرف أو الجلد أو العضلات شاحبة بوضوح؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.15,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "gumboro",
+            "mycotoxicosis"
+          ]
+        },
+        {
+          "id": "pale_bone_marrow",
+          "type": "postmortem",
+          "question": "هل نخاع العظام شاحب أو مائي؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.2,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "coccidiosis"
+          ]
+        },
+        {
+          "id": "secondary_infections_young",
+          "type": "flock",
+          "question": "هل توجد عدوى ثانوية أو ضعف استجابة في عمر صغير؟",
+          "yes_boost": 0.2,
+          "no_penalty": 0.0,
+          "importance": "مساعد قوي",
+          "supports_differentiation_against": [
+            "heat_stress"
+          ]
+        },
+        {
+          "id": "cia_hemorrhagic_wing_tips",
+          "type": "visible",
+          "question": "هل توجد نزيفات أو بقع حمراء في أطراف الأجنحة أو الذيل؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مميز",
+          "supports_differentiation_against": [
+            "gumboro",
+            "mycotoxicosis"
+          ]
+        },
+        {
+          "id": "cia_thymic_atrophy",
+          "type": "postmortem",
+          "question": "هل الغدة التيموسية (الزوائد اللمفاوية) صغيرة أو غير موجودة؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "gumboro",
+            "mycotoxicosis"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "omphalitis_yolk_sac",
+      "disease_name": "التهاب السرة وكيس المح",
+      "priority": 25,
+      "age_days_range": {
+        "min": 1,
+        "max": 10
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 2
+      },
+      "intro_text": "في الأسبوع الأول، فحص السرة وكيس المح مهم جدا عند النفوق أو الضعف:",
+      "checks": [
+        {
+          "id": "navel_inflamed_open",
+          "type": "visible",
+          "question": "هل السرة مفتوحة أو ملتهبة أو رائحتها غير طبيعية؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.2,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "salmonella",
+            "heat_stress"
+          ]
+        },
+        {
+          "id": "yolk_sac_unabsorbed",
+          "type": "postmortem",
+          "question": "هل كيس المح غير ممتص أو متغير اللون أو كريه الرائحة؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.2,
+          "importance": "العلامة الأساسية",
+          "supports_differentiation_against": [
+            "salmonella"
+          ]
+        },
+        {
+          "id": "first_week_mortality",
+          "type": "flock",
+          "question": "هل النفوق بدأ من أول أيام الاستقبال؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.1,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "coccidiosis",
+            "gumboro"
+          ]
+        },
+        {
+          "id": "omph_pasty_vent",
+          "type": "visible",
+          "question": "هل المجمع ملطخ بالبراز الأبيض أو متصاقب الريش حوله؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "salmonella",
+            "coccidiosis"
+          ]
+        },
+        {
+          "id": "omph_unhealed_navel",
+          "type": "postmortem",
+          "question": "هل السرة غير ملتئمة أو مفتوحة مع نسيج متقرح حولها؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "salmonella",
+            "e_coli"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "salmonella",
+      "disease_name": "السالمونيلا",
+      "priority": 26,
+      "age_days_range": {
+        "min": 1,
+        "max": 21
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 3
+      },
+      "intro_text": "السالمونيلا ترتفع في الأعمار الصغيرة مع إسهال أبيض واتساخ المجمع ونفوق مبكر:",
+      "checks": [
+        {
+          "id": "white_pasty_vent",
+          "type": "visible",
+          "question": "هل يوجد إسهال أبيض أو التصاق زرق حول المجمع؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "infectious_bronchitis",
+            "coccidiosis"
+          ]
+        },
+        {
+          "id": "young_chick_mortality",
+          "type": "flock",
+          "question": "هل النفوق في أول 3 أسابيع مع تجمع وخمول؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "gumboro"
+          ]
+        },
+        {
+          "id": "liver_spleen_enlarged",
+          "type": "postmortem",
+          "question": "هل الكبد أو الطحال متضخم أو به بؤر صغيرة؟",
+          "yes_boost": 0.2,
+          "no_penalty": 0.0,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "omphalitis_yolk_sac"
+          ]
+        },
+        {
+          "id": "salmonella_diarrhea_consistency",
+          "type": "visible",
+          "question": "هل الإسهال أبيض لزج مثل الطباشير (chalky) مع رائحة كريهة؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "coccidiosis",
+            "necrotic_enteritis"
+          ]
+        },
+        {
+          "id": "salmonella_cecal_buttons",
+          "type": "postmortem",
+          "question": "هل توجد زرعات بيضاء أو بقع نخرية على البقع اللمفاوية الأعورية؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مميز",
+          "supports_differentiation_against": [
+            "coccidiosis",
+            "necrotic_enteritis"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "aspergillosis",
+      "disease_name": "الأسبرجيلوسيس",
+      "priority": 27,
+      "age_days_range": {
+        "min": 1,
+        "max": 21
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 3
+      },
+      "intro_text": "الأسبرجيلوسيس يشتبه به في الكتاكيت الصغيرة مع صعوبة تنفس وحبيبات فطرية:",
+      "checks": [
+        {
+          "id": "young_chick_gasping_no_discharge",
+          "type": "visible",
+          "question": "هل توجد صعوبة تنفس في كتاكيت صغيرة بدون رشح واضح؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "infectious_bronchitis",
+            "mycoplasma"
+          ]
+        },
+        {
+          "id": "fungal_nodules_lung_airsac",
+          "type": "postmortem",
+          "question": "هل توجد حبيبات بيضاء أو صفراء في الرئة أو الأكياس الهوائية؟",
+          "yes_boost": 0.4,
+          "no_penalty": -0.25,
+          "importance": "العلامة الأساسية",
+          "supports_differentiation_against": [
+            "e_coli",
+            "mycoplasma"
+          ]
+        },
+        {
+          "id": "moldy_litter_hatchery_history",
+          "type": "history",
+          "question": "هل توجد فرشة أو علف أو فقاسة مشكوك فيها بالرطوبة أو العفن؟",
+          "yes_boost": 0.2,
+          "no_penalty": 0.0,
+          "importance": "مساعد قوي",
+          "supports_differentiation_against": []
+        },
+        {
+          "id": "asp_voice_changes",
+          "type": "visible",
+          "question": "هل صوت الطائر أجش أو فيه خنفرة عميقة مع صعوبة تنفس واضحة؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "mycoplasma",
+            "infectious_bronchitis"
+          ]
+        },
+        {
+          "id": "asp_bronchial_plaques",
+          "type": "postmortem",
+          "question": "هل توجد طبقات بيضاء أو صفراء مثل القشدة داخل الشعب الهوائية؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "mycoplasma",
+            "e_coli"
+          ]
+        }
+      ]
+    }
+  ],
+  "check_types": [
+    {
+      "id": "visible",
+      "name": "علامة ظاهرية",
+      "description": "علامة يلاحظها المستخدم على الطائر أو القطيع دون فتح."
+    },
+    {
+      "id": "postmortem",
+      "name": "علامة تشريحية",
+      "description": "علامة تظهر عند الفحص التشريحي للطيور النافقة حديثا."
+    },
+    {
+      "id": "flock",
+      "name": "نمط القطيع",
+      "description": "معلومة عن العمر أو الانتشار أو نسبة النفوق أو شكل المشكلة في القطيع."
+    },
+    {
+      "id": "history",
+      "name": "تاريخ وإدارة",
+      "description": "معلومة عن التحصين أو العلف أو المياه أو الفرشة أو الحرارة."
+    }
+  ]
+}

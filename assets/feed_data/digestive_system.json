@@ -1,0 +1,188 @@
+{
+  "digestive_organs": [
+    {
+      "name": "الفم والمنقار",
+      "english_name": "Mouth/Beak",
+      "function": "التقاط الطعام وتوجيهه للبلعوم",
+      "digestion_type": "ميكانيكي فقط",
+      "secretions": "لعاب قليل بدون إنزيمات"
+    },
+    {
+      "name": "اللسان",
+      "english_name": "Tongue",
+      "function": "تحريك الطعام نحو البلعوم",
+      "digestion_type": "ميكانيكي",
+      "secretions": "لا يوجد"
+    },
+    {
+      "name": "البلعوم",
+      "english_name": "Pharynx",
+      "function": "نقل الطعام من الفم للمريء",
+      "digestion_type": "لا يوجد هضم",
+      "secretions": "لا يوجد"
+    },
+    {
+      "name": "المريء",
+      "english_name": "Esophagus",
+      "function": "نقل الطعام للحوصلة أو المعدة",
+      "digestion_type": "لا يوجد",
+      "secretions": "مخاط للترطيب"
+    },
+    {
+      "name": "الحوصلة",
+      "arabic_name": "القولصة",
+      "english_name": "Crop",
+      "function": "تخزين مؤقت وترطيب الطعام",
+      "digestion_type": "تخمير بسيط للكربوهيدرات",
+      "secretions": "مخاط وبكتيريا مفيدة",
+      "absorbed_nutrients": "بعض السكريات البسيطة"
+    },
+    {
+      "name": "المعدة الغدية",
+      "english_name": "Proventriculus",
+      "function": "بداية الهضم الكيميائي للبروتين",
+      "digestion_type": "كيميائي",
+      "secretions": {
+        "HCl": "حمض الهيدروكلوريك - قتل البكتيريا وتهيئة البروتين",
+        "pepsin": "إنزيم الببسين - تكسير البروتين إلى ببتيدات"
+      },
+      "digested_nutrients": "البروتينات → ببتيدات صغيرة"
+    },
+    {
+      "name": "المعدة العضلية",
+      "arabic_name": "القونصة",
+      "english_name": "Gizzard",
+      "function": "طحن ميكانيكي للطعام الصلب",
+      "digestion_type": "ميكانيكي + كيميائي",
+      "secretions": "استمرار عصارات المعدة الغدية",
+      "digested_nutrients": "استمرار هضم البروتين وبعض الكربوهيدرات"
+    },
+    {
+      "name": "الاثني عشر",
+      "english_name": "Duodenum",
+      "function": "الهضم الكيميائي الرئيسي",
+      "digestion_type": "كيميائي",
+      "secretions": {
+        "pancreatic_juice": {
+          "amylase": "هضم النشا → جلوكوز",
+          "lipase": "هضم الدهون → أحماض دهنية + جليسرول",
+          "protease": "هضم البروتين → أحماض أمينية",
+          "bicarbonate": "معادلة حموضة المعدة"
+        },
+        "bile": {
+          "source": "الكبد",
+          "function": "استحلاب الدهون لتسهيل هضمها"
+        }
+      },
+      "digested_nutrients": {
+        "proteins": "أحماض أمينية",
+        "carbohydrates": "جلوكوز",
+        "fats": "أحماض دهنية + جليسرول"
+      }
+    },
+    {
+      "name": "الصائم واللفائفي",
+      "english_name": "Jejunum & Ileum",
+      "function": "الامتصاص الرئيسي للعناصر الغذائية",
+      "digestion_type": "امتصاص",
+      "absorbed_nutrients": {
+        "sugars": "جلوكوز، فركتوز، جالاكتوز",
+        "amino_acids": "جميع الأحماض الأمينية",
+        "fatty_acids": "أحماض دهنية قصيرة ومتوسطة",
+        "vitamins": {
+          "fat_soluble": "A, D, E, K",
+          "water_soluble": "B-complex, C"
+        },
+        "minerals": "كالسيوم، فوسفور، حديد، زنك، إلخ"
+      }
+    },
+    {
+      "name": "الأكياس المعوية",
+      "arabic_name": "الكيسين",
+      "english_name": "Ceca",
+      "function": "تخمير الألياف وإنتاج فيتامينات",
+      "digestion_type": "تخمير ميكروبي",
+      "secretions": "بكتيريا نافعة",
+      "products": {
+        "volatile_fatty_acids": "أحماض دهنية قصيرة السلسلة",
+        "vitamins": "فيتامين K وبعض فيتامينات B",
+        "water": "امتصاص الماء والأملاح"
+      }
+    },
+    {
+      "name": "القولون والمستقيم",
+      "english_name": "Colon & Rectum",
+      "function": "امتصاص الماء وتجهيز الفضلات",
+      "digestion_type": "امتصاص فقط",
+      "absorbed_nutrients": "الماء والأملاح المتبقية"
+    },
+    {
+      "name": "فتحة الإخراج",
+      "arabic_name": "المجمع",
+      "english_name": "Cloaca/Vent",
+      "function": "إخراج الفضلات الصلبة والسائلة",
+      "digestion_type": "لا يوجد",
+      "note": "فتحة مشتركة للفضلات والبيض والبول"
+    }
+  ],
+  "digestion_summary": {
+    "proteins": {
+      "start": "المعدة الغدية",
+      "enzymes": ["ببسين", "تريبسين", "كيموتريبسين", "بيبتيديز"],
+      "end_products": "أحماض أمينية",
+      "absorption_site": "الصائم واللفائفي"
+    },
+    "carbohydrates": {
+      "start": "الاثني عشر",
+      "enzymes": ["أميليز", "مالتيز", "سكريز", "لاكتيز"],
+      "end_products": "جلوكوز، فركتوز، جالاكتوز",
+      "absorption_site": "الصائم"
+    },
+    "fats": {
+      "start": "الاثني عشر",
+      "enzymes": ["ليباز"],
+      "helpers": "أملاح الصفراء",
+      "end_products": "أحماض دهنية + جليسرول",
+      "absorption_site": "الصائم واللفائفي"
+    },
+    "vitamins": {
+      "fat_soluble": {
+        "vitamins": ["A", "D", "E", "K"],
+        "absorption_site": "الصائم واللفائفي",
+        "requirement": "تحتاج للدهون والصفراء للامتصاص"
+      },
+      "water_soluble": {
+        "vitamins": ["B-complex", "C"],
+        "absorption_site": "الصائم",
+        "requirement": "امتصاص مباشر"
+      }
+    }
+  },
+  "performance_metrics": {
+    "FCR": {
+      "name": "معدل التحويل الغذائي",
+      "english": "Feed Conversion Ratio",
+      "formula": "كمية العلف المستهلكة (كجم) ÷ الزيادة في الوزن (كجم)",
+      "good_range": "1.5 - 1.8",
+      "interpretation": "كلما قل الرقم كان أفضل"
+    },
+    "EEF": {
+      "name": "معامل الكفاءة الأوروبي",
+      "english": "European Efficiency Factor",
+      "formula": "(الوزن الحي × نسبة البقاء) ÷ (FCR × العمر) × 100",
+      "evaluation": {
+        "excellent": "> 350",
+        "very_good": "300-349",
+        "good": "250-299",
+        "average": "200-249",
+        "poor": "< 200"
+      }
+    },
+    "PEF": {
+      "name": "معامل الكفاءة الأمريكي",
+      "english": "Production Efficiency Factor",
+      "formula": "(الوزن بالرطل × نسبة البقاء) ÷ (FCR × العمر) × 100",
+      "note": "يستخدم الرطل بدلاً من الكيلوجرام، لذلك الأرقام أكبر"
+    }
+  }
+}

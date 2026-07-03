@@ -1,0 +1,265 @@
+{
+  "vitamins": {
+    "fat_soluble": [
+      {
+        "name": "فيتامين أ",
+        "english_name": "Vitamin A",
+        "chemical_name": "ريتينول",
+        "unit": "IU/kg",
+        "requirement": {
+          "starter": "12000",
+          "grower": "10000",
+          "finisher": "8000"
+        },
+        "functions": [
+          "النمو الطبيعي للخلايا والأنسجة",
+          "سلامة الجهاز التنفسي والهضمي",
+          "الرؤية الليلية",
+          "تقوية المناعة"
+        ],
+        "deficiency_symptoms": [
+          "التهابات العين",
+          "جفاف الأنف والقصبة الهوائية",
+          "ضعف النمو",
+          "انخفاض معدل الفقس"
+        ],
+        "therapeutic_uses": [
+          "أمراض تنفسية (نيوكاسل، كوريزا)",
+          "التهابات العين",
+          "بطء النمو",
+          "بعد التحصينات"
+        ]
+      },
+      {
+        "name": "فيتامين د3",
+        "english_name": "Vitamin D3",
+        "chemical_name": "كوليكالسيفيرول",
+        "unit": "IU/kg",
+        "requirement": {
+          "starter": "3000",
+          "grower": "2500",
+          "finisher": "2000"
+        },
+        "functions": [
+          "تنظيم امتصاص الكالسيوم والفوسفور",
+          "تكوين العظام",
+          "قوة قشرة البيض"
+        ],
+        "deficiency_symptoms": [
+          "لين العظام",
+          "ضعف قشرة البيض",
+          "تشوه الأرجل"
+        ],
+        "therapeutic_uses": [
+          "لين العظام والكساح",
+          "ضعف قشرة البيض",
+          "مشاكل الأرجل"
+        ]
+      },
+      {
+        "name": "فيتامين هـ",
+        "english_name": "Vitamin E",
+        "chemical_name": "توكوفيرول",
+        "unit": "IU/kg",
+        "requirement": {
+          "starter": "50",
+          "grower": "30",
+          "finisher": "25"
+        },
+        "functions": [
+          "مضاد أكسدة قوي",
+          "تقوية الجهاز المناعي",
+          "الخصوبة والتكاثر"
+        ],
+        "deficiency_symptoms": [
+          "شلل وتشوهات عصبية",
+          "ضمور عضلي",
+          "انخفاض الخصوبة"
+        ],
+        "therapeutic_uses": [
+          "ضعف المناعة",
+          "بعد التحصينات",
+          "تسمم غذائي",
+          "ضعف الخصوبة"
+        ]
+      },
+      {
+        "name": "فيتامين ك",
+        "english_name": "Vitamin K",
+        "chemical_name": "فيلوكينون",
+        "unit": "mg/kg",
+        "requirement": {
+          "starter": "2",
+          "grower": "1.5",
+          "finisher": "1"
+        },
+        "functions": [
+          "تجلط الدم الطبيعي",
+          "تقليل النزيف",
+          "سلامة الأوعية الدموية"
+        ],
+        "deficiency_symptoms": [
+          "نزيف تحت الجلد",
+          "نقاط دم في اللحم",
+          "تأخر تجلط الدم"
+        ],
+        "therapeutic_uses": [
+          "النزيف بعد الإصابة",
+          "دم في الفضلات",
+          "بعد استخدام مضادات حيوية قوية"
+        ]
+      }
+    ],
+    "water_soluble": [
+      {
+        "name": "فيتامين ب1",
+        "english_name": "Vitamin B1",
+        "chemical_name": "ثيامين",
+        "unit": "mg/kg",
+        "requirement": "2",
+        "functions": ["التمثيل الغذائي للكربوهيدرات", "وظائف الأعصاب"]
+      },
+      {
+        "name": "فيتامين ب2",
+        "english_name": "Vitamin B2",
+        "chemical_name": "ريبوفلافين",
+        "unit": "mg/kg",
+        "requirement": "4",
+        "functions": ["إنتاج الطاقة", "نمو الأنسجة"]
+      },
+      {
+        "name": "فيتامين ب3",
+        "english_name": "Vitamin B3",
+        "chemical_name": "نياسين",
+        "unit": "mg/kg",
+        "requirement": "40",
+        "functions": ["التمثيل الغذائي للطاقة", "صحة الجلد والريش"]
+      },
+      {
+        "name": "فيتامين ب5",
+        "english_name": "Vitamin B5",
+        "chemical_name": "حمض البانتوثينيك",
+        "unit": "mg/kg",
+        "requirement": "12",
+        "functions": ["إنتاج الطاقة", "مقاومة الإجهاد"]
+      },
+      {
+        "name": "فيتامين ب6",
+        "english_name": "Vitamin B6",
+        "chemical_name": "بيريدوكسين",
+        "unit": "mg/kg",
+        "requirement": "3",
+        "functions": ["التمثيل الغذائي للبروتين", "تكوين الدم"]
+      },
+      {
+        "name": "فيتامين ب7",
+        "english_name": "Vitamin B7",
+        "chemical_name": "بيوتين",
+        "unit": "mg/kg",
+        "requirement": "0.15",
+        "functions": ["التمثيل الغذائي للدهون", "صحة الجلد"]
+      },
+      {
+        "name": "فيتامين ب9",
+        "english_name": "Vitamin B9",
+        "chemical_name": "حمض الفوليك",
+        "unit": "mg/kg",
+        "requirement": "1",
+        "functions": ["تكوين الدم", "نمو الخلايا"]
+      },
+      {
+        "name": "فيتامين ب12",
+        "english_name": "Vitamin B12",
+        "chemical_name": "سيانوكوبالامين",
+        "unit": "mcg/kg",
+        "requirement": "10",
+        "functions": ["تكوين الدم", "الأعصاب"]
+      },
+      {
+        "name": "فيتامين ج",
+        "english_name": "Vitamin C",
+        "chemical_name": "حمض الأسكوربيك",
+        "unit": "mg/kg",
+        "requirement": "0-50",
+        "functions": ["مضاد أكسدة", "مقاومة الإجهاد الحراري"],
+        "therapeutic_uses": ["الإجهاد الحراري", "بعد التحصينات", "بعد النقل"]
+      }
+    ]
+  },
+  "minerals": {
+    "macro_minerals": [
+      {
+        "name": "الكالسيوم",
+        "english_name": "Calcium",
+        "requirement_percentage": "0.9-1.2%",
+        "functions": ["تكوين العظام", "قشرة البيض", "تجلط الدم"],
+        "sources": ["الحجر الجيري", "مسحوق العظم"]
+      },
+      {
+        "name": "الفوسفور",
+        "english_name": "Phosphorus",
+        "requirement_percentage": "0.45-0.7%",
+        "functions": ["تكوين العظام", "التمثيل الغذائي للطاقة"],
+        "sources": ["فوسفات ثنائي الكالسيوم", "مسحوق العظم"]
+      },
+      {
+        "name": "الصوديوم",
+        "english_name": "Sodium",
+        "requirement_percentage": "0.15-0.2%",
+        "functions": ["توازن السوائل", "ضغط الدم"],
+        "sources": ["ملح الطعام"]
+      },
+      {
+        "name": "الكلور",
+        "english_name": "Chlorine",
+        "requirement_percentage": "0.15-0.2%",
+        "functions": ["توازن الحمضي القلوي", "الهضم"],
+        "sources": ["ملح الطعام"]
+      }
+    ],
+    "trace_minerals": [
+      {
+        "name": "الحديد",
+        "english_name": "Iron",
+        "requirement_mg_per_kg": "80",
+        "functions": ["تكوين الهيموجلوبين", "نقل الأكسجين"],
+        "deficiency": "أنيميا، شحوب العرف"
+      },
+      {
+        "name": "الزنك",
+        "english_name": "Zinc",
+        "requirement_mg_per_kg": "40-75",
+        "functions": ["النمو", "المناعة", "التئام الجروح"],
+        "deficiency": "ضعف النمو، تشوه الريش"
+      },
+      {
+        "name": "النحاس",
+        "english_name": "Copper",
+        "requirement_mg_per_kg": "8",
+        "functions": ["تكوين الدم", "العظام"],
+        "deficiency": "أنيميا، ضعف العظام"
+      },
+      {
+        "name": "المنجنيز",
+        "english_name": "Manganese",
+        "requirement_mg_per_kg": "60-120",
+        "functions": ["نمو العظام", "الغضاريف"],
+        "deficiency": "انزلاق الوتر، تشوه العظام"
+      },
+      {
+        "name": "السيلينيوم",
+        "english_name": "Selenium",
+        "requirement_mg_per_kg": "0.15-0.3",
+        "functions": ["مضاد أكسدة مع فيتامين E", "المناعة"],
+        "deficiency": "ضمور عضلي، ضعف المناعة"
+      },
+      {
+        "name": "اليود",
+        "english_name": "Iodine",
+        "requirement_mg_per_kg": "0.35",
+        "functions": ["هرمونات الغدة الدرقية", "النمو"],
+        "deficiency": "تضخم الغدة الدرقية"
+      }
+    ]
+  }
+}

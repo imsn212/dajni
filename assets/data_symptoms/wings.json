@@ -1,0 +1,45 @@
+{
+  "id": "wings",
+  "label": "الأجنحة",
+  "description": "الأجنحة تحتوي على عضلات الطيران والعظام والريش المهم للحركة",
+  "normal_images": [
+    {
+      "id": "wing_bones",
+      "label": "عظام الجناح",
+      "path": "assets/images/wings/wing_bones_normal.jpg"
+    },
+    {
+      "id": "flight_muscles",
+      "label": "عضلات الطيران",
+      "path": "assets/images/wings/flight_muscles_normal.jpg"
+    },
+    {
+      "id": "wing_feathers",
+      "label": "ريش الجناح",
+      "path": "assets/images/wings/wing_feathers_normal.jpg"
+    },
+    {
+      "id": "wing_joints",
+      "label": "مفاصل الجناح",
+      "path": "assets/images/wings/wing_joints_normal.jpg"
+    }
+  ],
+  "sub_parts": [
+    {
+      "id": "wing_bones",
+      "file": "assets/data_symptoms/wings/wing_bones.json"
+    },
+    {
+      "id": "flight_muscles",
+      "file": "assets/data_symptoms/wings/flight_muscles.json"
+    },
+    {
+      "id": "wing_feathers",
+      "file": "assets/data_symptoms/wings/wing_feathers.json"
+    },
+    {
+      "id": "wing_joints",
+      "file": "assets/data_symptoms/wings/wing_joints.json"
+    }
+  ]
+}

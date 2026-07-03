@@ -1,0 +1,490 @@
+{
+  "_comment": "ملف بيانات مرض الالتهاب الشعبي المعدي",
+  "_usage": "يتم استدعاء هذا الملف عبر المعرّف من ملفات الأعراض",
+  "id": "infectious_bronchitis",
+  "name": "الالتهاب الشعبي المعدي",
+  "section": "respiratory",
+  "description": "الالتهاب الشعبي المعدي مرض فيروسي حاد وشديد العدوى يصيب الدجاج، ويسببه فيروس كورونا الطيور. يبدأ غالبا كمرض تنفسي يسبب عطس وكحة وإفرازات وصعوبة تنفس، لكنه قد يؤثر أيضا على الكلى في بعض العترات، وعلى قناة البيض وجودة البيض في الدجاج البياض. ينتشر بسرعة داخل القطيع عن طريق الرذاذ التنفسي والأدوات الملوثة، لذلك يعتمد التحكم فيه على التحصين المناسب والأمن الحيوي الجيد.",
+  "anatomical_description": [
+    {
+      "title": "القصبة الهوائية ",
+      "findings": [
+        "احتقان ",
+        "وجود إفرازات مصلية أو مخاطية ",
+        "في الحالات الشديدة قد توجد إفرازات متجبنة",
+        "قد يظهر انسداد جزئي نتيجة تجمع الإفرازات"
+      ]
+    },
+    {
+      "title": "الأنف والجيوب الأنفية ",
+      "findings": [
+        "إفرازات مائية أو مخاطية",
+        "تورم بسيط في الجيوب",
+        "صعوبة في التنفس"
+      ]
+    },
+    {
+      "title": "الرئتين",
+      "findings": [
+        "احتقان",
+        "تأثر في عملية التنفس",
+        "عادة تكون الإصابة أقل وضوحًا من القصبة الهوائية"
+      ]
+    },
+    {
+      "title": "الأكياس الهوائية ",
+      "findings": [
+        "وجود إفراز رغوي ",
+        "فقدان الشفافية ",
+        "زيادة سمك الجدار",
+        "التهاب الأكياس الهوائية "
+      ]
+    },
+    {
+      "title": "مضاعفات العدوى البكتيرية الثانوية",
+      "findings": [
+        "إفرازات متجبنة في الأكياس الهوائية ",
+        "التهاب حول الكبد ",
+        "التهاب غشاء القلب",
+        "زيادة شدة الأعراض التنفسية"
+      ]
+    },
+    {
+      "title": "الكلى ",
+      "findings": [
+        "تضخم الكلى ",
+        "لون باهت",
+        "امتلاء الأنابيب والحالب باليوريات ",
+        "اتساع الحالب ",
+        "قد تحتوي على حصوات ",
+        "في الحالات المزمنة قد يحدث ضمور في الكلى "
+      ]
+    },
+    {
+      "title": "الجهاز البولي ",
+      "findings": [
+        "تراكم اليوريات نتيجة تلف الكلى ",
+        "جفاف يؤدي إلى زيادة الترسيب",
+        "قد يسبب زيادة معدل النفوق"
+      ]
+    },
+    {
+      "title": "الجهاز التناسلي ",
+      "findings": [
+        "تلف قناة البيض ",
+        "قصر أو ضمور قناة البيض ",
+        "تكون قناة بيض كيسية ",
+        "ضمور المبيض ",
+        "متلازمة الدجاج الكاذب ",
+        "انخفاض إنتاج البيض"
+      ]
+    },
+    {
+      "title": "البيض",
+      "findings": [
+        "قشرة غير منتظمة أو مجعدة",
+        "تشوه في الشكل ",
+        "قشرة ضعيفة أو لينة ",
+        "اختلاف في الحجم",
+        "بياض البيض يكون مائي وخفيف ",
+        "عدم وضوح الفرق بين البياض السميك والخفيف",
+        "انخفاض جودة البيض وصلاحيته للتفريخ"
+      ]
+    },
+    {
+      "title": "الإصابة المبكرة ",
+      "findings": [
+        "تلف دائم في قناة البيض",
+        "عدم القدرة على إنتاج البيض لاحقًا",
+        "ظهور دجاج كاذب (يظهر الدجاج و كأنه يبيض و لكن بدون بدون انتاج بيض فعلي )"
+      ]
+    },
+    {
+      "title": "الحالات الشديدة ",
+      "findings": [
+        "إصابة تنفسية شديدة",
+        "تأثر الكلى بشكل واضح ",
+        "تأثر الجهاز التناسلي",
+        "انخفاض الإنتاج بشكل كبير",
+        "زيادة معدل النفوق خاصة مع العدوى الثانوية"
+      ]
+    }
+  ],
+  "complications": [
+    {
+      "title": "العدوى البكتيرية الثانوية ",
+      "findings": [
+        "التهاب الأكياس الهوائية المتجبن",
+        "التهاب حول الكبد ",
+        "التهاب غشاء القلب ",
+        "زيادة شدة الأعراض التنفسية",
+        "زيادة معدل النفوق"
+      ]
+    },
+    {
+      "title": "المضاعفات الكلوية ",
+      "findings": [
+        "تراكم اليوريات في الكلى والحالب",
+        "تضخم الكلى",
+        "تلف دائم في الكلى يؤدي إلى الفشل الكلوي",
+        "زيادة معدل النفوق بسبب الجفاف والتسمم"
+      ]
+    },
+    {
+      "title": "المضاعفات التناسلية ",
+      "findings": [
+        "تلف قناة البيض بشكل دائم",
+        "عدم القدرة على إنتاج البيض",
+        "ظهور دجاج كاذب"
+      ]
+    },
+    {
+      "title": "تأخر النمو وضعف الأداء",
+      "findings": [
+        "انخفاض استهلاك العلف والماء أثناء المرض",
+        "تأخر النمو في بداري التسمين",
+        "زيادة شدة الخسائر عند وجود عدوى ثانوية أو سوء تهوية",
+        "تدهور جودة البيض في القطعان البياضة"
+      ]
+    }
+  ],
+  "symptoms": [
+    "عطس وكحة متكررة",
+    "صعوبة في التنفس مع أصوات صفير",
+    "إفرازات أنفية وعينية",
+    "خمول وفقدان شهية",
+    "انخفاض إنتاج البيض",
+    "بيض بقشرة مشوهة أو رقيقة أو بدون قشرة",
+    "عطش شديد وإسهال مائي (في الإصابة الكلوية)",
+    "تأخر في النمو عند الكتاكيت"
+  ],
+  "causes": [
+    "فيروس الالتهاب الشعبي المعدي، وهو فيروس كورونا يصيب الدجاج",
+    "انتقال مباشر عبر الرذاذ التنفسي",
+    "أدوات ومعدات ملوثة",
+    "انتقال عبر الهواء لمسافات قصيرة"
+  ],
+  "prevention": [
+    "تحصين الكتاكيت بلقاح التهاب الشعب المعدي الحي مثل إتش 120 أو ما 5 في عمر يوم أو خلال أول أسبوع حسب برنامج المزرعة",
+    "جرعة منشطة غالبا في عمر 12 - 16 يوم حسب ضغط العدوى ونوع اللقاح المستخدم",
+    "في المناطق التي ينتشر فيها عترات متحورة قد يضاف لقاح مناسب مثل عترة 4/91 أو عترة محلية حسب البرنامج الوقائي",
+    "استخدام ماء نظيف خال من الكلور عند التحصين في ماء الشرب",
+    "تجنب الخلط العشوائي بين اللقاحات أو استخدام عترات غير مناسبة للمنطقة",
+    "منع دخول طيور أو معدات ملوثة إلى العنبر",
+    "الحفاظ على تهوية جيدة وفرشة جافة لتقليل شدة الأعراض التنفسية"
+  ],
+  "treatment": "لا يوجد علاج يقضي على فيروس التهاب الشعب المعدي داخل الطائر. التعامل العملي يكون بدعم التنفس والكلى، تحسين التهوية والتدفئة، وتقليل العدوى البكتيرية الثانوية عند ظهورها. التحصين المناسب مع الأمن الحيوي هو أساس السيطرة على المرض.",
+  "treatment_steps": [
+    "تحسين التهوية مع تجنب تيارات الهواء الباردة",
+    "تقديم إلكتروليتات وفيتامينات لمدة 3 - 5 أيام",
+    "رفع درجة حرارة التحضين أو التدفئة قليلا عند وجود برد أو تجمع للطيور",
+    "تشجيع استهلاك المياه وتقليل الأملاح الزائدة خصوصا في الحالات الكلوية",
+    "استخدام مضاد بكتيري فقط عند ظهور عدوى ثانوية واضحة",
+    "التخلص السريع من النافق وتنظيف المشارب والعلافات باستمرار",
+    "مراجعة برنامج التحصين للدفعات التالية"
+  ],
+  "medications": [
+    {
+      "name": "إلكتروليتات وأملاح تعويضية",
+      "active_ingredient": "صوديوم + بوتاسيوم + بيكربونات أو سترات + جلوكوز",
+      "route": "في ماء الشرب",
+      "dosage": "1 جم/لتر ماء أو حسب تركيز المنتج",
+      "duration": "3 - 5 أيام",
+      "notes": "مفيدة مع الجفاف أو العترات التي تؤثر على الكلى"
+    },
+    {
+      "name": "فيتامينات تنفسية ومضادات أكسدة",
+      "active_ingredient": "فيتامين أ + د3 + هـ + ج",
+      "route": "في ماء الشرب",
+      "dosage": "1 مل/لتر ماء أو حسب تركيز المنتج",
+      "duration": "3 - 5 أيام",
+      "notes": "دعم للأغشية المخاطية والمناعة ولا يقتل الفيروس"
+    },
+    {
+      "name": "دوكسيسيكلين للعدوى الثانوية",
+      "active_ingredient": "دوكسيسيكلين",
+      "route": "في ماء الشرب",
+      "dosage": "10 - 20 مجم مادة فعالة/كجم وزن حي يوميا أو حسب تركيز المنتج",
+      "duration": "3 - 5 أيام",
+      "notes": "للعدوى البكتيرية الثانوية فقط، مع الالتزام بفترة السحب"
+    },
+    {
+      "name": "أموكسيسيلين للعدوى الثانوية",
+      "active_ingredient": "أموكسيسيلين",
+      "route": "في ماء الشرب",
+      "dosage": "10 - 20 مجم مادة فعالة/كجم وزن حي يوميا أو حسب تركيز المنتج",
+      "duration": "3 - 5 أيام",
+      "notes": "بديل عند ظهور إفرازات صديدية أو التهاب أكياس هوائية ثانوي، مع الالتزام بفترة السحب"
+    },
+    {
+      "name": "دعم كلوي في الحالات الكلوية",
+      "active_ingredient": "فيتامينات + إلكتروليتات مع تقليل الأملاح الزائدة",
+      "route": "في ماء الشرب",
+      "dosage": "حسب تركيز المنتج المستخدم",
+      "duration": "3 - 5 أيام",
+      "notes": "يفيد عند وجود تضخم كلى أو ترسيب يورات ولا يعتبر علاجا للفيروس"
+    },
+    {
+      "name": "برنامج تحصين التهاب الشعب المعدي",
+      "active_ingredient": "لقاح حي إتش 120 أو ما 5، وقد تضاف عترة 4/91 أو عترة مناسبة حسب المنطقة",
+      "route": "رش خشن أو تقطير أو ماء الشرب",
+      "dosage": "جرعة لقاحية واحدة لكل طائر حسب كتالوج اللقاح",
+      "duration": "عمر يوم ثم 12 - 16 يوم غالبا حسب ضغط العدوى",
+      "notes": "اختيار العترة مهم جدا لأن الحماية تختلف حسب العترة المنتشرة في المنطقة"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/1.jpg",
+      "label": "إفرازات مخاطية بالقصبة الهوائية"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/2.jpg",
+      "label": "انتفاخ البطن نتيجة تجمع سوائل"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/3.jpg",
+      "label": "ترسيبات يورات بيضاء على الأعضاء"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/4.jpg",
+      "label": "التهاب شديد في الرئة مع احتقان"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/5.jpg",
+      "label": "خمول وهبوط عام في الطائر"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/6.jpg",
+      "label": "تجمع الطيور مع خمول وانخفاض النشاط"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/7.jpg",
+      "label": "ريش منفوش وخمول"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/8.jpg",
+      "label": "ضعف عام وقلة الحركة"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/9.jpg",
+      "label": "احتقان في الأنسجة الداخلية"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/10.jpg",
+      "label": "ترسيبات ليفية على الأعضاء"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/11.jpg",
+      "label": "إفرازات صديدية بالقصبة الهوائية"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/12.jpg",
+      "label": "انسداد جزئي بالقصبة الهوائية بإفرازات"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/13.jpg",
+      "label": "احتقان الرئتين مع نزيف بسيط"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/14.jpg",
+      "label": "التهاب الأكياس الهوائية"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/15.jpg",
+      "label": "تليف والتصاقات في الأكياس الهوائية"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/16.jpg",
+      "label": "احتقان شديد في الرئتين"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/17.jpg",
+      "label": "إفرازات ليفية على سطح الرئة"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/18.jpg",
+      "label": "تضخم والتهاب الرئتين"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/19.jpg",
+      "label": "احتقان الأوعية الدموية بالرئة"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/20.jpg",
+      "label": "تغير لون الرئة نتيجة الالتهاب"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/21.jpg",
+      "label": "ترسيبات يورات بيضاء على الكلى في العترات الكلوية"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/22.jpg",
+      "label": "احتقان ونزيف في الرئتين مع إفرازات"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/23.jpg",
+      "label": "إفرازات صديدية والتهاب جلدي نتيجة عدوى ثانوية"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/24.jpg",
+      "label": "ضعف عام وخمول في الدجاج البياض"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/25.jpg",
+      "label": "هبوط وخمول مع انتفاش الريش"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/26.jpg",
+      "label": "انخفاض إنتاج البيض"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/27.jpg",
+      "label": "اختلاف أحجام البيض"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/28.jpg",
+      "label": "تشوهات في قشرة البيض"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/29.jpg",
+      "label": "بيضة بدون قشرة"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/30.jpg",
+      "label": "بياض مائي"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/31.jpg",
+      "label": "تأثير الالتهاب الشعبي المعدي على جودة البيض"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/32.jpg",
+      "label": "بيض صغير الحجم"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/33.jpg",
+      "label": "تشوه شكل البيض الخارجي"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/34.jpg",
+      "label": "خشونة قشرة البيض"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/35.jpg",
+      "label": "بيض ضعيف القشرة وسهل الكسر"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/36.jpg",
+      "label": "اختلاف لون القشرة"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/37.jpg",
+      "label": "انفصال الصفار بسهولة وضعف جودته"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/38.jpg",
+      "label": "سيولة البياض"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/39.jpg",
+      "label": "صفار صغير الحجم أو غير طبيعي"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/40.jpg",
+      "label": "قشرة بيض هشة مع تشققات"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/41.jpg",
+      "label": "ضمور قناة البيض مع وجود بويضات غير طبيعية"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/42.jpg",
+      "label": "وجود بيضة محتبسة داخل قناة البيض مع تشوهات"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/43.jpg",
+      "label": "تجمع سوائل داخل قناة البيض وتحولها لشكل كيسي"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/44.jpg",
+      "label": "استسقاء شديد وتجمع سوائل في قناة البيض"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/45.jpg",
+      "label": "تضخم غير طبيعي في البطن بسبب مشاكل تناسلية"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/46.jpg",
+      "label": "نزيف والتهاب في الجهاز التناسلي"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/47.jpg",
+      "label": "بيضة غير مكتملة داخل الجسم"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/48.jpg",
+      "label": "التصاقات داخل التجويف البطني"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/49.jpg",
+      "label": "مبيض كيسي غير نشط"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/50.jpg",
+      "label": "تجمع بويضات متحوصلة داخل البطن"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/51.jpg",
+      "label": "مبيض غير طبيعي مع بويضات غير منتظمة"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/52.jpg",
+      "label": "تمزق بويضات داخل التجويف البطني مع التهاب صفاري"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/53.jpg",
+      "label": "تراكم صفار البيض داخل البطن مع التهاب"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/54.jpg",
+      "label": "التهاب شديد بالبطن نتيجة وضع داخلي للبيض"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/55.jpg",
+      "label": "وجود صفار متحلل داخل التجويف البطني"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/56.jpg",
+      "label": "تغيرات مرضية متعددة في المبيض وقناة البيض"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/57.jpg",
+      "label": "بطن منتفخة مع وقفة تشبه وقفة البطريق"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/58.jpg",
+      "label": "وقفة البطريق بسبب مشاكل الجهاز التناسلي"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/59.jpg",
+      "label": "إفرازات خضراء متجبنة في العضلات نتيجة عدوى ثانوية"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/60.jpg",
+      "label": "تشوهات جنينية نتيجة الالتهاب الشعبي المعدي"
+    },
+    {
+      "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/61.jpg",
+      "label": "تشوهات جنينية(تقزم و انحناء الجنين)"
+    }
+  ],
+  "severity": "متوسط إلى شديد",
+  "contagious": true,
+  "mortality_rate": "عادة منخفضة (5 - 25%)، لكنها قد ترتفع مع العدوى المشتركة أو في الأعمار الصغيرة",
+  "incubation_period": "18 - 36 ساعة",
+  "infection_age": "جميع الأعمار",
+  "economic_impact": "متوسط إلى عالي - انخفاض إنتاج البيض وتشوهه، تباطؤ النمو",
+  "treatment_cost": "متوسط - يعتمد على شدة العدوى",
+  "recovery_time": "1-3 أسابيع حسب شدة الإصابة"
+}

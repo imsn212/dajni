@@ -1,0 +1,952 @@
+{
+  "version": 1,
+  "id": "general",
+  "name": "الأعراض العامة في بداري التسمين",
+  "category": "general",
+  "purpose": "ملف تشخيصي مركزي يربط الأعراض العامة مثل الخمول وضعف الشهية والتفاوت والشحوب بالأمراض المحتملة في بداري التسمين مع العمر بالأيام والأسابيع وأسئلة تأكيدية تساعد على توجيه التشخيص.",
+  "usage_notes": [
+    "الأعراض العامة لا تكفي وحدها للتشخيص، لكنها مهمة جدا كبداية قبل اختيار عرض متخصص مثل الإسهال أو التنفس أو العرج.",
+    "العمر مكتوب بالأيام والأسابيع لكي يستخدم الملف في التشخيص وبرنامج التربية.",
+    "الأوزان من 1 إلى 10؛ الرقم الأعلى يعني أن العرض أقوى في ترجيح المرض عند وجود العلامات المصاحبة."
+  ],
+  "symptoms": [
+    {
+      "id": "lethargy_depression",
+      "name": "خمول أو كسل عام",
+      "question_text": "هل القطيع خامل أو الطيور واقفة منفوشة وقليلة الحركة؟",
+      "category": "general",
+      "base_weight": 6,
+      "age_days_range": { "min": 1, "max": 49 },
+      "age_weeks_range": { "min": 1, "max": 7 },
+      "visible_cues": [
+        "طيور ساكنة أو منفوشة",
+        "قلة حركة حول العلف والماء",
+        "تجمع أو انعزال بعض الطيور"
+      ],
+      "important_note": "الخمول عرض مشترك جدا، ويجب ربطه بسرعة الانتشار والنفوق والإسهال والتنفس والعمر.",
+      "diseases": [
+        {
+          "disease_id": "gumboro",
+          "strength": 8,
+          "age_days_range": { "min": 21, "max": 42 },
+          "age_weeks_range": { "min": 3, "max": 6 },
+          "age_note": "يرتفع في عمر 3 إلى 6 أسابيع مع إسهال مائي وغدة فابريشيوس متغيرة.",
+          "when_to_suspect": [
+            "خمول وانتفاش ريش في عمر 3 إلى 6 أسابيع",
+            "إسهال مائي",
+            "نقر أو اتساخ حول المجمع",
+            "زيادة نفوق أو كبت مناعة بعد الحالة"
+          ],
+          "confirming_signs": [
+            "غدة فابريشيوس متضخمة أو نازفة في البداية",
+            "ضمور الغدة لاحقا",
+            "نزف عضلات الصدر أو الفخذ أحيانا"
+          ],
+          "weakening_signs": [
+            "العمر أقل من أسبوع مع سرة ملتهبة",
+            "أعراض تنفسية وعصبية واضحة مع إسهال أخضر"
+          ],
+          "differentiation_note": "الخمول في عمر 3 إلى 6 أسابيع مع تغير غدة فابريشيوس يوجه بقوة لجمبورو."
+        },
+        {
+          "disease_id": "coccidiosis",
+          "strength": 7,
+          "age_days_range": { "min": 14, "max": 42 },
+          "age_weeks_range": { "min": 2, "max": 6 },
+          "age_note": "يرتفع بعد الأسبوع الثاني مع الفرشة الرطبة أو ضعف برنامج الكوكسيديا.",
+          "when_to_suspect": [
+            "خمول مع إسهال دموي أو بني",
+            "انتفاش ريش",
+            "فرشة رطبة",
+            "ضعف نمو وتفاوت"
+          ],
+          "confirming_signs": [
+            "نزف أو التهاب في الأمعاء أو الأعورين",
+            "استجابة لعلاج كوكسيديا مناسب",
+            "وجود أكثر من طائر بنفس الصورة"
+          ],
+          "weakening_signs": [
+            "غياب آفات الأمعاء",
+            "أعراض تنفسية أو عصبية هي المسيطرة"
+          ],
+          "differentiation_note": "الخمول مع إسهال دموي أو آفات أمعاء يرفع الكوكسيديا."
+        },
+        {
+          "disease_id": "newcastle",
+          "strength": 7,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يظهر في أي عمر داخل التسمين، ويزيد مع ضعف التحصين أو ضغط وبائي.",
+          "when_to_suspect": [
+            "خمول شديد مع أعراض تنفسية",
+            "إسهال أخضر",
+            "أعراض عصبية",
+            "نفوق مرتفع أو انتشار سريع"
+          ],
+          "confirming_signs": [
+            "نزف في المعدة الغدية أو الأعورين",
+            "أعراض عصبية وتنفسية معا",
+            "انتشار سريع في القطيع"
+          ],
+          "weakening_signs": [
+            "خمول فقط بدون أعراض تنفسية أو عصبية أو نفوق",
+            "آفات أمعاء نوعية للكوكسيديا أو النخري"
+          ],
+          "differentiation_note": "النيوكاسل لا يترجح من الخمول وحده؛ يحتاج تنفس أو إسهال أخضر أو عصبي أو نفوق."
+        },
+        {
+          "disease_id": "mycotoxicosis",
+          "strength": 6,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يظهر في أي عمر حسب العلف ومدة التعرض.",
+          "when_to_suspect": [
+            "خمول مع تفاوت نمو",
+            "ضعف شهية متدرج",
+            "كبت مناعة أو أمراض ثانوية",
+            "علف رطب أو متزنخ أو سيئ التخزين"
+          ],
+          "confirming_signs": [
+            "تغيرات كبد أو كلى",
+            "تحسن بعد تغيير العلف ورابط سموم",
+            "تزامن المشكلة مع دفعة علف"
+          ],
+          "weakening_signs": [
+            "بداية حادة جدا مع زرقة ونفوق",
+            "آفة مرضية محددة واضحة مثل دم في الأعورين"
+          ],
+          "differentiation_note": "السموم الفطرية غالبا تعطي صورة عامة مزمنة نسبيا مع تفاوت وكبت مناعة."
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "id": "lethargy_age_bursa_check",
+          "question": "هل العمر 3 إلى 6 أسابيع مع إسهال مائي أو غدة فابريشيوس متغيرة؟",
+          "yes_boost": [
+            { "disease_id": "gumboro", "boost": 0.30 }
+          ],
+          "no_penalty": []
+        },
+        {
+          "id": "lethargy_green_respiratory_nervous",
+          "question": "هل مع الخمول إسهال أخضر أو أعراض تنفسية أو عصبية؟",
+          "yes_boost": [
+            { "disease_id": "newcastle", "boost": 0.30 }
+          ],
+          "no_penalty": []
+        }
+      ]
+    },
+    {
+      "id": "poor_appetite_feed_drop",
+      "name": "ضعف شهية أو انخفاض استهلاك العلف",
+      "question_text": "هل استهلاك العلف قل بشكل واضح؟",
+      "category": "general",
+      "base_weight": 6,
+      "age_days_range": { "min": 1, "max": 49 },
+      "age_weeks_range": { "min": 1, "max": 7 },
+      "visible_cues": [
+        "علف متبقي أكثر من المعتاد",
+        "طيور لا تتزاحم على العلف",
+        "هبوط وزن أو توقف نمو"
+      ],
+      "important_note": "انخفاض العلف يحدث في أغلب الأمراض، ويصبح مفيدا عندما نعرف هل السبب حرارة أو أمعاء أو تنفس أو سموم.",
+      "diseases": [
+        {
+          "disease_id": "heat_stress",
+          "strength": 8,
+          "age_days_range": { "min": 7, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "يزيد مع الحرارة والعمر والكثافة، ويظهر بسرعة في التسمين.",
+          "when_to_suspect": [
+            "قلة علف مع حرارة عالية",
+            "لهاث وفرد أجنحة",
+            "زيادة شرب وبلل فرشة",
+            "تحسن مع التبريد والتهوية"
+          ],
+          "confirming_signs": [
+            "ارتباط بوقت الحر",
+            "توزيع الطيور بعيدا عن الحرارة",
+            "غياب آفات عدوى نوعية"
+          ],
+          "weakening_signs": [
+            "ظهور في جو مناسب بدون لهاث",
+            "إسهال دموي أو أعراض تنفسية وبائية واضحة"
+          ],
+          "differentiation_note": "قلة العلف مع لهاث وحرارة مرتفعة غالبا إدارة حرارة قبل مرض معدي."
+        },
+        {
+          "disease_id": "necrotic_enteritis",
+          "strength": 7,
+          "age_days_range": { "min": 14, "max": 35 },
+          "age_weeks_range": { "min": 2, "max": 5 },
+          "age_note": "شائع في عمر 2 إلى 5 أسابيع بعد كوكسيديا أو خلل علف.",
+          "when_to_suspect": [
+            "هبوط أكل مفاجئ",
+            "إسهال بني أو كريه",
+            "نفوق مفاجئ",
+            "تاريخ كوكسيديا أو تغيير علف"
+          ],
+          "confirming_signs": [
+            "غشاء بني أو أصفر على بطانة الأمعاء",
+            "أمعاء هشة ومنتفخة",
+            "رائحة كريهة"
+          ],
+          "weakening_signs": [
+            "قلة علف مرتبطة بالحر فقط",
+            "غياب آفات الأمعاء"
+          ],
+          "differentiation_note": "النخري يسبب هبوطا حادا في الأداء مع آفات أمعاء ونفوق."
+        },
+        {
+          "disease_id": "mycotoxicosis",
+          "strength": 7,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يظهر في أي عمر حسب جودة العلف.",
+          "when_to_suspect": [
+            "ضعف شهية تدريجي",
+            "تفاوت نمو",
+            "علف سيئ التخزين",
+            "أمراض ثانوية أو كبت مناعة"
+          ],
+          "confirming_signs": [
+            "تغيرات كبد أو كلى",
+            "تحسن بعد تغيير العلف",
+            "ارتباط بتحميلة علف أو خامة"
+          ],
+          "weakening_signs": [
+            "سبب حراري واضح",
+            "مرض حاد نوعي بآفات واضحة"
+          ],
+          "differentiation_note": "السموم غالبا تسبب هبوط أداء مستمر ومتداخل مع مشاكل مناعة وهضم."
+        },
+        {
+          "disease_id": "infectious_bronchitis",
+          "strength": 5,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يسبب هبوط أكل مع تنفس سريع الانتشار أو صورة كلوية.",
+          "when_to_suspect": [
+            "عطس وخنفرة مع قلة أكل",
+            "انتشار سريع",
+            "فرشة مبتلة أو عطش",
+            "كلى عليها يورات في بعض الحالات"
+          ],
+          "confirming_signs": [
+            "التهاب قصبة",
+            "كلى متضخمة أو يورات",
+            "انتشار تنفسي سريع"
+          ],
+          "weakening_signs": [
+            "لا توجد أعراض تنفسية أو كلوية",
+            "إسهال دموي أو غشاء أمعاء"
+          ],
+          "differentiation_note": "الالتهاب الشعبي يرفع عند اجتماع قلة الأكل مع أعراض تنفسية أو كلوية."
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "id": "feed_drop_heat_check",
+          "question": "هل قلة العلف ظهرت مع حرارة عالية ولهاث؟",
+          "yes_boost": [
+            { "disease_id": "heat_stress", "boost": 0.30 }
+          ],
+          "no_penalty": []
+        },
+        {
+          "id": "feed_drop_feed_quality_check",
+          "question": "هل يوجد علف رطب أو متزنخ أو تغيير علف قبل المشكلة؟",
+          "yes_boost": [
+            { "disease_id": "mycotoxicosis", "boost": 0.25 },
+            { "disease_id": "necrotic_enteritis", "boost": 0.15 }
+          ],
+          "no_penalty": []
+        }
+      ]
+    },
+    {
+      "id": "uneven_growth_stunting",
+      "name": "تفاوت نمو أو تقزم",
+      "question_text": "هل القطيع فيه تفاوت واضح أو طيور صغيرة الحجم؟",
+      "category": "general",
+      "base_weight": 7,
+      "age_days_range": { "min": 7, "max": 49 },
+      "age_weeks_range": { "min": 1, "max": 7 },
+      "visible_cues": [
+        "أحجام مختلفة داخل نفس العمر",
+        "طيور صغيرة ومتأخرة النمو",
+        "رداءة تحويل أو وزن أقل من المتوقع"
+      ],
+      "important_note": "التفاوت في التسمين قد يكون من مرض هضمي أو سموم أو كبت مناعة أو جودة كتاكيت أو إدارة، لذلك يحتاج أسئلة متابعة.",
+      "diseases": [
+        {
+          "disease_id": "mycotoxicosis",
+          "strength": 9,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يظهر كتفاوت منذ بداية التعرض للعلف الملوث أو سيئ الجودة.",
+          "when_to_suspect": [
+            "تفاوت نمو مع علف مشكوك",
+            "رداءة ريش أو إسهال غير ثابت",
+            "كبت مناعة وأمراض متكررة",
+            "تغيرات كبد أو كلى"
+          ],
+          "confirming_signs": [
+            "تزامن مع دفعة علف",
+            "تحسن بعد تغيير العلف ورابط سموم",
+            "تغيرات كبد أو كلى"
+          ],
+          "weakening_signs": [
+            "تفاوت مع إسهال دموي وآفات أمعاء واضحة",
+            "نفوق حاد وبائي مع زرقة أو عصبي"
+          ],
+          "differentiation_note": "السموم من أهم أسباب التفاوت العام مع كبت مناعة ورداءة ريش."
+        },
+        {
+          "disease_id": "coccidiosis",
+          "strength": 8,
+          "age_days_range": { "min": 14, "max": 42 },
+          "age_weeks_range": { "min": 2, "max": 6 },
+          "age_note": "يرتفع مع الفرشة الرطبة وبعد الأسبوع الثاني.",
+          "when_to_suspect": [
+            "تفاوت مع إسهال أو بلل فرشة",
+            "انتفاش ريش",
+            "إسهال دموي أو بني",
+            "فرشة رطبة أو ضعف برنامج وقاية"
+          ],
+          "confirming_signs": [
+            "آفات كوكسيديا في الأمعاء أو الأعورين",
+            "تحسن مع علاج كوكسيديا وتجفيف الفرشة",
+            "العمر مناسب لدورة الكوكسيديا"
+          ],
+          "weakening_signs": [
+            "لا توجد آفات أمعاء",
+            "التفاوت بدأ من اليوم الأول مع كتاكيت ضعيفة"
+          ],
+          "differentiation_note": "الكوكسيديا تسبب تفاوتا مع علامات أمعاء وفرشة رطبة، خصوصا بعد الأسبوع الثاني."
+        },
+        {
+          "disease_id": "e_coli",
+          "strength": 6,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يظهر في أي عمر مع سوء مياه أو تنفس أو كبت مناعة.",
+          "when_to_suspect": [
+            "تفاوت مع خمول ونفوق متزايد",
+            "التهاب أكياس هوائية",
+            "ترسبات حول القلب أو الكبد",
+            "مياه أو تهوية سيئة"
+          ],
+          "confirming_signs": [
+            "ترسبات ليفية حول القلب أو الكبد",
+            "التهاب أكياس هوائية",
+            "وجود سبب مهيئ مثل تنفس أو سوء مياه"
+          ],
+          "weakening_signs": [
+            "تفاوت بدون أي آفات بكتيرية",
+            "علف مشكوك وتغيرات كبد وكلى فقط"
+          ],
+          "differentiation_note": "الإي كولاي غالبا يأتي كعدوى ثانوية مع تنفس أو كبت مناعة."
+        },
+        {
+          "disease_id": "chicken_anemia",
+          "strength": 6,
+          "age_days_range": { "min": 7, "max": 28 },
+          "age_weeks_range": { "min": 1, "max": 4 },
+          "age_note": "يرتفع في الأعمار الصغيرة مع شحوب وكبت مناعة.",
+          "when_to_suspect": [
+            "تفاوت مع شحوب",
+            "ضعف وخمول",
+            "عدوى ثانوية متكررة",
+            "نزف أو كدمات أحيانا"
+          ],
+          "confirming_signs": [
+            "شحوب العضلات أو نخاع العظام",
+            "ضمور أعضاء مناعية",
+            "زيادة عدوى ثانوية"
+          ],
+          "weakening_signs": [
+            "لا يوجد شحوب أو كبت مناعة",
+            "آفات أمعاء أو علف هي السبب الواضح"
+          ],
+          "differentiation_note": "أنيميا الدجاج تفسر التفاوت عندما يظهر معها شحوب وكبت مناعة في الأعمار الصغيرة."
+        },
+        {
+          "disease_id": "omphalitis_yolk_sac",
+          "strength": 5,
+          "age_days_range": { "min": 1, "max": 10 },
+          "age_weeks_range": { "min": 1, "max": 2 },
+          "age_note": "مهم إذا بدأ التفاوت والضعف من الاستقبال أو أول أيام.",
+          "when_to_suspect": [
+            "كتاكيت ضعيفة من أول يوم",
+            "نفوق مبكر",
+            "سرة ملتهبة أو كيس مح غير ممتص",
+            "تفاوت مبكر جدا"
+          ],
+          "confirming_signs": [
+            "التهاب السرة",
+            "كيس مح متغير أو كريه",
+            "بداية المشكلة منذ الاستقبال"
+          ],
+          "weakening_signs": [
+            "بداية التفاوت بعد عمر 3 أسابيع",
+            "فرشة رطبة وإسهال دموي"
+          ],
+          "differentiation_note": "مشاكل السرة والكتاكيت تظهر كتفاوت مبكر جدا، وليس بعد منتصف الدورة."
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "id": "stunting_first_week_check",
+          "question": "هل التفاوت بدأ من أول أسبوع مع كتاكيت ضعيفة أو سرة ملتهبة؟",
+          "yes_boost": [
+            { "disease_id": "omphalitis_yolk_sac", "boost": 0.30 },
+            { "disease_id": "salmonella", "boost": 0.20 }
+          ],
+          "no_penalty": []
+        },
+        {
+          "id": "stunting_intestinal_check",
+          "question": "هل يوجد إسهال أو آفات أمعاء مع التفاوت؟",
+          "yes_boost": [
+            { "disease_id": "coccidiosis", "boost": 0.25 },
+            { "disease_id": "necrotic_enteritis", "boost": 0.20 }
+          ],
+          "no_penalty": []
+        }
+      ]
+    },
+    {
+      "id": "ruffled_feathers_huddling",
+      "name": "انتفاش ريش أو تجمع",
+      "question_text": "هل الطيور منفوشة الريش أو متجمعة بشكل غير طبيعي؟",
+      "category": "general",
+      "base_weight": 6,
+      "age_days_range": { "min": 1, "max": 49 },
+      "age_weeks_range": { "min": 1, "max": 7 },
+      "visible_cues": [
+        "ريش منفوش",
+        "تجمع حول الدفايات أو في الأركان",
+        "خمول وقلة حركة"
+      ],
+      "important_note": "انتفاش الريش علامة مرض أو برد أو ألم، وتحتاج ربطا بالعمر والحرارة والإسهال والتنفس.",
+      "diseases": [
+        {
+          "disease_id": "gumboro",
+          "strength": 8,
+          "age_days_range": { "min": 21, "max": 42 },
+          "age_weeks_range": { "min": 3, "max": 6 },
+          "age_note": "يقوى في عمر 3 إلى 6 أسابيع مع إسهال مائي وخمول.",
+          "when_to_suspect": [
+            "انتفاش ريش مع خمول",
+            "إسهال مائي",
+            "عمر 3 إلى 6 أسابيع",
+            "غدة فابريشيوس متغيرة"
+          ],
+          "confirming_signs": [
+            "تضخم أو نزف غدة فابريشيوس",
+            "ضمور لاحق للغدة",
+            "نزف عضلي أحيانا"
+          ],
+          "weakening_signs": [
+            "العمر أول أسبوع مع تجمع حول الدفايات",
+            "إسهال دموي واضح"
+          ],
+          "differentiation_note": "انتفاش الريش في عمر جمبورو مع إسهال مائي مهم جدا."
+        },
+        {
+          "disease_id": "coccidiosis",
+          "strength": 7,
+          "age_days_range": { "min": 14, "max": 42 },
+          "age_weeks_range": { "min": 2, "max": 6 },
+          "age_note": "يقوى بعد الأسبوع الثاني مع فرشة رطبة أو دم في الزرق.",
+          "when_to_suspect": [
+            "انتفاش ريش مع إسهال",
+            "دم أو مخاط في الزرق",
+            "فرشة رطبة",
+            "تفاوت نمو"
+          ],
+          "confirming_signs": [
+            "آفات كوكسيديا في الأمعاء",
+            "نزف أو التهاب معوي",
+            "استجابة لعلاج كوكسيديا"
+          ],
+          "weakening_signs": [
+            "لا توجد علامات أمعاء",
+            "تنفس وعصبي ونفوق وبائي"
+          ],
+          "differentiation_note": "انتفاش الريش مع دم أو بلل فرشة يرفع الكوكسيديا."
+        },
+        {
+          "disease_id": "salmonella",
+          "strength": 6,
+          "age_days_range": { "min": 1, "max": 21 },
+          "age_weeks_range": { "min": 1, "max": 3 },
+          "age_note": "يرتفع في الكتاكيت الصغيرة مع إسهال أبيض أو نفوق مبكر.",
+          "when_to_suspect": [
+            "تجمع كتاكيت حول الحرارة",
+            "إسهال أبيض أو اتساخ مجمع",
+            "نفوق في الأعمار الصغيرة",
+            "تفاوت وضعف نمو"
+          ],
+          "confirming_signs": [
+            "تضخم كبد أو طحال",
+            "اتساخ حول المجمع",
+            "مشكلة مصدر كتاكيت أو فقس"
+          ],
+          "weakening_signs": [
+            "عمر أكبر مع غدة فابريشيوس متغيرة",
+            "إسهال دموي بعد الأسبوع الثاني"
+          ],
+          "differentiation_note": "في أول 3 أسابيع، التجمع والاتساخ حول المجمع يرفع السالمونيلا."
+        },
+        {
+          "disease_id": "heat_stress",
+          "strength": 5,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يظهر كتوزيع غير طبيعي حسب الحرارة؛ التجمع تحت الدفاية يعني برد، والابتعاد مع لهاث يعني حر.",
+          "when_to_suspect": [
+            "توزيع غير طبيعي للطيور",
+            "لهاث أو تجمع حسب الحرارة",
+            "قلة أكل وزيادة شرب",
+            "تحسن بعد ضبط الحرارة"
+          ],
+          "confirming_signs": [
+            "ارتباط بسلوك الحرارة داخل العنبر",
+            "غياب آفات مرضية واضحة",
+            "استجابة لتحسين التهوية أو التدفئة"
+          ],
+          "weakening_signs": [
+            "آفات أمعاء أو غدة فابريشيوس واضحة",
+            "أعراض تنفسية أو عصبية وبائية"
+          ],
+          "differentiation_note": "تجمع الطيور قد يكون إدارة حرارة وليس مرضا، خصوصا في الأعمار الأولى."
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "id": "huddling_temperature_check",
+          "question": "هل توزيع الطيور يدل على برد أو حرارة داخل العنبر؟",
+          "yes_boost": [
+            { "disease_id": "heat_stress", "boost": 0.20 }
+          ],
+          "no_penalty": []
+        },
+        {
+          "id": "ruffled_diarrhea_check",
+          "question": "هل مع انتفاش الريش يوجد إسهال مائي أو دموي؟",
+          "yes_boost": [
+            { "disease_id": "gumboro", "boost": 0.20 },
+            { "disease_id": "coccidiosis", "boost": 0.20 }
+          ],
+          "no_penalty": []
+        }
+      ]
+    },
+    {
+      "id": "pale_comb_weakness",
+      "name": "شحوب وضعف عام",
+      "question_text": "هل العرف أو الجلد شاحب مع ضعف واضح؟",
+      "category": "general",
+      "base_weight": 8,
+      "age_days_range": { "min": 7, "max": 49 },
+      "age_weeks_range": { "min": 1, "max": 7 },
+      "visible_cues": [
+        "عرف أو جلد شاحب",
+        "ضعف عام",
+        "بطء حركة أو نمو ضعيف"
+      ],
+      "important_note": "الشحوب في التسمين قد يكون فقر دم معدي أو نزف كوكسيديا أو طفيليات شديدة أو كبت مناعة.",
+      "diseases": [
+        {
+          "disease_id": "chicken_anemia",
+          "strength": 10,
+          "age_days_range": { "min": 7, "max": 28 },
+          "age_weeks_range": { "min": 1, "max": 4 },
+          "age_note": "أهم في الأعمار الصغيرة مع شحوب وكبت مناعة.",
+          "when_to_suspect": [
+            "شحوب واضح",
+            "ضعف وخمول",
+            "نزف أو كدمات أحيانا",
+            "عدوى ثانوية متكررة"
+          ],
+          "confirming_signs": [
+            "شحوب العضلات أو نخاع العظام",
+            "ضمور أعضاء مناعية",
+            "كبت مناعة"
+          ],
+          "weakening_signs": [
+            "إسهال دموي وآفات كوكسيديا واضحة",
+            "وجود طفيليات خارجية كثيفة تفسر الشحوب"
+          ],
+          "differentiation_note": "أنيميا الدجاج أقوى سبب للشحوب العام مع كبت مناعة في الأعمار الصغيرة."
+        },
+        {
+          "disease_id": "coccidiosis",
+          "strength": 7,
+          "age_days_range": { "min": 14, "max": 42 },
+          "age_weeks_range": { "min": 2, "max": 6 },
+          "age_note": "قد تسبب شحوبا عند وجود نزف معوي.",
+          "when_to_suspect": [
+            "شحوب مع إسهال دموي",
+            "خمول وانتفاش ريش",
+            "دم في الأعورين أو الأمعاء",
+            "فرشة رطبة"
+          ],
+          "confirming_signs": [
+            "آفات كوكسيديا دموية",
+            "استجابة لعلاج كوكسيديا",
+            "العمر مناسب"
+          ],
+          "weakening_signs": [
+            "شحوب بدون إسهال أو آفات أمعاء",
+            "ضمور مناعي ونزف عضلي"
+          ],
+          "differentiation_note": "الكوكسيديا تفسر الشحوب عندما يكون سبب الشحوب فقد دم من الأمعاء."
+        },
+        {
+          "disease_id": "feather_parasites",
+          "strength": 5,
+          "age_days_range": { "min": 7, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "تسبب شحوبا إذا كانت الإصابة شديدة خاصة مع الطفيليات الماصة للدم.",
+          "when_to_suspect": [
+            "حكة وقلق",
+            "طفيليات ظاهرة",
+            "ريش متكسر أو قلق ليلي",
+            "شحوب مع إصابة خارجية واضحة"
+          ],
+          "confirming_signs": [
+            "رؤية الطفيليات أو بيضها",
+            "تحسن بعد المكافحة",
+            "غياب نزف معوي واضح"
+          ],
+          "weakening_signs": [
+            "لا توجد طفيليات عند الفحص",
+            "شحوب عضلات ونخاع مع كبت مناعة"
+          ],
+          "differentiation_note": "الطفيليات ترفع الشحوب فقط عند وجودها بكثافة ومع حكة أو تلف ريش."
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "id": "pale_muscle_bone_marrow",
+          "question": "هل العضلات أو نخاع العظام شاحب مع عدوى ثانوية؟",
+          "yes_boost": [
+            { "disease_id": "chicken_anemia", "boost": 0.35 }
+          ],
+          "no_penalty": []
+        },
+        {
+          "id": "pale_bloody_droppings",
+          "question": "هل يوجد إسهال دموي أو نزف واضح في الأمعاء؟",
+          "yes_boost": [
+            { "disease_id": "coccidiosis", "boost": 0.30 }
+          ],
+          "no_penalty": []
+        }
+      ]
+    },
+    {
+      "id": "recurrent_secondary_infections",
+      "name": "أمراض ثانوية متكررة أو ضعف استجابة",
+      "question_text": "هل القطيع يدخل في مشاكل متكررة أو لا يستجيب جيدا للعلاج والتحصين؟",
+      "category": "general",
+      "base_weight": 8,
+      "age_days_range": { "min": 7, "max": 49 },
+      "age_weeks_range": { "min": 1, "max": 7 },
+      "visible_cues": [
+        "تكرار تنفس أو أمعاء",
+        "استجابة ضعيفة للعلاج",
+        "تفاوت وضعف نمو رغم الإدارة"
+      ],
+      "important_note": "تكرار الأمراض في التسمين غالبا يدل على كبت مناعة أو سموم أو جمبورو أو أنيميا أو مشاكل إدارة أساسية.",
+      "diseases": [
+        {
+          "disease_id": "gumboro",
+          "strength": 9,
+          "age_days_range": { "min": 14, "max": 42 },
+          "age_weeks_range": { "min": 2, "max": 6 },
+          "age_note": "قد يسبب كبت مناعة حتى لو كانت الصورة تحت إكلينيكية أو بعد التعافي.",
+          "when_to_suspect": [
+            "مشاكل ثانوية بعد عمر 2 إلى 6 أسابيع",
+            "تاريخ إسهال مائي وخمول",
+            "ضعف استجابة للتحصينات",
+            "غدة فابريشيوس متغيرة أو ضامرة"
+          ],
+          "confirming_signs": [
+            "تغير أو ضمور غدة فابريشيوس",
+            "نزف عضلي أحيانا",
+            "زيادة أمراض ثانوية بعد الحالة"
+          ],
+          "weakening_signs": [
+            "لا يوجد أي تاريخ أو علامة على غدة فابريشيوس",
+            "علف ملوث يفسر كل الصورة"
+          ],
+          "differentiation_note": "جمبورو من أهم أسباب كبت المناعة في التسمين، خصوصا إذا ظهرت المشاكل بعد عمر 3 أسابيع."
+        },
+        {
+          "disease_id": "chicken_anemia",
+          "strength": 8,
+          "age_days_range": { "min": 7, "max": 28 },
+          "age_weeks_range": { "min": 1, "max": 4 },
+          "age_note": "يرتفع في الأعمار الصغيرة مع شحوب وضعف وعدوى ثانوية.",
+          "when_to_suspect": [
+            "شحوب وضعف",
+            "عدوى ثانوية متكررة",
+            "نزف أو كدمات",
+            "تفاوت وضعف نمو"
+          ],
+          "confirming_signs": [
+            "شحوب نخاع أو عضلات",
+            "ضمور أعضاء مناعية",
+            "كبت مناعة مبكر"
+          ],
+          "weakening_signs": [
+            "لا يوجد شحوب أو نزف",
+            "التاريخ أوضح لسموم فطرية"
+          ],
+          "differentiation_note": "أنيميا الدجاج تقوى مع الشحوب والكبت في الأعمار الصغيرة."
+        },
+        {
+          "disease_id": "mycotoxicosis",
+          "strength": 8,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد تسبب كبت مناعة ورداءة استجابة في أي عمر حسب العلف.",
+          "when_to_suspect": [
+            "تكرار أمراض مع ضعف استجابة",
+            "تفاوت نمو ورداءة ريش",
+            "علف سيئ التخزين",
+            "تغيرات كبد أو كلى"
+          ],
+          "confirming_signs": [
+            "تحسن بعد تغيير العلف ورابط سموم",
+            "تغيرات كبد أو كلى",
+            "تزامن مع دفعة علف"
+          ],
+          "weakening_signs": [
+            "غدة فابريشيوس متغيرة بوضوح",
+            "شحوب شديد ونخاع شاحب في عمر صغير"
+          ],
+          "differentiation_note": "السموم تسبب كبتا مستمرا ومتعدد الصور، خصوصا مع علف مشكوك."
+        },
+        {
+          "disease_id": "e_coli",
+          "strength": 6,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "تظهر كعدوى ثانوية مع كبت المناعة أو التنفس أو سوء المياه.",
+          "when_to_suspect": [
+            "التهاب أكياس هوائية متكرر",
+            "ترسبات حول القلب أو الكبد",
+            "نفوق متزايد بعد مشكلة تنفسية",
+            "سوء مياه أو تهوية"
+          ],
+          "confirming_signs": [
+            "ترسبات حول القلب أو الكبد",
+            "التهاب أكياس هوائية",
+            "ارتباط بعدوى أولية أو كبت مناعة"
+          ],
+          "weakening_signs": [
+            "لا توجد آفات إي كولاي داخلية",
+            "المشكلة الأساسية علف أو غدة فابريشيوس"
+          ],
+          "differentiation_note": "الإي كولاي غالبا نتيجة أو مضاعفة، فابحث عن السبب الأساسي مثل جمبورو أو سموم أو تنفس."
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "id": "bursa_immune_check",
+          "question": "هل غدة فابريشيوس متغيرة أو ضامرة؟",
+          "yes_boost": [
+            { "disease_id": "gumboro", "boost": 0.35 }
+          ],
+          "no_penalty": []
+        },
+        {
+          "id": "feed_toxin_immune_check",
+          "question": "هل يوجد علف مشكوك أو تغيرات كبد أو كلى مع ضعف الاستجابة؟",
+          "yes_boost": [
+            { "disease_id": "mycotoxicosis", "boost": 0.30 }
+          ],
+          "no_penalty": []
+        }
+      ]
+    },
+    {
+      "id": "excessive_thirst_wet_litter",
+      "name": "عطش زائد أو فرشة مبتلة",
+      "question_text": "هل يوجد عطش واضح أو فرشة مبتلة بدون سبب واضح؟",
+      "category": "general",
+      "base_weight": 7,
+      "age_days_range": { "min": 1, "max": 49 },
+      "age_weeks_range": { "min": 1, "max": 7 },
+      "visible_cues": [
+        "زحام على السقايات",
+        "فرشة تبتل بسرعة",
+        "زرق مائي أو يورات بيضاء أحيانا"
+      ],
+      "important_note": "العطش والفرشة المبتلة قد يكونان بسبب حرارة أو التهاب شعبي كلوي أو تسمم ملح أو سموم فطرية، وليس بالضرورة إسهالا معويا.",
+      "diseases": [
+        {
+          "disease_id": "heat_stress",
+          "strength": 8,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "يزيد مع الحرارة والكثافة والعمر.",
+          "when_to_suspect": [
+            "لهاث وفرد أجنحة",
+            "حرارة عالية أو تهوية ضعيفة",
+            "زيادة شرب",
+            "تحسن بعد التبريد"
+          ],
+          "confirming_signs": [
+            "ارتباط بساعات الحر",
+            "توزيع الطيور بعيدا عن الحرارة",
+            "غياب آفات كلوية أو أمعاء نوعية"
+          ],
+          "weakening_signs": [
+            "كلى متضخمة ويورات مع تنفس",
+            "تشنجات مع ملوحة مياه"
+          ],
+          "differentiation_note": "الإجهاد الحراري يرفع الشرب والفرشة المبتلة بسبب الحرارة."
+        },
+        {
+          "disease_id": "infectious_bronchitis",
+          "strength": 8,
+          "age_days_range": { "min": 7, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "يرتفع في الصورة الكلوية مع تنفس ويورات.",
+          "when_to_suspect": [
+            "عطش وفرشة مبتلة",
+            "عطس أو خنفرة",
+            "كلى متضخمة أو يورات بيضاء",
+            "انتشار سريع"
+          ],
+          "confirming_signs": [
+            "كلى متضخمة أو شاحبة",
+            "ترسيب يورات",
+            "التهاب قصبة أو أعراض تنفسية"
+          ],
+          "weakening_signs": [
+            "حرارة عالية فقط دون تنفس أو كلى",
+            "ملوحة مياه وتشنجات"
+          ],
+          "differentiation_note": "التهاب شعبي كلوي يرفع العطش مع كلى ويورات وأعراض تنفسية."
+        },
+        {
+          "disease_id": "sodium_toxicosis",
+          "strength": 8,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يحدث في أي عمر داخل دورة التسمين عند ملوحة مياه أو خلل أملاح أو حرمان ماء.",
+          "when_to_suspect": [
+            "عطش شديد",
+            "فرشة مبتلة",
+            "تشنجات أو ترنح",
+            "تاريخ تغيير مياه أو ارتفاع ملوحة"
+          ],
+          "confirming_signs": [
+            "مشكلة واضحة في المياه أو الصوديوم",
+            "أعراض عصبية مع العطش",
+            "تحسن بعد تصحيح المياه بحذر"
+          ],
+          "weakening_signs": [
+            "أعراض تنفسية منتشرة مع كلى يورات",
+            "لهاث حراري واضح فقط"
+          ],
+          "differentiation_note": "تسمم الملح يشتبه به بقوة عند العطش مع أعراض عصبية أو تاريخ مياه."
+        },
+        {
+          "disease_id": "mycotoxicosis",
+          "strength": 5,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يؤثر على الكلى والأمعاء حسب نوع السم ومدة التعرض.",
+          "when_to_suspect": [
+            "فرشة مبتلة مع ضعف نمو",
+            "علف مشكوك",
+            "تغيرات كبد أو كلى",
+            "أمراض ثانوية متكررة"
+          ],
+          "confirming_signs": [
+            "تغيرات كبد أو كلى",
+            "تحسن بعد تغيير العلف ورابط سموم",
+            "تزامن مع دفعة علف"
+          ],
+          "weakening_signs": [
+            "سبب حراري أو مياه واضح جدا",
+            "آفة تنفسية كلوية واضحة للالتهاب الشعبي"
+          ],
+          "differentiation_note": "السموم احتمال داعم عند وجود علف وتغيرات كبد أو كلى مع بلل فرشة."
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "id": "thirst_heat_check",
+          "question": "هل العطش مرتبط بحرارة ولهاث؟",
+          "yes_boost": [
+            { "disease_id": "heat_stress", "boost": 0.30 }
+          ],
+          "no_penalty": []
+        },
+        {
+          "id": "thirst_kidney_respiratory_check",
+          "question": "هل يوجد عطس أو خنفرة مع كلى عليها يورات؟",
+          "yes_boost": [
+            { "disease_id": "infectious_bronchitis", "boost": 0.30 }
+          ],
+          "no_penalty": []
+        },
+        {
+          "id": "thirst_salt_neuro_check",
+          "question": "هل يوجد تشنجات أو ترنح مع ملوحة مياه أو تغيير مصدر المياه؟",
+          "yes_boost": [
+            { "disease_id": "sodium_toxicosis", "boost": 0.35 }
+          ],
+          "no_penalty": []
+        }
+      ]
+    }
+  ],
+  "global_follow_up_questions": [
+    {
+      "id": "flock_age",
+      "question": "عمر القطيع كام يوم؟",
+      "maps_to": [
+        { "answer_range_days": { "min": 1, "max": 10 }, "boost_diseases": ["omphalitis_yolk_sac", "salmonella", "heat_stress"] },
+        { "answer_range_days": { "min": 14, "max": 35 }, "boost_diseases": ["coccidiosis", "necrotic_enteritis", "mycotoxicosis"] },
+        { "answer_range_days": { "min": 21, "max": 42 }, "boost_diseases": ["gumboro", "infectious_bronchitis"] },
+        { "answer_range_days": { "min": 7, "max": 28 }, "boost_diseases": ["chicken_anemia"] }
+      ]
+    },
+    {
+      "id": "main_general_pattern",
+      "question": "ما أوضح عرض عام؟",
+      "answers": [
+        { "id": "lethargy", "label": "خمول شديد", "boost_diseases": ["gumboro", "newcastle", "coccidiosis", "mycotoxicosis"] },
+        { "id": "feed_drop", "label": "انخفاض علف", "boost_diseases": ["heat_stress", "necrotic_enteritis", "mycotoxicosis", "infectious_bronchitis"] },
+        { "id": "stunting", "label": "تفاوت نمو", "boost_diseases": ["mycotoxicosis", "coccidiosis", "e_coli", "chicken_anemia"] },
+        { "id": "pale", "label": "شحوب", "boost_diseases": ["chicken_anemia", "coccidiosis", "feather_parasites"] },
+        { "id": "recurrent_infections", "label": "أمراض متكررة", "boost_diseases": ["gumboro", "chicken_anemia", "mycotoxicosis", "e_coli"] },
+        { "id": "thirst_wet_litter", "label": "عطش وفرشة مبتلة", "boost_diseases": ["heat_stress", "infectious_bronchitis", "sodium_toxicosis", "mycotoxicosis"] }
+      ]
+    },
+    {
+      "id": "main_extra_sign",
+      "question": "ما العلامة المصاحبة الأهم؟",
+      "answers": [
+        { "id": "bloody_diarrhea", "label": "إسهال دموي", "boost_diseases": ["coccidiosis"] },
+        { "id": "watery_diarrhea_bursa", "label": "إسهال مائي وغدة فابريشيوس", "boost_diseases": ["gumboro"] },
+        { "id": "green_diarrhea_respiratory", "label": "إسهال أخضر أو تنفس", "boost_diseases": ["newcastle"] },
+        { "id": "bad_feed", "label": "علف مشكوك", "boost_diseases": ["mycotoxicosis", "necrotic_enteritis"] },
+        { "id": "air_sac_liver_heart", "label": "أكياس هوائية أو ترسبات", "boost_diseases": ["e_coli", "mycoplasma"] },
+        { "id": "navel_yolk", "label": "سرة أو كيس مح", "boost_diseases": ["omphalitis_yolk_sac"] },
+        { "id": "heat_panting", "label": "حرارة ولهاث", "boost_diseases": ["heat_stress"] }
+      ]
+    }
+  ]
+}

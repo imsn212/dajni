@@ -1,0 +1,54 @@
+{
+  "id": "head",
+  "label": "الرأس",
+  "description": "يحتوي رأس الدجاجة على أجزاء حساسة مثل العين والمنقار والعرف",
+  "normal_images": [
+    {
+      "id": "eye",
+      "label": "العين",
+      "path": "assets/images/head/eye/normal_eye.jpg"
+    },
+    {
+      "id": "beak",
+      "label": "المنقار",
+      "path": "assets/images/head/beak/normal_beak.jpg"
+    },
+    {
+      "id": "oral_cavity",
+      "label": "الفم / اللسان",
+      "path": "assets/images/head/mouth_and_tongue/normal_mouth_and_tongue.jpg"
+    },
+    {
+      "id": "comb_wattles",
+      "label": "العُرف والدلايات",
+      "path": "assets/images/head/comb_wattles/normal_comb_wattles.jpg"
+    },
+    {
+      "id": "brain",
+      "label": "المخ / الدماغ",
+      "path": "assets/images/head/brain/normal_brain.jpg"
+    }
+  ],
+  "sub_parts": [
+    {
+      "id": "eye",
+      "file": "assets/data_symptoms/head/eye.json"
+    },
+    {
+      "id": "beak",
+      "file": "assets/data_symptoms/head/beak.json"
+    },
+    {
+      "id": "oral_cavity",
+      "file": "assets/data_symptoms/head/oral_cavity.json"
+    },
+    {
+      "id": "comb_wattles",
+      "file": "assets/data_symptoms/head/comb_wattles.json"
+    },
+    {
+      "id": "brain",
+      "file": "assets/data_symptoms/head/brain.json"
+    }
+  ]
+}

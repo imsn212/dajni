@@ -1,0 +1,124 @@
+{
+  "id": "esophagus",
+  "label": "المريء",
+  "description": "المريء ينقل العلف من الفم إلى الحوصلة، وتظهر مشاكله كصعوبة بلع أو لويحات بيضاء أو صفراء أو التهاب في الغشاء المخاطي.",
+  "normal_images": [
+    {
+      "id": "esophagus_normal",
+      "label": "مريء طبيعي",
+      "path": "assets/images/neck/esophagus/normal_esophagus.jpg"
+    }
+  ],
+  "diseases": [
+    {
+      "id": "candidiasis_esophagus",
+      "disease_id": "candidiasis_thrush",
+      "part_id": "esophagus",
+      "section": "digestive",
+      "label": "الكانديدا والقلاع",
+      "name": "الكانديدا في المريء",
+      "quick_view": {
+        "quick_treatment": "نيستاتين حسب المنتج + تحسين النظافة وتقليل الرطوبة + مراجعة استخدام المضادات الحيوية.",
+        "short_description": "عدوى فطرية انتهازية تظهر كطبقات بيضاء كريمية في الفم أو المريء أو الحوصلة، وتزيد بعد سوء النظافة أو الاستخدام الطويل للمضادات الحيوية.",
+        "main_symptoms": [
+          "طبقات بيضاء في المريء أو الفم",
+          "صعوبة بلع أو ضعف شهية",
+          "رائحة فم غير طبيعية",
+          "هزال وتأخر نمو في الكتاكيت"
+        ],
+        "key_action": "استخدم نيستاتين حسب المنتج ونظف المشارب والمعالف وراجع سبب ضعف المناعة أو سوء النظافة.",
+        "severity": "متوسط",
+        "contagious": true,
+        "incubation_period": "عدة أيام حسب الحالة"
+      },
+      "images": [
+        {
+          "path": "assets/images/neck/esophagus/candidiasis_thrush/candidiasis_thrush_1.jpg",
+          "label": "كانديدا في المريء - طبقات بيضاء"
+        },
+        {
+          "path": "assets/images/neck/esophagus/candidiasis_thrush/candidiasis_thrush_2.jpg",
+          "label": "كانديدا في المريء - التهاب الغشاء المخاطي"
+        },
+        {
+          "path": "assets/images/neck/esophagus/candidiasis_thrush/candidiasis_thrush_3.jpg",
+          "label": "كانديدا في المريء - إصابة واضحة"
+        }
+      ]
+    },
+    {
+      "id": "vitamin_a_deficiency_esophagus",
+      "disease_id": "vitamin_a_deficiency",
+      "part_id": "esophagus",
+      "section": "nutritional_metabolic",
+      "label": "نقص فيتامين أ",
+      "name": "نقص فيتامين أ وتأثيره على المريء",
+      "quick_view": {
+        "quick_treatment": "فيتامين أ أو فيتامينات أ د3 هـ حسب المنتج + تصحيح العلف ومخلوط الفيتامينات.",
+        "short_description": "نقص فيتامين أ يضعف الأغشية المخاطية وقد يسبب تقرن أو سدادات بيضاء صغيرة في الفم والمريء مع مشاكل عين وتنفس.",
+        "main_symptoms": [
+          "جفاف أو تقرن في الأغشية المخاطية",
+          "سدادات أو نقاط بيضاء صغيرة",
+          "مشاكل عين مصاحبة",
+          "ضعف نمو أو مناعة"
+        ],
+        "key_action": "راجع عمر العلف وجودة مخلوط الفيتامينات وادعم بفيتامين أ حسب المنتج.",
+        "severity": "متوسط",
+        "contagious": false,
+        "incubation_period": "تدريجي خلال أسابيع"
+      },
+      "images": [
+        {
+          "path": "assets/images/neck/esophagus/esophagitis/esophagitis.jpg",
+          "label": "التهاب أو تغيرات في بطانة المريء"
+        }
+      ]
+    },
+    {
+      "id": "trichomoniasis_esophagus",
+      "disease_id": "trichomoniasis_canker",
+      "part_id": "esophagus",
+      "section": "digestive",
+      "label": "داء المشعرات",
+      "name": "داء المشعرات في المريء",
+      "quick_view": {
+        "quick_treatment": "مضاد مشعرات حسب المنتج + تنظيف المياه والمشارب + فيتامين أ ودعم عام.",
+        "short_description": "داء المشعرات قد يمتد من الفم إلى المريء والحوصلة، ويظهر كلويحات صفراء متجبنة مع رائحة كريهة وصعوبة بلع.",
+        "main_symptoms": [
+          "لويحات صفراء متجبنة",
+          "صعوبة بلع",
+          "رائحة فم كريهة",
+          "هزال أو جفاف"
+        ],
+        "key_action": "نظف المياه والمشارب وامنع الطيور البرية، واستخدم مضاد مشعرات مناسب حسب المنتج.",
+        "severity": "متوسط إلى شديد",
+        "contagious": true,
+        "incubation_period": "4 - 18 يوم تقريبا"
+      },
+      "images": []
+    },
+    {
+      "id": "fowl_pox_wet_esophagus",
+      "disease_id": "fowl_pox",
+      "part_id": "esophagus",
+      "section": "skin_feathers",
+      "label": "جدري الدواجن الرطب",
+      "name": "جدري الدواجن الرطب في الحلق والمريء",
+      "quick_view": {
+        "quick_treatment": "دعم عام وتطهير موضعي برفق ومضاد للعدوى الثانوية عند الحاجة + مكافحة البعوض.",
+        "short_description": "الشكل الرطب من جدري الدواجن يسبب أغشية أو لويحات متجبنة في الفم والحلق وقد تعيق البلع والتنفس.",
+        "main_symptoms": [
+          "لويحات صفراء أو بيضاء في الفم والحلق",
+          "صعوبة بلع أو تنفس",
+          "رائحة فم كريهة",
+          "نفوق عند انسداد الحلق"
+        ],
+        "key_action": "اعزل الحالات الشديدة ولا تنزع الأغشية بقوة، وراجع مكافحة البعوض والتحصين.",
+        "severity": "شديد",
+        "contagious": true,
+        "incubation_period": "4 - 10 أيام"
+      },
+      "images": []
+    }
+  ]
+}

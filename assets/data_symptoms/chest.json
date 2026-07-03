@@ -1,0 +1,54 @@
+{
+  "id": "chest",
+  "label": "الصدر",
+  "description": "منطقة الصدر تحتوي على القلب والرئتين والأكياس الهوائية والقصبة الهوائية والضلوع",
+  "normal_images": [
+    {
+      "id": "heart",
+      "label": "القلب",
+      "path": "assets/images/chest/heart/normal_heart.jpg"
+    },
+    {
+      "id": "lungs",
+      "label": "الرئتان",
+      "path": "assets/images/chest/lungs/normal_lungs.jpg"
+    },
+    {
+      "id": "trachea",
+      "label": "القصبة الهوائية",
+      "path": "assets/images/chest/trachea/normal_trachea.jpg"
+    },
+    {
+      "id": "ribs",
+      "label": "ضلوع القفص الصدري",
+      "path": "assets/images/chest/ribs/normal_ribs.jpg"
+    },
+    {
+      "id": "air_sacs",
+      "label": "الأكياس الهوائية",
+      "path": "assets/images/chest/air_sacs/normal_air_sacs.jpg"
+    }
+  ],
+  "sub_parts": [
+    {
+      "id": "heart",
+      "file": "assets/data_symptoms/chest/heart.json"
+    },
+    {
+      "id": "lungs",
+      "file": "assets/data_symptoms/chest/lungs.json"
+    },
+    {
+      "id": "air_sacs",
+      "file": "assets/data_symptoms/chest/air_sacs.json"
+    },
+    {
+      "id": "trachea",
+      "file": "assets/data_symptoms/chest/trachea.json"
+    },
+    {
+      "id": "ribs",
+      "file": "assets/data_symptoms/chest/ribs.json"
+    }
+  ]
+}

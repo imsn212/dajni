@@ -1,0 +1,42 @@
+{
+  "id": "beak",
+  "label": "المنقار",
+  "description": "المنقار هو الجزء المسؤول عن تناول الطعام والشرب في الدواجن",
+  "normal_images": [
+    {
+      "id": "beak_normal",
+      "label": "منقار طبيعي",
+      "path": "assets/images/head/beak/normal_beak.jpg"
+    }
+  ],
+  "diseases": [
+    {
+      "id": "fowl_pox_beak",
+      "disease_id": "fowl_pox",
+      "part_id": "beak",
+      "section": "skin_feathers",
+      "label": "جدري الدواجن",
+      "name": "جدري الدواجن في المنقار",
+      "quick_view": {
+        "quick_treatment": "تطهير بمحلول يود مخفف + مرهم مضاد حيوي موضعي + فيتامينات أ د3 هـ + مكافحة البعوض",
+        "short_description": "مرض فيروسي بيظهر كنتوءات وقشور حول المنقار. الجدري الجاف أقل خطورة من الرطب. لا يوجد علاج للفيروس - علاج داعم فقط.",
+        "main_symptoms": [
+          "نتوءات بارزة حول المنقار",
+          "قشور سميكة بنية اللون",
+          "صعوبة في الأكل والتقاط الطعام",
+          "انخفاض إنتاج البيض 20-40%"
+        ],
+        "key_action": "عزل + تطهير بيود مخفف + مرهم مضاد حيوي موضعي + فيتامينات أ د3 هـ",
+        "severity": "متوسط إلى شديد",
+        "contagious": true,
+        "incubation_period": "4-10 أيام"
+      },
+      "images": [
+        {
+          "path": "assets/images/head/beak/Fowl-Pox_beak/Fowl_Pox_beak.jpg",
+          "label": "جدري الدواجن في المنقار"
+        }
+      ]
+    }
+  ]
+}

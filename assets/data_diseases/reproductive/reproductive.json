@@ -1,0 +1,29 @@
+{
+  "_comment": "ملف تعريف أمراض الجهاز التناسلي - يحتوي على قائمة الأمراض المسجلة في هذا الجهاز",
+  "_usage": "عند إضافة مرض جديد للجهاز التناسلي، أضف معرّفه واسمه هنا حتى يتعرف عليه التطبيق تلقائياً",
+  "system_id": "reproductive",
+  "system_name": "أمراض الجهاز التناسلي",
+  "system_description": "الأمراض التي تصيب الجهاز التناسلي للدواجن بما في ذلك المبيض وقناة البيض",
+  "diseases": [
+    {
+      "id": "egg_peritonitis",
+      "name": "التهاب الغشاء البريتوني البيضي",
+      "file": "egg_peritonitis.json"
+    },
+    {
+      "id": "salpingitis",
+      "name": "التهاب قناة البيض",
+      "file": "salpingitis.json"
+    },
+    {
+      "id": "egg_binding_prolapse",
+      "name": "احتباس البيض وهبوط قناة البيض",
+      "file": "egg_binding_prolapse.json"
+    },
+    {
+      "id": "egg_drop_syndrome",
+      "name": "متلازمة انخفاض البيض",
+      "file": "egg_drop_syndrome.json"
+    }
+  ]
+}

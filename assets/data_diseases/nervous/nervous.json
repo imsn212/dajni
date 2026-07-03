@@ -1,0 +1,29 @@
+{
+  "_comment": "ملف تعريف أمراض الجهاز العصبي - يحتوي على قائمة الأمراض المسجلة في هذا الجهاز",
+  "_usage": "عند إضافة مرض جديد للجهاز العصبي، أضف معرّفه واسمه هنا حتى يتعرف عليه التطبيق تلقائياً",
+  "system_id": "nervous",
+  "system_name": "أمراض الجهاز العصبي",
+  "system_description": "الأمراض التي تصيب الجهاز العصبي للدواجن بما في ذلك الدماغ والنخاع الشوكي والأعصاب الطرفية",
+  "diseases": [
+    {
+      "id": "marek",
+      "name": "مرض ماريك",
+      "file": "marek.json"
+    },
+    {
+      "id": "avian_encephalomyelitis",
+      "name": "التهاب الدماغ والنخاع الوبائي",
+      "file": "avian_encephalomyelitis.json"
+    },
+    {
+      "id": "botulism",
+      "name": "التسمم السجقي (البوتيوليزم)",
+      "file": "botulism.json"
+    },
+    {
+      "id": "sodium_toxicosis",
+      "name": "تسمم الملح أو الصوديوم",
+      "file": "sodium_toxicosis.json"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "description": "تصنيفات مجموعات الأعراض المستخدمة في ملفات التشخيص الذكي.",
+  "categories": [
+    {
+      "id": "droppings",
+      "name": "تغيرات الزرق والإسهالات",
+      "short_name": "الإسهالات",
+      "priority": 1
+    },
+    {
+      "id": "respiratory",
+      "name": "أعراض تنفسية",
+      "short_name": "تنفس",
+      "priority": 2
+    },
+    {
+      "id": "nervous",
+      "name": "أعراض عصبية",
+      "short_name": "عصبي",
+      "priority": 3
+    },
+    {
+      "id": "mortality",
+      "name": "النفوق وسرعة الانتشار",
+      "short_name": "نفوق",
+      "priority": 4
+    },
+    {
+      "id": "movement",
+      "name": "الحركة والأرجل",
+      "short_name": "حركة",
+      "priority": 5
+    },
+    {
+      "id": "skin_feathers",
+      "name": "الجلد والريش",
+      "short_name": "جلد وريش",
+      "priority": 6
+    },
+    {
+      "id": "reproductive",
+      "name": "البيض والجهاز التناسلي",
+      "short_name": "بيض",
+      "priority": 7
+    },
+    {
+      "id": "general",
+      "name": "أعراض عامة",
+      "short_name": "عام",
+      "priority": 8
+    }
+  ]
+}

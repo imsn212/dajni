@@ -1,0 +1,54 @@
+{
+  "id": "proventriculus",
+  "label": "المعدة الغدية",
+  "description": "المعدة الغدية تفرز أحماض وإنزيمات الهضم، وتغيراتها قد تظهر مع السموم أو التهابات الجهاز الهضمي أو مشاكل الأغشية المخاطية.",
+  "normal_images": [],
+  "diseases": [
+    {
+      "id": "mycotoxicosis_proventriculus",
+      "disease_id": "mycotoxicosis",
+      "part_id": "proventriculus",
+      "section": "nutritional_metabolic",
+      "label": "السموم الفطرية",
+      "name": "السموم الفطرية وتأثيرها على المعدة الغدية",
+      "quick_view": {
+        "quick_treatment": "إيقاف أو تخفيف العلف المشتبه فيه + رابط سموم مناسب + دعم كبد وفيتامينات.",
+        "short_description": "بعض السموم الفطرية تسبب تهيجا أو نزفا أو تآكلا في الجهاز الهضمي العلوي، مع ضعف نمو وكبت مناعة.",
+        "main_symptoms": [
+          "ضعف شهية ونمو",
+          "إسهال أو فرشة مبتلة",
+          "تغيرات في المعدة أو القانصة",
+          "كبت مناعة وأمراض ثانوية"
+        ],
+        "key_action": "راجع العلف والخامات والتخزين، وابدأ بتقليل التعرض للسموم.",
+        "severity": "متوسط إلى شديد",
+        "contagious": false,
+        "incubation_period": "أيام إلى أسابيع"
+      },
+      "images": []
+    },
+    {
+      "id": "vitamin_a_deficiency_proventriculus",
+      "disease_id": "vitamin_a_deficiency",
+      "part_id": "proventriculus",
+      "section": "nutritional_metabolic",
+      "label": "نقص فيتامين أ",
+      "name": "نقص فيتامين أ والأغشية المخاطية",
+      "quick_view": {
+        "quick_treatment": "فيتامين أ أو فيتامينات أ د3 هـ حسب المنتج + تصحيح العلف ومخلوط الفيتامينات.",
+        "short_description": "نقص فيتامين أ يضعف الأغشية المخاطية في الجهاز الهضمي والتنفس والعين، وقد يزيد العدوى الثانوية.",
+        "main_symptoms": [
+          "تقرن أو ضعف الأغشية المخاطية",
+          "مشاكل عين أو تنفس مصاحبة",
+          "ضعف نمو",
+          "زيادة عدوى ثانوية"
+        ],
+        "key_action": "راجع جودة العلف ومخلوط الفيتامينات وادعم بفيتامين أ حسب المنتج.",
+        "severity": "متوسط",
+        "contagious": false,
+        "incubation_period": "تدريجي خلال أسابيع"
+      },
+      "images": []
+    }
+  ]
+}

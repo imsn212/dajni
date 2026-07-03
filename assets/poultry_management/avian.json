@@ -1,0 +1,1060 @@
+{
+  "breed_name": "افيان",
+  "image_path": "assets/poultry_management/images/evian.png",
+  "max_days": 45,
+  "days": [
+    {
+      "day": 1,
+      "feed_amount_per_bird": 11,
+      "feed_type": "بادي (23%)",
+      "water_amount_per_bird": 19.8,
+      "temperature_celsius": 33.0,
+      "humidity_percentage": 60,
+      "ventilation": {
+        "type": "تهوية دنيا",
+        "air_per_bird_m3_hr": 0.5,
+        "details": "الحد الأدنى من التهوية لضمان جودة الهواء وإزالة الرطوبة والأمونيا",
+        "tips": "التأكد من عدم وجود تيارات هواء مباشرة على الكتاكيت"
+      },
+      "lighting_hours": 23,
+      "stocking_density_per_m2": 30,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "فيتامين AD3E + إلكتروليتات",
+          "type": "فيتامين",
+          "purpose": "تقوية المناعة والوقاية"
+        }
+      ],
+      "ideal_body_weight_grams": 40,
+      "notes": ""
+    },
+    {
+      "day": 2,
+      "feed_amount_per_bird": 15,
+      "feed_type": "بادي (23%)",
+      "water_amount_per_bird": 27.0,
+      "temperature_celsius": 33.0,
+      "humidity_percentage": 60,
+      "ventilation": {
+        "type": "تهوية دنيا",
+        "air_per_bird_m3_hr": 0.55,
+        "details": "الحد الأدنى من التهوية لضمان جودة الهواء وإزالة الرطوبة والأمونيا",
+        "tips": "التأكد من عدم وجود تيارات هواء مباشرة على الكتاكيت"
+      },
+      "lighting_hours": 23,
+      "stocking_density_per_m2": 30,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "فيتامين AD3E + إلكتروليتات",
+          "type": "فيتامين",
+          "purpose": "تقوية المناعة والوقاية"
+        }
+      ],
+      "ideal_body_weight_grams": 51,
+      "notes": ""
+    },
+    {
+      "day": 3,
+      "feed_amount_per_bird": 18,
+      "feed_type": "بادي (23%)",
+      "water_amount_per_bird": 32.4,
+      "temperature_celsius": 33.0,
+      "humidity_percentage": 60,
+      "ventilation": {
+        "type": "تهوية دنيا",
+        "air_per_bird_m3_hr": 0.6,
+        "details": "الحد الأدنى من التهوية لضمان جودة الهواء وإزالة الرطوبة والأمونيا",
+        "tips": "التأكد من عدم وجود تيارات هواء مباشرة على الكتاكيت"
+      },
+      "lighting_hours": 23,
+      "stocking_density_per_m2": 30,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "فيتامين AD3E + إلكتروليتات",
+          "type": "فيتامين",
+          "purpose": "تقوية المناعة والوقاية"
+        }
+      ],
+      "ideal_body_weight_grams": 62,
+      "notes": ""
+    },
+    {
+      "day": 4,
+      "feed_amount_per_bird": 21,
+      "feed_type": "بادي (23%)",
+      "water_amount_per_bird": 37.8,
+      "temperature_celsius": 32.0,
+      "humidity_percentage": 60,
+      "ventilation": {
+        "type": "تهوية دنيا",
+        "air_per_bird_m3_hr": 0.65,
+        "details": "الحد الأدنى من التهوية لضمان جودة الهواء وإزالة الرطوبة والأمونيا",
+        "tips": "التأكد من عدم وجود تيارات هواء مباشرة على الكتاكيت"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 30,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "مضاد حيوي وقائي (إنروفلوكساسين)",
+          "type": "مضاد حيوي",
+          "purpose": "وقاية من العدوى البكتيرية"
+        }
+      ],
+      "ideal_body_weight_grams": 74,
+      "notes": ""
+    },
+    {
+      "day": 5,
+      "feed_amount_per_bird": 24,
+      "feed_type": "بادي (23%)",
+      "water_amount_per_bird": 43.2,
+      "temperature_celsius": 32.0,
+      "humidity_percentage": 60,
+      "ventilation": {
+        "type": "تهوية دنيا",
+        "air_per_bird_m3_hr": 0.7,
+        "details": "الحد الأدنى من التهوية لضمان جودة الهواء وإزالة الرطوبة والأمونيا",
+        "tips": "التأكد من عدم وجود تيارات هواء مباشرة على الكتاكيت"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 30,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "مضاد حيوي وقائي (إنروفلوكساسين)",
+          "type": "مضاد حيوي",
+          "purpose": "وقاية من العدوى البكتيرية"
+        }
+      ],
+      "ideal_body_weight_grams": 87,
+      "notes": ""
+    },
+    {
+      "day": 6,
+      "feed_amount_per_bird": 27,
+      "feed_type": "بادي (23%)",
+      "water_amount_per_bird": 48.6,
+      "temperature_celsius": 32.0,
+      "humidity_percentage": 60,
+      "ventilation": {
+        "type": "تهوية دنيا",
+        "air_per_bird_m3_hr": 0.75,
+        "details": "الحد الأدنى من التهوية لضمان جودة الهواء وإزالة الرطوبة والأمونيا",
+        "tips": "التأكد من عدم وجود تيارات هواء مباشرة على الكتاكيت"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 30,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 102,
+      "notes": ""
+    },
+    {
+      "day": 7,
+      "feed_amount_per_bird": 30,
+      "feed_type": "بادي (23%)",
+      "water_amount_per_bird": 54.0,
+      "temperature_celsius": 32.0,
+      "humidity_percentage": 60,
+      "ventilation": {
+        "type": "تهوية دنيا",
+        "air_per_bird_m3_hr": 0.8,
+        "details": "الحد الأدنى من التهوية لضمان جودة الهواء وإزالة الرطوبة والأمونيا",
+        "tips": "التأكد من عدم وجود تيارات هواء مباشرة على الكتاكيت"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 30,
+      "vaccinations": "نيوكاسل + IB (رش أو تقطير عين)",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 118,
+      "notes": ""
+    },
+    {
+      "day": 8,
+      "feed_amount_per_bird": 33,
+      "feed_type": "بادي (23%)",
+      "water_amount_per_bird": 59.4,
+      "temperature_celsius": 30.5,
+      "humidity_percentage": 60,
+      "ventilation": {
+        "type": "تهوية دنيا",
+        "air_per_bird_m3_hr": 0.85,
+        "details": "الحد الأدنى من التهوية لضمان جودة الهواء وإزالة الرطوبة والأمونيا",
+        "tips": "التأكد من عدم وجود تيارات هواء مباشرة على الكتاكيت"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 30,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "فيتامينات بعد التحصين",
+          "type": "فيتامين",
+          "purpose": "تقوية المناعة والوقاية"
+        }
+      ],
+      "ideal_body_weight_grams": 136,
+      "notes": ""
+    },
+    {
+      "day": 9,
+      "feed_amount_per_bird": 36,
+      "feed_type": "بادي (23%)",
+      "water_amount_per_bird": 64.8,
+      "temperature_celsius": 30.5,
+      "humidity_percentage": 60,
+      "ventilation": {
+        "type": "تهوية دنيا",
+        "air_per_bird_m3_hr": 0.9,
+        "details": "الحد الأدنى من التهوية لضمان جودة الهواء وإزالة الرطوبة والأمونيا",
+        "tips": "التأكد من عدم وجود تيارات هواء مباشرة على الكتاكيت"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 30,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "فيتامينات بعد التحصين",
+          "type": "فيتامين",
+          "purpose": "تقوية المناعة والوقاية"
+        }
+      ],
+      "ideal_body_weight_grams": 156,
+      "notes": ""
+    },
+    {
+      "day": 10,
+      "feed_amount_per_bird": 39,
+      "feed_type": "بادي (23%)",
+      "water_amount_per_bird": 70.2,
+      "temperature_celsius": 30.5,
+      "humidity_percentage": 60,
+      "ventilation": {
+        "type": "تهوية انتقالية",
+        "air_per_bird_m3_hr": 1.0,
+        "details": "تهوية متوسطة مع زيادة تدريجية حسب عمر ووزن الطيور",
+        "tips": "مراقبة مستوى CO₂ والأمونيا والحرارة"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 30,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "فيتامينات بعد التحصين",
+          "type": "فيتامين",
+          "purpose": "تقوية المناعة والوقاية"
+        }
+      ],
+      "ideal_body_weight_grams": 178,
+      "notes": ""
+    },
+    {
+      "day": 11,
+      "feed_amount_per_bird": 42,
+      "feed_type": "نامي (21%)",
+      "water_amount_per_bird": 75.6,
+      "temperature_celsius": 29.0,
+      "humidity_percentage": 60,
+      "ventilation": {
+        "type": "تهوية انتقالية",
+        "air_per_bird_m3_hr": 1.1,
+        "details": "تهوية متوسطة مع زيادة تدريجية حسب عمر ووزن الطيور",
+        "tips": "مراقبة مستوى CO₂ والأمونيا والحرارة"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 25,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 201,
+      "notes": ""
+    },
+    {
+      "day": 12,
+      "feed_amount_per_bird": 45,
+      "feed_type": "نامي (21%)",
+      "water_amount_per_bird": 81.0,
+      "temperature_celsius": 29.0,
+      "humidity_percentage": 60,
+      "ventilation": {
+        "type": "تهوية انتقالية",
+        "air_per_bird_m3_hr": 1.2,
+        "details": "تهوية متوسطة مع زيادة تدريجية حسب عمر ووزن الطيور",
+        "tips": "مراقبة مستوى CO₂ والأمونيا والحرارة"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 25,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 226,
+      "notes": ""
+    },
+    {
+      "day": 13,
+      "feed_amount_per_bird": 49,
+      "feed_type": "نامي (21%)",
+      "water_amount_per_bird": 88.2,
+      "temperature_celsius": 29.0,
+      "humidity_percentage": 60,
+      "ventilation": {
+        "type": "تهوية انتقالية",
+        "air_per_bird_m3_hr": 1.3,
+        "details": "تهوية متوسطة مع زيادة تدريجية حسب عمر ووزن الطيور",
+        "tips": "مراقبة مستوى CO₂ والأمونيا والحرارة"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 25,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 252,
+      "notes": ""
+    },
+    {
+      "day": 14,
+      "feed_amount_per_bird": 52,
+      "feed_type": "نامي (21%)",
+      "water_amount_per_bird": 93.6,
+      "temperature_celsius": 29.0,
+      "humidity_percentage": 60,
+      "ventilation": {
+        "type": "تهوية انتقالية",
+        "air_per_bird_m3_hr": 1.4,
+        "details": "تهوية متوسطة مع زيادة تدريجية حسب عمر ووزن الطيور",
+        "tips": "مراقبة مستوى CO₂ والأمونيا والحرارة"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 25,
+      "vaccinations": "جمبورو (IBD) - شرب",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "مضاد كوكسيديا (أمبروليوم)",
+          "type": "مضاد كوكسيديا",
+          "purpose": "الوقاية من الكوكسيديا"
+        }
+      ],
+      "ideal_body_weight_grams": 280,
+      "notes": ""
+    },
+    {
+      "day": 15,
+      "feed_amount_per_bird": 55,
+      "feed_type": "نامي (21%)",
+      "water_amount_per_bird": 99.0,
+      "temperature_celsius": 28.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية انتقالية",
+        "air_per_bird_m3_hr": 1.5,
+        "details": "تهوية متوسطة مع زيادة تدريجية حسب عمر ووزن الطيور",
+        "tips": "مراقبة مستوى CO₂ والأمونيا والحرارة"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 25,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "مضاد كوكسيديا (أمبروليوم)",
+          "type": "مضاد كوكسيديا",
+          "purpose": "الوقاية من الكوكسيديا"
+        }
+      ],
+      "ideal_body_weight_grams": 310,
+      "notes": ""
+    },
+    {
+      "day": 16,
+      "feed_amount_per_bird": 58,
+      "feed_type": "نامي (21%)",
+      "water_amount_per_bird": 104.4,
+      "temperature_celsius": 28.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية انتقالية",
+        "air_per_bird_m3_hr": 1.6,
+        "details": "تهوية متوسطة مع زيادة تدريجية حسب عمر ووزن الطيور",
+        "tips": "مراقبة مستوى CO₂ والأمونيا والحرارة"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 25,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "مضاد كوكسيديا (أمبروليوم)",
+          "type": "مضاد كوكسيديا",
+          "purpose": "الوقاية من الكوكسيديا"
+        }
+      ],
+      "ideal_body_weight_grams": 342,
+      "notes": ""
+    },
+    {
+      "day": 17,
+      "feed_amount_per_bird": 61,
+      "feed_type": "نامي (21%)",
+      "water_amount_per_bird": 109.8,
+      "temperature_celsius": 28.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية انتقالية",
+        "air_per_bird_m3_hr": 1.7,
+        "details": "تهوية متوسطة مع زيادة تدريجية حسب عمر ووزن الطيور",
+        "tips": "مراقبة مستوى CO₂ والأمونيا والحرارة"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 22,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 376,
+      "notes": ""
+    },
+    {
+      "day": 18,
+      "feed_amount_per_bird": 64,
+      "feed_type": "نامي (21%)",
+      "water_amount_per_bird": 115.2,
+      "temperature_celsius": 28.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية انتقالية",
+        "air_per_bird_m3_hr": 1.8,
+        "details": "تهوية متوسطة مع زيادة تدريجية حسب عمر ووزن الطيور",
+        "tips": "مراقبة مستوى CO₂ والأمونيا والحرارة"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 22,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 412,
+      "notes": ""
+    },
+    {
+      "day": 19,
+      "feed_amount_per_bird": 68,
+      "feed_type": "نامي (21%)",
+      "water_amount_per_bird": 122.4,
+      "temperature_celsius": 27.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية انتقالية",
+        "air_per_bird_m3_hr": 1.9,
+        "details": "تهوية متوسطة مع زيادة تدريجية حسب عمر ووزن الطيور",
+        "tips": "مراقبة مستوى CO₂ والأمونيا والحرارة"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 22,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 450,
+      "notes": ""
+    },
+    {
+      "day": 20,
+      "feed_amount_per_bird": 71,
+      "feed_type": "نامي (21%)",
+      "water_amount_per_bird": 127.8,
+      "temperature_celsius": 27.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية انتقالية",
+        "air_per_bird_m3_hr": 2.0,
+        "details": "تهوية متوسطة مع زيادة تدريجية حسب عمر ووزن الطيور",
+        "tips": "مراقبة مستوى CO₂ والأمونيا والحرارة"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 22,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 490,
+      "notes": ""
+    },
+    {
+      "day": 21,
+      "feed_amount_per_bird": 75,
+      "feed_type": "نامي (21%)",
+      "water_amount_per_bird": 135.0,
+      "temperature_celsius": 27.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية انتقالية",
+        "air_per_bird_m3_hr": 2.1,
+        "details": "تهوية متوسطة مع زيادة تدريجية حسب عمر ووزن الطيور",
+        "tips": "مراقبة مستوى CO₂ والأمونيا والحرارة"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 22,
+      "vaccinations": "نيوكاسل + IB (تعزيزي - شرب)",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 532,
+      "notes": ""
+    },
+    {
+      "day": 22,
+      "feed_amount_per_bird": 78,
+      "feed_type": "نامي (21%)",
+      "water_amount_per_bird": 140.4,
+      "temperature_celsius": 25.5,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 2.5,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 20,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "فيتامينات بعد التحصين",
+          "type": "فيتامين",
+          "purpose": "تقوية المناعة والوقاية"
+        }
+      ],
+      "ideal_body_weight_grams": 576,
+      "notes": ""
+    },
+    {
+      "day": 23,
+      "feed_amount_per_bird": 82,
+      "feed_type": "نامي (21%)",
+      "water_amount_per_bird": 147.6,
+      "temperature_celsius": 25.5,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 2.57,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 20,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "فيتامينات بعد التحصين",
+          "type": "فيتامين",
+          "purpose": "تقوية المناعة والوقاية"
+        }
+      ],
+      "ideal_body_weight_grams": 622,
+      "notes": ""
+    },
+    {
+      "day": 24,
+      "feed_amount_per_bird": 85,
+      "feed_type": "نامي (21%)",
+      "water_amount_per_bird": 153.0,
+      "temperature_celsius": 25.5,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 2.64,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 20,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 670,
+      "notes": ""
+    },
+    {
+      "day": 25,
+      "feed_amount_per_bird": 89,
+      "feed_type": "نامي (21%)",
+      "water_amount_per_bird": 160.2,
+      "temperature_celsius": 25.5,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 2.71,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 20,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "فيتامينات ومعادن",
+          "type": "فيتامين",
+          "purpose": "تقوية المناعة والوقاية"
+        }
+      ],
+      "ideal_body_weight_grams": 720,
+      "notes": ""
+    },
+    {
+      "day": 26,
+      "feed_amount_per_bird": 92,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 165.6,
+      "temperature_celsius": 24.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 2.78,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 18,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "فيتامينات ومعادن",
+          "type": "فيتامين",
+          "purpose": "تقوية المناعة والوقاية"
+        }
+      ],
+      "ideal_body_weight_grams": 772,
+      "notes": ""
+    },
+    {
+      "day": 27,
+      "feed_amount_per_bird": 96,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 172.8,
+      "temperature_celsius": 24.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 2.85,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 18,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "فيتامينات ومعادن",
+          "type": "فيتامين",
+          "purpose": "تقوية المناعة والوقاية"
+        }
+      ],
+      "ideal_body_weight_grams": 826,
+      "notes": ""
+    },
+    {
+      "day": 28,
+      "feed_amount_per_bird": 99,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 178.2,
+      "temperature_celsius": 24.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 2.92,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 18,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 882,
+      "notes": ""
+    },
+    {
+      "day": 29,
+      "feed_amount_per_bird": 103,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 185.4,
+      "temperature_celsius": 23.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 2.99,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 18,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 940,
+      "notes": ""
+    },
+    {
+      "day": 30,
+      "feed_amount_per_bird": 106,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 190.8,
+      "temperature_celsius": 23.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 3.06,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 18,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 1000,
+      "notes": ""
+    },
+    {
+      "day": 31,
+      "feed_amount_per_bird": 110,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 198.0,
+      "temperature_celsius": 23.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 3.13,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 16,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 1062,
+      "notes": ""
+    },
+    {
+      "day": 32,
+      "feed_amount_per_bird": 113,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 203.4,
+      "temperature_celsius": 23.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 3.2,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 16,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 1126,
+      "notes": ""
+    },
+    {
+      "day": 33,
+      "feed_amount_per_bird": 117,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 210.6,
+      "temperature_celsius": 22.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 3.27,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 20,
+      "stocking_density_per_m2": 16,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 1192,
+      "notes": ""
+    },
+    {
+      "day": 34,
+      "feed_amount_per_bird": 120,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 216.0,
+      "temperature_celsius": 22.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 3.34,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 23,
+      "stocking_density_per_m2": 16,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 1260,
+      "notes": ""
+    },
+    {
+      "day": 35,
+      "feed_amount_per_bird": 124,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 223.2,
+      "temperature_celsius": 22.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 3.41,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 23,
+      "stocking_density_per_m2": 16,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "إلكتروليتات ومضاد إجهاد",
+          "type": "مضاد إجهاد",
+          "purpose": "تقليل الإجهاد قبل التسويق"
+        }
+      ],
+      "ideal_body_weight_grams": 1330,
+      "notes": ""
+    },
+    {
+      "day": 36,
+      "feed_amount_per_bird": 127,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 228.6,
+      "temperature_celsius": 21.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 3.48,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 23,
+      "stocking_density_per_m2": 14,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 1402,
+      "notes": ""
+    },
+    {
+      "day": 37,
+      "feed_amount_per_bird": 130,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 234.0,
+      "temperature_celsius": 21.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 3.55,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 23,
+      "stocking_density_per_m2": 14,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 1476,
+      "notes": ""
+    },
+    {
+      "day": 38,
+      "feed_amount_per_bird": 134,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 241.2,
+      "temperature_celsius": 21.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 3.62,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 23,
+      "stocking_density_per_m2": 14,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 1552,
+      "notes": ""
+    },
+    {
+      "day": 39,
+      "feed_amount_per_bird": 137,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 246.6,
+      "temperature_celsius": 21.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 3.69,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 23,
+      "stocking_density_per_m2": 14,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 1630,
+      "notes": ""
+    },
+    {
+      "day": 40,
+      "feed_amount_per_bird": 141,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 253.8,
+      "temperature_celsius": 21.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 3.76,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 23,
+      "stocking_density_per_m2": 14,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [
+        {
+          "name": "إلكتروليتات ومضاد إجهاد",
+          "type": "مضاد إجهاد",
+          "purpose": "تقليل الإجهاد قبل التسويق"
+        }
+      ],
+      "ideal_body_weight_grams": 1710,
+      "notes": ""
+    },
+    {
+      "day": 41,
+      "feed_amount_per_bird": 144,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 259.2,
+      "temperature_celsius": 21.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 3.83,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 23,
+      "stocking_density_per_m2": 13,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 1792,
+      "notes": ""
+    },
+    {
+      "day": 42,
+      "feed_amount_per_bird": 148,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 266.4,
+      "temperature_celsius": 21.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 3.9,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 23,
+      "stocking_density_per_m2": 13,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 1876,
+      "notes": ""
+    },
+    {
+      "day": 43,
+      "feed_amount_per_bird": 151,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 271.8,
+      "temperature_celsius": 21.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 3.97,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 23,
+      "stocking_density_per_m2": 13,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 1962,
+      "notes": ""
+    },
+    {
+      "day": 44,
+      "feed_amount_per_bird": 154,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 277.2,
+      "temperature_celsius": 21.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 4.0,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 23,
+      "stocking_density_per_m2": 13,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 2050,
+      "notes": ""
+    },
+    {
+      "day": 45,
+      "feed_amount_per_bird": 158,
+      "feed_type": "ناهي (19%)",
+      "water_amount_per_bird": 284.4,
+      "temperature_celsius": 21.0,
+      "humidity_percentage": 55,
+      "ventilation": {
+        "type": "تهوية نفقية",
+        "air_per_bird_m3_hr": 4.0,
+        "details": "تهوية كاملة لتبريد الطيور وتجديد الهواء بالكامل",
+        "tips": "ضبط سرعة المراوح حسب درجة الحرارة ووزن الطيور"
+      },
+      "lighting_hours": 23,
+      "stocking_density_per_m2": 13,
+      "vaccinations": "",
+      "expected_diseases": "",
+      "recommended_medications": [],
+      "ideal_body_weight_grams": 2140,
+      "notes": ""
+    }
+  ]
+}

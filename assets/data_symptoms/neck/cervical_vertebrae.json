@@ -1,0 +1,105 @@
+{
+  "id": "cervical_vertebrae",
+  "label": "الفقرات العنقية",
+  "description": "الفقرات العنقية تمنح الرقبة مرونتها، وأعراض الرقبة مثل الالتواء أو الارتخاء غالبا تكون مرتبطة بأمراض عصبية أو تسممات أكثر من كونها مرضا عظميا موضعيا.",
+  "normal_images": [],
+  "diseases": [
+    {
+      "id": "newcastle_neck_twist",
+      "disease_id": "newcastle",
+      "part_id": "cervical_vertebrae",
+      "section": "respiratory",
+      "label": "النيوكاسل",
+      "name": "النيوكاسل والتواء الرقبة",
+      "quick_view": {
+        "quick_treatment": "لا يوجد علاج نوعي للفيروس؛ دعم عام وإلكتروليتات وتقليل الإجهاد والسيطرة على العدوى الثانوية.",
+        "short_description": "النيوكاسل قد يسبب التواء الرقبة أو دوران أو شلل، وغالبا يظهر مع أعراض تنفسية أو إسهال أخضر أو نفوق.",
+        "main_symptoms": [
+          "التواء الرقبة",
+          "دوران أو ترنح",
+          "إسهال أخضر",
+          "صعوبة تنفس أو نفوق سريع"
+        ],
+        "key_action": "عزل الحالات ومراجعة التحصين ودعم القطيع وتقليل الإجهاد.",
+        "severity": "شديد",
+        "contagious": true,
+        "incubation_period": "2 - 15 يوم"
+      },
+      "images": []
+    },
+    {
+      "id": "vitamin_e_deficiency_neck",
+      "disease_id": "vitamin_e_deficiency",
+      "part_id": "cervical_vertebrae",
+      "section": "nutritional_metabolic",
+      "label": "نقص فيتامين هـ والسيلينيوم",
+      "name": "نقص فيتامين هـ والتواء الرقبة",
+      "quick_view": {
+        "quick_treatment": "فيتامين هـ مع سيلينيوم حسب المنتج + تغيير العلف القديم أو المؤكسد.",
+        "short_description": "نقص فيتامين هـ والسيلينيوم قد يسبب تلفا عصبيا يظهر كالتواء رقبة وفقدان توازن وسقوط.",
+        "main_symptoms": [
+          "التواء الرأس أو الرقبة",
+          "فقدان توازن",
+          "رعشة أو تشنجات",
+          "ضعف حركة"
+        ],
+        "key_action": "غيّر العلف المشتبه فيه وادعم بفيتامين هـ وسيلينيوم حسب المنتج مع الحذر من زيادة السيلينيوم.",
+        "severity": "متوسط إلى شديد",
+        "contagious": false,
+        "incubation_period": "يتطور خلال أسابيع"
+      },
+      "images": [
+        {
+          "path": "assets/images/head/brain/vitamin_e_deficiency/vitamin_e_deficiency_1.jpg",
+          "label": "التواء الرأس مع نقص فيتامين هـ"
+        }
+      ]
+    },
+    {
+      "id": "botulism_limberneck",
+      "disease_id": "botulism",
+      "part_id": "cervical_vertebrae",
+      "section": "nervous",
+      "label": "التسمم السجقي",
+      "name": "التسمم السجقي وارتخاء الرقبة",
+      "quick_view": {
+        "quick_treatment": "إزالة مصدر السم مثل النافق أو العلف الفاسد أو المياه الراكدة + فحم نشط ودعم مياه عند الإمكان.",
+        "short_description": "التسمم السجقي يسبب شللا رخوا وارتخاء الرقبة والأجنحة والأرجل، وغالبا يرتبط بنافق متحلل أو مياه ملوثة.",
+        "main_symptoms": [
+          "ارتخاء الرقبة",
+          "شلل رخو",
+          "ضعف الأجنحة والأرجل",
+          "نفوق عند استمرار مصدر السم"
+        ],
+        "key_action": "ابحث عن مصدر التسمم وأزله فورا، وادعم الطيور التي ما زالت قادرة على الشرب.",
+        "severity": "شديد",
+        "contagious": false,
+        "incubation_period": "ساعات إلى أيام"
+      },
+      "images": []
+    },
+    {
+      "id": "marek_neck_paralysis",
+      "disease_id": "marek",
+      "part_id": "cervical_vertebrae",
+      "section": "nervous",
+      "label": "مرض ماريك",
+      "name": "ماريك والشلل العصبي",
+      "quick_view": {
+        "quick_treatment": "لا يوجد علاج للحالات العصبية؛ الوقاية بالتحصين في عمر الفقس وتحسين الأمن الحيوي.",
+        "short_description": "ماريك يسبب شللا تدريجيا في الأرجل أو الأجنحة وقد يظهر كضعف رقبة أو عدم اتزان مع هزال.",
+        "main_symptoms": [
+          "شلل تدريجي",
+          "ضعف حركة",
+          "هزال",
+          "وضعية غير طبيعية للأرجل أو الرقبة"
+        ],
+        "key_action": "راجع تاريخ التحصين واعزل الحالات الضعيفة؛ العلاج لا يعيد الأعصاب المتضررة.",
+        "severity": "شديد ومزمن",
+        "contagious": true,
+        "incubation_period": "أسابيع إلى أشهر"
+      },
+      "images": []
+    }
+  ]
+}

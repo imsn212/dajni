@@ -1,0 +1,39 @@
+{
+  "_comment": "ملف تعريف أمراض التغذية والتمثيل الغذائي - يحتوي على قائمة الأمراض المسجلة في هذا الجهاز",
+  "_usage": "عند إضافة مرض جديد لأمراض التغذية، أضف معرّفه واسمه هنا حتى يتعرف عليه التطبيق تلقائياً",
+  "system_id": "nutritional_metabolic",
+  "system_name": "أمراض التغذية والتمثيل الغذائي",
+  "system_description": "الأمراض الناتجة عن نقص التغذية أو خلل في التمثيل الغذائي والعوامل البيئية",
+  "diseases": [
+    {
+      "id": "vitamin_a_deficiency",
+      "name": "نقص فيتامين أ",
+      "file": "vitamin_a_deficiency.json"
+    },
+    {
+      "id": "vitamin_e_deficiency",
+      "name": "نقص فيتامين E والسيلينيوم",
+      "file": "vitamin_e_deficiency.json"
+    },
+    {
+      "id": "calcium_deficiency",
+      "name": "نقص الكالسيوم",
+      "file": "calcium_deficiency.json"
+    },
+    {
+      "id": "ascites",
+      "name": "الاستسقاء (تجمع السوائل في البطن)",
+      "file": "ascites.json"
+    },
+    {
+      "id": "heat_stress",
+      "name": "الإجهاد الحراري",
+      "file": "heat_stress.json"
+    },
+    {
+      "id": "mycotoxicosis",
+      "name": "التسمم بالسموم الفطرية",
+      "file": "mycotoxicosis.json"
+    }
+  ]
+}

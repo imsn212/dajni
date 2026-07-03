@@ -1,0 +1,28 @@
+{
+  "id": "skin_feathers",
+  "label": "الجلد والريش",
+  "description": "الجلد والريش يحميان الجسم وينظمان درجة الحرارة",
+  "normal_images": [
+    {
+      "id": "skin",
+      "label": "الجلد",
+      "path": "assets/images/skin_feathers/skin/normal_skin.jpg"
+    },
+    {
+      "id": "feathers",
+      "label": "الريش",
+      "path": "assets/images/skin_feathers/feathers/normal_feathers.jpg"
+    }
+    
+  ],
+  "sub_parts": [
+    {
+      "id": "skin",
+      "file": "assets/data_symptoms/skin_feathers/skin.json"
+    },
+    {
+      "id": "feathers",
+      "file": "assets/data_symptoms/skin_feathers/feathers.json"
+    }
+  ]
+}

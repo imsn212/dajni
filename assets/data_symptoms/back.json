@@ -1,0 +1,36 @@
+{
+  "id": "back",
+  "label": "الظهر",
+  "description": "منطقة الظهر تحتوي على العمود الفقري والعضلات الداعمة",
+  "normal_images": [
+    {
+      "id": "spine",
+      "label": "العمود الفقري",
+      "path": "assets/images/back/spine/normal_spine.jpg"
+    },
+    {
+      "id": "muscles",
+      "label": "عضلات الظهر",
+      "path": "assets/images/back/tendons/normal_tendons.jpg"
+    },
+    {
+      "id": "tendons_ligaments",
+      "label": "الأوتار والأربطة",
+      "path": "assets/images/back/muscles/normal_muscles.jpg"
+    }
+  ],
+  "sub_parts": [
+    {
+      "id": "spine",
+      "file": "assets/data_symptoms/back/spine.json"
+    },
+    {
+      "id": "muscles",
+      "file": "assets/data_symptoms/back/muscles.json"
+    },
+    {
+      "id": "tendons_ligaments",
+      "file": "assets/data_symptoms/back/tendons_ligaments.json"
+    }
+  ]
+}

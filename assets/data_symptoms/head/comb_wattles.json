@@ -1,0 +1,119 @@
+{
+  "id": "comb_wattles",
+  "label": "العُرف والدلايات",
+  "description": "العُرف والدلايات مسؤولان عن تنظيم درجة حرارة الجسم وهما مؤشر على صحة الطائر",
+  "normal_images": [],
+  "diseases": [
+    {
+      "id": "fowl_cholera",
+      "disease_id": "pasteurella",
+      "part_id": "comb_wattles",
+      "section": "respiratory",
+      "label": "كوليرا الدواجن",
+      "name": "كوليرا الدواجن في العرف والدلايات",
+      "quick_view": {
+        "quick_treatment": "مضاد بكتيري مناسب مثل السلفا أو التتراسيكلين أو أموكسيسيلين حسب المنتج + عزل + تطهير شامل",
+        "short_description": "مرض بكتيري خطير جداً. العُرف بيتحول للون أزرق داكن (زرقة) ونفوق مفاجئ خلال ساعات. يحتاج علاج طوارئ فوري.",
+        "main_symptoms": [
+          "زرقة العُرف والدلايات (لون أزرق داكن)",
+          "نفوق مفاجئ دون أعراض واضحة",
+          "إسهال أخضر مصفر كريه الرائحة",
+          "إفرازات مخاطية أو دموية من الأنف"
+        ],
+        "key_action": "تدخل سريع بمضاد بكتيري مناسب + عزل الحالات + التخلص الآمن من النافق + تطهير الأدوات",
+        "severity": "شديد جداً - خطير",
+        "contagious": true,
+        "incubation_period": "1-3 أيام"
+      },
+      "images": [
+        {
+          "path": "assets/images/head/comb_wattles/fowl_cholera/fowl_cholera_1.jpg",
+          "label": "كوليرا الدواجن - زرقة العُرف والدلايات"
+        },
+        {
+          "path": "assets/images/head/comb_wattles/fowl_cholera/fowl_cholera_2.jpg",
+          "label": "كوليرا الدواجن - تورم واحتقان شديد"
+        },
+        {
+          "path": "assets/images/head/comb_wattles/fowl_cholera/fowl_cholera_3.jpg",
+          "label": "كوليرا الدواجن - لون أزرق داكن"
+        },
+        {
+          "path": "assets/images/head/comb_wattles/fowl_cholera/fowl_cholera_4.jpg",
+          "label": "كوليرا الدواجن - حالة حادة"
+        },
+        {
+          "path": "assets/images/head/comb_wattles/fowl_cholera/fowl_cholera_5.jpg",
+          "label": "كوليرا الدواجن - نزف في العُرف"
+        },
+        {
+          "path": "assets/images/head/comb_wattles/fowl_cholera/fowl_cholera_6.jpg",
+          "label": "كوليرا الدواجن - مرحلة متقدمة"
+        }
+      ]
+    },
+    {
+      "id": "fowl_pox_dry",
+      "disease_id": "fowl_pox",
+      "part_id": "comb_wattles",
+      "section": "skin_feathers",
+      "label": "جدري الدواجن الجاف",
+      "name": "جدري الدواجن - الشكل الجاف",
+      "quick_view": {
+        "quick_treatment": "تطهير بيود + جلسرين موضعي + مرهم مضاد حيوي + فيتامينات أ وج وهـ + مكافحة البعوض",
+        "short_description": "الشكل الشائع من الجدري بيظهر كبثور وقشور على العُرف والدلايات. أقل خطورة من الشكل الرطب. الشفاء خلال 3-5 أسابيع.",
+        "main_symptoms": [
+          "بثور وقشور بنية سميكة على العُرف",
+          "تشوه في شكل العُرف والدلايات",
+          "حكة شديدة في المناطق المصابة",
+          "انخفاض إنتاج البيض 15-30%"
+        ],
+        "key_action": "عزل + يود موضعي + مرهم مضاد حيوي + فيتامين أ + مراجعة تحصين القطيع السليم",
+        "severity": "متوسط",
+        "contagious": true,
+        "incubation_period": "4-10 أيام"
+      },
+      "images": [
+        {
+          "path": "assets/images/head/comb_wattles/fowl_pox_dry_form/fowl_pox_dry_form_1.jpg",
+          "label": "جدري الدواجن الجاف - بثور على العُرف"
+        },
+        {
+          "path": "assets/images/head/comb_wattles/fowl_pox_dry_form/fowl_pox_dry_form_2.jpg",
+          "label": "جدري الدواجن الجاف - قشور سميكة"
+        },
+        {
+          "path": "assets/images/head/comb_wattles/fowl_pox_dry_form/fowl_pox_dry_form_3.jpg",
+          "label": "جدري الدواجن الجاف - آفات متعددة"
+        },
+        {
+          "path": "assets/images/head/comb_wattles/fowl_pox_dry_form/fowl_pox_dry_form_5.jpg",
+          "label": "جدري الدواجن الجاف - حالة متقدمة"
+        }
+      ]
+    },
+    {
+      "id": "avian_influenza_comb_wattles",
+      "disease_id": "avian_influenza",
+      "part_id": "comb_wattles",
+      "section": "respiratory",
+      "label": "إنفلونزا الطيور",
+      "name": "إنفلونزا الطيور في العرف والدلايات",
+      "quick_view": {
+        "quick_treatment": "لا يوجد علاج نوعي للفيروس؛ عزل شديد وتطهير وتقليل الحركة داخل العنبر ودعم القطيع السليم",
+        "short_description": "إنفلونزا الطيور قد تظهر بزرقة أو تورم في العرف والدلايات مع نفوق مفاجئ أو أعراض تنفسية وهضمية، خصوصا في العترات عالية الضراوة.",
+        "main_symptoms": [
+          "زرقة العرف والدلايات",
+          "تورم الوجه أو الرأس",
+          "نفوق مفاجئ أو مرتفع",
+          "صعوبة تنفس أو إسهال أخضر"
+        ],
+        "key_action": "تقليل الحركة والعزل والتطهير الفوري ومراجعة الأمن الحيوي داخل المزرعة",
+        "severity": "شديد جدا",
+        "contagious": true,
+        "incubation_period": "3 - 7 أيام غالبا"
+      },
+      "images": []
+    }
+  ]
+}

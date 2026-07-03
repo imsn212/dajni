@@ -1,0 +1,110 @@
+[
+  {
+    "minAge": 1,
+    "maxAge": 3,
+    "minFeed": 10,
+    "maxFeed": 15,
+    "type": "بادئ (مفتت)",
+    "water": "20-30",
+    "notes": "تقديم العلف بكميات صغيرة"
+  },
+  {
+    "minAge": 4,
+    "maxAge": 7,
+    "minFeed": 20,
+    "maxFeed": 30,
+    "type": "بادئ (مفتت)",
+    "water": "40-60",
+    "notes": "زيادة تدريجية"
+  },
+  {
+    "minAge": 8,
+    "maxAge": 10,
+    "minFeed": 35,
+    "maxFeed": 50,
+    "type": "بادئ",
+    "water": "70-100",
+    "notes": "بداية التحويل لعلف محبب"
+  },
+  {
+    "minAge": 11,
+    "maxAge": 14,
+    "minFeed": 55,
+    "maxFeed": 75,
+    "type": "نامي",
+    "water": "110-150",
+    "notes": "تغيير نوع العلف"
+  },
+  {
+    "minAge": 15,
+    "maxAge": 18,
+    "minFeed": 80,
+    "maxFeed": 100,
+    "type": "نامي",
+    "water": "160-200",
+    "notes": "مراقبة الاستهلاك"
+  },
+  {
+    "minAge": 19,
+    "maxAge": 21,
+    "minFeed": 105,
+    "maxFeed": 120,
+    "type": "نامي",
+    "water": "210-240",
+    "notes": "فترة النمو السريع"
+  },
+  {
+    "minAge": 22,
+    "maxAge": 24,
+    "minFeed": 125,
+    "maxFeed": 140,
+    "type": "نامي",
+    "water": "250-280",
+    "notes": "توفر مياه نظيفة"
+  },
+  {
+    "minAge": 25,
+    "maxAge": 28,
+    "minFeed": 145,
+    "maxFeed": 165,
+    "type": "ناهي",
+    "water": "290-330",
+    "notes": "بداية علف النهاية"
+  },
+  {
+    "minAge": 29,
+    "maxAge": 32,
+    "minFeed": 170,
+    "maxFeed": 185,
+    "type": "ناهي",
+    "water": "340-370",
+    "notes": "مراقبة الوزن"
+  },
+  {
+    "minAge": 33,
+    "maxAge": 35,
+    "minFeed": 180,
+    "maxFeed": 200,
+    "type": "ناهي",
+    "water": "360-400",
+    "notes": "قبل التسويق"
+  },
+  {
+    "minAge": 36,
+    "maxAge": 40,
+    "minFeed": 180,
+    "maxFeed": 210,
+    "type": "ناهي",
+    "water": "380-420",
+    "notes": "تقليل البروتين"
+  },
+  {
+    "minAge": 41,
+    "maxAge": 45,
+    "minFeed": 180,
+    "maxFeed": 220,
+    "type": "ناهي",
+    "water": "380-440",
+    "notes": "تسويق"
+  }
+]

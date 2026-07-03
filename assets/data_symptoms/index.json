@@ -1,0 +1,42 @@
+[
+  {
+    "id": "head",
+    "label": "الرأس",
+    "file": "assets/data_symptoms/head.json"
+  },
+  {
+    "id": "neck",
+    "label": "الرقبة",
+    "file": "assets/data_symptoms/neck.json"
+  },
+  {
+    "id": "chest",
+    "label": "الصدر",
+    "file": "assets/data_symptoms/chest.json"
+  },
+  {
+    "id": "belly",
+    "label": "البطن",
+    "file": "assets/data_symptoms/belly.json"
+  },
+  {
+    "id": "back",
+    "label": "الظهر",
+    "file": "assets/data_symptoms/back.json"
+  },
+  {
+    "id": "wings",
+    "label": "الأجنحة",
+    "file": "assets/data_symptoms/wings.json"
+  },
+  {
+    "id": "legs",
+    "label": "الأرجل والأقدام",
+    "file": "assets/data_symptoms/legs.json"
+  },
+  {
+    "id": "skin_feathers",
+    "label": "الجلد والريش",
+    "file": "assets/data_symptoms/skin_feathers.json"
+  }
+]

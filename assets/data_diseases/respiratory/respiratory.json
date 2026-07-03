@@ -1,0 +1,54 @@
+{
+  "_comment": "ملف تعريف أمراض الجهاز التنفسي - يحتوي على قائمة الأمراض المسجلة في هذا الجهاز",
+  "_usage": "عند إضافة مرض جديد للجهاز التنفسي، أضف معرّفه واسمه هنا حتى يتعرف عليه التطبيق تلقائياً",
+  "system_id": "respiratory",
+  "system_name": "أمراض الجهاز التنفسي",
+  "system_description": "الأمراض التي تصيب الجهاز التنفسي للدواجن بما في ذلك القصبة الهوائية والرئتين والأكياس الهوائية والجيوب الأنفية",
+  "diseases": [
+    {
+      "id": "mycoplasma",
+      "name": "الميكوبلازما",
+      "file": "mycoplasma.json"
+    },
+    {
+      "id": "newcastle",
+      "name": "مرض النيوكاسل",
+      "file": "newcastle.json"
+    },
+    {
+      "id": "infectious_bronchitis",
+      "name": "الالتهاب الشعبي المعدي",
+      "file": "infectious_bronchitis.json"
+    },
+    {
+      "id": "avian_influenza",
+      "name": "إنفلونزا الطيور",
+      "file": "avian_influenza.json"
+    },
+    {
+      "id": "aspergillosis",
+      "name": "الأسبرجيلوسيس (داء الرشاشيات)",
+      "file": "aspergillosis.json"
+    },
+    {
+      "id": "coryza",
+      "name": "الزكام المعدي (كوريزا)",
+      "file": "coryza.json"
+    },
+    {
+      "id": "pasteurella",
+      "name": "الباستريلا (كوليرا الدواجن)",
+      "file": "pasteurella.json"
+    },
+    {
+      "id": "ort",
+      "name": "أورنيثوباكتيريوم رينوتراكيالي",
+      "file": "ort.json"
+    },
+    {
+      "id": "ilt",
+      "name": "التهاب الحنجرة والقصبة الهوائية المعدي",
+      "file": "ilt.json"
+    }
+  ]
+}

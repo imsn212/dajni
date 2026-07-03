@@ -1,0 +1,252 @@
+{
+  "id": "eye",
+  "label": "العين",
+  "description": "العين مسؤولة عن الرؤية وهي من أهم الحواس في الدواجن",
+  "normal_images": [
+    {
+      "id": "eye_normal",
+      "label": "عين طبيعية",
+      "path": "assets/images/head/eye/normal_eye.jpg"
+    }
+  ],
+  "diseases": [
+    {
+      "id": "mycoplasma_eye",
+      "disease_id": "mycoplasma",
+      "part_id": "eye",
+      "section": "respiratory",
+      "label": "الميكوبلازما",
+      "name": "الميكوبلازما في العين",
+      "quick_view": {
+        "quick_treatment": "تايلوزين أو تيامولين في ماء الشرب مع تحسين التهوية وعزل الطيور المصابة",
+        "short_description": "مرض بكتيري مزمن بيصيب الجهاز التنفسي والعين. بيسبب التهاب الملتحمة وإفرازات رغوية حول العين.",
+        "main_symptoms": [
+          "احمرار العين مع رغوة في الزاوية",
+          "إفرازات مخاطية من الأنف",
+          "خرخرة أثناء التنفس",
+          "تورم تحت العين أو في الجيوب الأنفية"
+        ],
+        "key_action": "عزل الطيور المصابة فوراً + تايلوزين أو تيامولين في الماء + تحسين التهوية",
+        "severity": "متوسط إلى مزمن",
+        "contagious": true,
+        "incubation_period": "6 - 21 يوم"
+      },
+
+      "images": [
+        {
+          "path": "assets/images/head/eye/mycoplasma_eye/mycoplasma_eye_1.jpg",
+          "label": "مايكوبلازما في العين - 1"
+        },
+        {
+          "path": "assets/images/head/eye/mycoplasma_eye/mycoplasma_eye_2.jpg",
+          "label": "مايكوبلازما في العين - 2"
+        },
+        {
+          "path": "assets/images/head/eye/mycoplasma_eye/mycoplasma_eye_3.jpg",
+          "label": "مايكوبلازما في العين - 3"
+        },
+        {
+          "path": "assets/images/head/eye/mycoplasma_eye/mycoplasma_eye_4.jpg",
+          "label": "مايكوبلازما في العين - 4"
+        },
+        {
+          "path": "assets/images/head/eye/mycoplasma_eye/mycoplasma_eye_5.jpg",
+          "label": "مايكوبلازما في العين - 5"
+        },
+        {
+          "path": "assets/images/head/eye/mycoplasma_eye/mycoplasma_eye_6.jpg",
+          "label": "مايكوبلازما في العين - 6"
+        },
+        {
+          "path": "assets/images/head/eye/mycoplasma_eye/mycoplasma_eye_7.jpg",
+          "label": "مايكوبلازما في العين - 7"
+        },
+        {
+          "path": "assets/images/head/eye/mycoplasma_eye/mycoplasma_eya_8.jpg",
+          "label": "مايكوبلازما في العين - 8"
+        }
+      ]
+    },
+    {
+      "id": "newcastle_eye",
+      "disease_id": "newcastle",
+      "part_id": "eye",
+      "section": "respiratory",
+      "label": "النيوكاسل",
+      "name": "مرض النيوكاسل في العين",
+      "quick_view": {
+        "quick_treatment": "لا يوجد علاج يقضي على الفيروس - رعاية داعمة + فيتامينات + مضادات حيوية للعدوى الثانوية عند الحاجة",
+        "short_description": "مرض فيروسي خطير بيسبب التهاب شديد في العين مع نزيف وتورم. سلالات شديدة الضراوة ممكن تسبب نفوق عالي.",
+        "main_symptoms": [
+          "احمرار شديد في العين",
+          "تورم الجفون والأنسجة المحيطة",
+          "نزيف نقطي تحت الملتحمة",
+          "التواء الرقبة (في الحالات العصبية)"
+        ],
+        "key_action": "عزل فوري + فيتامينات أ د3 هـ + إلكتروليتات + مضاد حيوي للعدوى الثانوية عند الحاجة",
+        "severity": "مرتفع",
+        "contagious": true,
+        "incubation_period": "2 - 7 أيام"
+      },
+      
+      "images": [
+        {
+          "path": "assets/images/head/eye/newcastle_eye/newcastle_eye_1.jpg",
+          "label": "النيوكاسل في العين - 1"
+        },
+        {
+          "path": "assets/images/head/eye/newcastle_eye/newcastle_eye_2.jpg",
+          "label": "النيوكاسل في العين - 2"
+        },
+        {
+          "path": "assets/images/head/eye/newcastle_eye/newcastle_eye_3.jpg",
+          "label": "النيوكاسل في العين - 3"
+        },
+        {
+          "path": "assets/images/head/eye/newcastle_eye/newcastle_eye_4.jpg",
+          "label": "النيوكاسل في العين - 4"
+        },
+        {
+          "path": "assets/images/head/eye/newcastle_eye/newcastle_eye_5.jpg",
+          "label": "النيوكاسل في العين - 5"
+        },
+        {
+          "path": "assets/images/head/eye/newcastle_eye/newcastle_eye_6.jpg",
+          "label": "النيوكاسل في العين - 6"
+        }
+      ]
+    },
+    {
+      "id": "fowl_pox_eye",
+      "disease_id": "fowl_pox",
+      "part_id": "eye",
+      "section": "skin_feathers",
+      "label": "جدري الدواجن",
+      "name": "جدري الدواجن في العين",
+      "quick_view": {
+        "quick_treatment": "تطهير بمحلول يود مخفف + مرهم مضاد حيوي موضعي + فيتامينات أ د3 هـ + مكافحة البعوض",
+        "short_description": "مرض فيروسي بيظهر كنتوءات وقشور حول العين. الجدري الجاف أخف من الرطب. لا يوجد علاج للفيروس - علاج داعم فقط.",
+        "main_symptoms": [
+          "نتوءات وقشور حول العين",
+          "تورم واحمرار الجفون",
+          "إفرازات لزجة والتصاق الجفون",
+          "انخفاض إنتاج البيض 20-40%"
+        ],
+        "key_action": "عزل + تطهير بيود مخفف + مرهم مضاد حيوي + فيتامينات + مكافحة البعوض",
+        "severity": "متوسط إلى شديد",
+        "contagious": true,
+        "incubation_period": "4-10 أيام"
+      },
+      "images": [
+        {
+          "path": "assets/images/head/eye/fowl_pox/fowl_pox_1.jpg",
+          "label": "جدري الدواجن في العين - 1"
+        },
+        {
+          "path": "assets/images/head/eye/fowl_pox/fowl_pox_2.jpg",
+          "label": "جدري الدواجن في العين - 2"
+        },
+        {
+          "path": "assets/images/head/eye/fowl_pox/fowl_pox_3.jpg",
+          "label": "جدري الدواجن في العين - 3"
+        },
+        {
+          "path": "assets/images/head/eye/fowl_pox/fowl_pox_4.jpg",
+          "label": "جدري الدواجن في العين - 4"
+        }
+      ]
+    },
+    {
+      "id": "vitamin_a_deficiency_eye",
+      "disease_id": "vitamin_a_deficiency",
+      "part_id": "eye",
+      "section": "nutritional_metabolic",
+      "label": "نقص فيتامين أ",
+      "name": "نقص فيتامين أ في العين",
+      "quick_view": {
+        "quick_treatment": "فيتامين أ بجرعة علاجية حسب المنتج + فيتامينات أ د3 هـ في الماء + تصحيح العلف",
+        "short_description": "نقص فيتامين أ يسبب جفاف العين وإفرازات بيضاء متجبنة. مرض غير معدي ويستجيب عند تصحيح العلف مبكرا.",
+        "main_symptoms": [
+          "جفاف العين وفقدان اللمعان",
+          "إفرازات بيضاء متجبنة",
+          "عتامة القرنية (عمى مؤقت)",
+          "عمى ليلي"
+        ],
+        "key_action": "فيتامين أ أو فيتامينات أ د3 هـ حسب المنتج مع مراجعة العلف ومخلوط الفيتامينات",
+        "severity": "متوسط إلى شديد",
+        "contagious": false,
+        "incubation_period": "2-6 أسابيع من بدء النقص"
+      },
+      "images": [
+        {
+          "path": "assets/images/head/eye/vitamin_a_eya/vitamin_a_eye_1.png",
+          "label": "نقص فيتامين أ في العين - 1"
+        },
+        {
+          "path": "assets/images/head/eye/vitamin_a_eya/vitamin_a_eye_2.png",
+          "label": "نقص فيتامين أ في العين - 2"
+        }
+      ]
+    },
+    {
+      "id": "infectious_coryza_eye",
+      "disease_id": "coryza",
+      "part_id": "eye",
+      "section": "respiratory",
+      "label": "الزكام المعدي",
+      "name": "الزكام المعدي في العين",
+      "quick_view": {
+        "quick_treatment": "سلفاكينوكسالين أو دوكسيسيكلين في الماء + فيتامينات أ د3 هـ + تنظيف العين بمحلول ملحي",
+        "short_description": "مرض بكتيري سريع الانتشار بيسبب تورم شديد في الوجه حول العين مع إفرازات كريهة. ينتشر في 100% من القطيع خلال أيام.",
+        "main_symptoms": [
+          "تورم شديد حول العين والوجه",
+          "إفرازات أنفية كريهة الرائحة",
+          "التهاب الملتحمة الشديد",
+          "انخفاض حاد في إنتاج البيض"
+        ],
+        "key_action": "سلفوناميدات أو تتراسيكلين حسب المنتج + عزل + تحسين التهوية + فيتامين ك مع السلفا عند الحاجة",
+        "severity": "شديد",
+        "contagious": true,
+        "incubation_period": "1-3 أيام"
+      },
+      "images": [
+        {
+          "path": "assets/images/head/eye/Infectious_coryza/Infectious_Coryza.jpg",
+          "label": "الزكام المعدي في العين - 1"
+        },
+        {
+          "path": "assets/images/head/eye/Infectious_coryza/Infectious_Coryza_2.jpg",
+          "label": "الزكام المعدي في العين - 2"
+        },
+        {
+          "path": "assets/images/head/eye/Infectious_coryza/Infectious_Coryza_3.jpg",
+          "label": "الزكام المعدي في العين - 3"
+        },
+        {
+          "path": "assets/images/head/eye/Infectious_coryza/Infectious_Coryza_4.jpg",
+          "label": "الزكام المعدي في العين - 4"
+        },
+        {
+          "path": "assets/images/head/eye/Infectious_coryza/Infectious_Coryza_5.jpg",
+          "label": "الزكام المعدي في العين - 5"
+        },
+        {
+          "path": "assets/images/head/eye/Infectious_coryza/Infectious_Coryza_6.jpg",
+          "label": "الزكام المعدي في العين - 6"
+        },
+        {
+          "path": "assets/images/head/eye/Infectious_coryza/Infectious_Coryza_7.jpg",
+          "label": "الزكام المعدي في العين - 7"
+        },
+        {
+          "path": "assets/images/head/eye/Infectious_coryza/Infectious_Coryza_8.jpg",
+          "label": "الزكام المعدي في العين - 8"
+        },
+        {
+          "path": "assets/images/head/eye/Infectious_coryza/Infectious_Coryza_9.jpg",
+          "label": "الزكام المعدي في العين - 9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "essential_amino_acids": [
+    {
+      "name": "الليسين",
+      "english_name": "Lysine",
+      "chemical_formula": "C6H14N2O2",
+      "requirement_percentage": {
+        "starter": "1.2%",
+        "grower": "1.1%",
+        "finisher": "1.0%"
+      },
+      "functions": [
+        "بناء العضلات واللحم",
+        "امتصاص الكالسيوم",
+        "تكوين الكولاجين والأنسجة",
+        "تحسين كفاءة تحويل العلف"
+      ],
+      "deficiency_symptoms": [
+        "بطء النمو",
+        "ضعف العضلات",
+        "تشوه عظام الأرجل",
+        "انخفاض إنتاج البيض"
+      ],
+      "commercial_forms": "L-Lysine HCl (78.8% lysine)"
+    },
+    {
+      "name": "الميثيونين",
+      "english_name": "Methionine",
+      "chemical_formula": "C5H11NO2S",
+      "requirement_percentage": {
+        "starter": "0.5%",
+        "grower": "0.45%",
+        "finisher": "0.4%"
+      },
+      "functions": [
+        "تكوين الريش",
+        "تحسين المناعة",
+        "النمو السريع",
+        "إزالة السموم من الكبد"
+      ],
+      "deficiency_symptoms": [
+        "بطء النمو",
+        "ريش خشن أو متساقط",
+        "تضخم كبدي دهني",
+        "ضعف المناعة"
+      ],
+      "commercial_forms": "DL-Methionine, L-Methionine"
+    },
+    {
+      "name": "الثريونين",
+      "english_name": "Threonine",
+      "chemical_formula": "C4H9NO3",
+      "requirement_percentage": {
+        "starter": "0.8%",
+        "grower": "0.74%",
+        "finisher": "0.68%"
+      },
+      "functions": [
+        "صحة الجهاز الهضمي",
+        "تكوين المخاط المبطن للأمعاء",
+        "بناء البروتين العضلي",
+        "دعم المناعة"
+      ],
+      "deficiency_symptoms": [
+        "ضعف الهضم",
+        "بطء النمو",
+        "انخفاض المناعة"
+      ],
+      "commercial_forms": "L-Threonine (98.5%)"
+    },
+    {
+      "name": "التريبتوفان",
+      "english_name": "Tryptophan",
+      "chemical_formula": "C11H12N2O2",
+      "requirement_percentage": {
+        "starter": "0.2%",
+        "grower": "0.18%",
+        "finisher": "0.16%"
+      },
+      "functions": [
+        "تصنيع السيروتونين",
+        "تحسين الشهية",
+        "تقليل الإجهاد",
+        "النمو والخصوبة"
+      ],
+      "deficiency_symptoms": [
+        "فقدان الشهية",
+        "عصبية ونقر الريش",
+        "بطء النمو"
+      ],
+      "commercial_forms": "L-Tryptophan"
+    },
+    {
+      "name": "الأرجينين",
+      "english_name": "Arginine",
+      "chemical_formula": "C6H14N4O2",
+      "requirement_percentage": {
+        "starter": "1.25%",
+        "grower": "1.15%",
+        "finisher": "1.05%"
+      },
+      "functions": [
+        "تكوين الريش والعضلات",
+        "إنتاج هرمونات النمو",
+        "توسيع الأوعية الدموية"
+      ]
+    },
+    {
+      "name": "الفالين",
+      "english_name": "Valine",
+      "chemical_formula": "C5H11NO2",
+      "requirement_percentage": {
+        "starter": "0.9%",
+        "grower": "0.82%",
+        "finisher": "0.75%"
+      },
+      "functions": [
+        "بناء البروتين العضلي",
+        "إنتاج الطاقة",
+        "عضو في BCAA"
+      ]
+    },
+    {
+      "name": "الآيزوليوسين",
+      "english_name": "Isoleucine",
+      "chemical_formula": "C6H13NO2",
+      "requirement_percentage": {
+        "starter": "0.8%",
+        "grower": "0.73%",
+        "finisher": "0.67%"
+      },
+      "functions": [
+        "بناء البروتين العضلي",
+        "توازن الطاقة",
+        "عضو في BCAA"
+      ]
+    },
+    {
+      "name": "اللوسين",
+      "english_name": "Leucine",
+      "chemical_formula": "C6H13NO2",
+      "requirement_percentage": {
+        "starter": "1.35%",
+        "grower": "1.24%",
+        "finisher": "1.15%"
+      },
+      "functions": [
+        "تحفيز بناء البروتين",
+        "مصدر طاقة للعضلات"
+      ]
+    },
+    {
+      "name": "الفينيل ألانين",
+      "english_name": "Phenylalanine",
+      "chemical_formula": "C9H11NO2",
+      "requirement_percentage": {
+        "starter": "0.72%",
+        "grower": "0.65%",
+        "finisher": "0.60%"
+      },
+      "functions": [
+        "تكوين الهرمونات العصبية",
+        "إنتاج الميلانين"
+      ]
+    },
+    {
+      "name": "الهستيدين",
+      "english_name": "Histidine",
+      "chemical_formula": "C6H9N3O2",
+      "requirement_percentage": {
+        "starter": "0.32%",
+        "grower": "0.30%",
+        "finisher": "0.28%"
+      },
+      "functions": [
+        "تكوين الهيموجلوبين",
+        "التئام الأنسجة"
+      ]
+    }
+  ]
+}

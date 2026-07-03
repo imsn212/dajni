@@ -1,0 +1,236 @@
+name: dajn
+description: "تطبيق داجن – كل ما يحتاجه المربي"
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.1 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # مكتبات المشروع الكبير
+  google_fonts: ^6.2.0
+  lucide_icons: ^0.257.0
+  intl: ^0.20.2
+  dio: ^5.8.0+1
+  font_awesome_flutter: ^10.9.0
+  shared_preferences: ^2.5.3
+  fl_chart: ^1.0.0
+  permission_handler: ^12.0.1
+  dropdown_button2: ^2.3.9
+  flutter_holo_date_picker: ^2.0.0
+  sqflite: ^2.3.3
+  flutter_staggered_animations: ^1.1.1
+  glassmorphism: ^3.0.0
+  carousel_slider: ^5.0.0
+  flutter_card_swiper: ^7.2.0
+
+  # مكتبات صفحة التشريح
+  provider: ^6.1.1
+  photo_view: ^0.14.0
+  diagram_editor: ^0.2.3
+
+  # لدعم اللغة العربية (RTL)
+  flutter_localizations:
+    sdk: flutter
+  image_picker: ^1.2.1
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  path_provider: ^2.1.5
+  open_file: ^3.5.10
+  data_table_2: ^2.7.2
+  isar: ^3.1.0
+  isar_flutter_libs: ^3.1.0
+  share_plus: ^12.0.1
+  url_launcher: ^6.3.2
+
+  path: any
+  flame: ^1.37.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.9
+  isar_generator: ^3.1.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/fonts/
+    - assets/images/
+    - assets/poultry_management/
+    - assets/poultry_management/images/
+    - assets/poultry_management/images/air_draft_chicks.jpg
+    - assets/poultry_management/images/cold_stress_chicks.jpg
+    - assets/poultry_management/images/heat_stress_chicks.jpg
+    - assets/poultry_management/images/optimal_temperature_chicks.jpg
+    - assets/poultry_management/images/ross.png
+    - assets/poultry_management/images/ir.png
+    - assets/poultry_management/images/arboracres.png
+    - assets/poultry_management/images/evian.png
+    - assets/poultry_management/images/cobb.png
+    - assets/poultry_management/images/hubbard.png
+    - assets/pharma/
+    - assets/pharma/medicines_data.json
+    - assets/feed_data/
+    - assets/herbal_data/
+    - assets/images/head/
+    - assets/images/head/beak/
+    - assets/images/head/beak/Fowl-Pox_beak/
+    - assets/images/head/eye/
+    - assets/images/head/eye/mycoplasma_eye/
+    - assets/images/head/eye/newcastle_eye/
+    - assets/images/head/eye/fowl_pox/
+    - assets/images/head/eye/vitamin_a_eya/
+    - assets/images/head/eye/Infectious_coryza/
+    - assets/images/head/comb_wattles/
+    - assets/images/head/comb_wattles/fowl_cholera/
+    - assets/images/head/comb_wattles/fowl_pox_dry_form/
+    - assets/images/head/mouth_and_tongue/
+    - assets/images/head/mouth_and_tongue/candidiasis_thrush/
+    - assets/images/head/mouth_and_tongue/fowl_pox_wet/
+    - assets/images/head/mouth_and_tongue/trichomoniasis_canker/
+    - assets/images/head/brain/
+    - assets/images/head/brain/avian_encephalomyelitis/
+    - assets/images/head/brain/vitamin_e_deficiency/
+    - assets/images/neck/
+    - assets/images/neck/esophagus/
+    - assets/images/neck/esophagus/esophagitis/
+    - assets/images/neck/esophagus/candidiasis_thrush/
+    - assets/images/neck/crop/
+    - assets/images/neck/thyroid/
+    - assets/images/chest/
+    - assets/images/chest/heart/
+    - assets/images/chest/lungs/
+    - assets/images/chest/trachea/
+    - assets/images/chest/air_sacs/
+    - assets/images/chest/ribs/
+    - assets/images/back/
+    - assets/images/back/spine/
+    - assets/images/back/muscles/
+    - assets/images/back/tendons/
+    - assets/images/belly/
+    - assets/images/belly/liver/
+    - assets/images/belly/kidney/
+    - assets/images/belly/intestine/
+    - assets/images/belly/gizzard/
+    - assets/images/belly/spleen/
+    - assets/images/belly/pancreas/
+    - assets/images/belly/gallbladder/
+    - assets/images/belly/cloaca/
+    - assets/images/belly/reproductive_system/
+    - assets/images/belly/proventriculus/
+    - assets/images/wings/
+    - assets/images/wings/wing_bones/
+    - assets/images/wings/flight_muscles/
+    - assets/images/wings/wing_feathers/
+    - assets/images/wings/wing_joints/
+    - assets/images/legs/
+    - assets/images/legs/leg_bones/
+    - assets/images/legs/foot_pads/
+    - assets/images/legs/claws/
+    - assets/images/legs/leg_joints/
+    - assets/images/skin_feathers/
+    - assets/images/skin_feathers/skin/
+    - assets/images/skin_feathers/feathers/
+    - assets/images/skin_feathers/feather_follicles/
+
+    # ─── data_symptoms (أعراض الأعضاء - الطبقة الجديدة) ───
+    - assets/data_symptoms/
+    - assets/data_symptoms/head/
+    - assets/data_symptoms/neck/
+    - assets/data_symptoms/chest/
+    - assets/data_symptoms/back/
+    - assets/data_symptoms/belly/
+    - assets/data_symptoms/wings/
+    - assets/data_symptoms/legs/
+    - assets/data_symptoms/skin_feathers/
+
+    # ─── data_diseases (ملفات الأمراض) ───
+    - assets/data_diseases/respiratory/
+    - assets/data_diseases/digestive/
+    - assets/data_diseases/nervous/
+    - assets/data_diseases/skeletal/
+    - assets/data_diseases/skin_feathers/
+    - assets/data_diseases/reproductive/
+    - assets/data_diseases/immune/
+    - assets/data_diseases/nutritional_metabolic/
+    
+    # ─── data_diagnosis (نظام التشخيص الذكي الجديد) ───
+    - assets/data_diagnosis/
+    - assets/data_diagnosis/symptom_groups/
+    
+    # ─── Respiratory Images ───
+    - assets/data_diseases/respiratory/images/
+    - assets/data_diseases/respiratory/images/aspergillosis/
+    - assets/data_diseases/respiratory/images/avian_influenza/
+    - assets/data_diseases/respiratory/images/coryza/
+    - assets/data_diseases/respiratory/images/ilt/
+    - assets/data_diseases/respiratory/images/infectious_bronchitis/
+    - assets/data_diseases/respiratory/images/mycoplasma/
+    - assets/data_diseases/respiratory/images/newcastle/
+    - assets/data_diseases/respiratory/images/ort/
+    - assets/data_diseases/respiratory/images/pasteurella/
+    
+    # ─── Digestive Images ───
+    - assets/data_diseases/digestive/images/
+    - assets/data_diseases/digestive/images/candidiasis_thrush/
+    - assets/data_diseases/digestive/images/clostridia/
+    - assets/data_diseases/digestive/images/coccidiosis/
+    - assets/data_diseases/digestive/images/crop_impaction/
+    - assets/data_diseases/digestive/images/e_coli/
+    - assets/data_diseases/digestive/images/fatty_liver/
+    - assets/data_diseases/digestive/images/necrotic_enteritis/
+    - assets/data_diseases/digestive/images/omphalitis_yolk_sac/
+    - assets/data_diseases/digestive/images/salmonella/
+    
+    # ─── Immune Images ───
+    - assets/data_diseases/immune/images/
+    - assets/data_diseases/immune/images/chicken_anemia/
+    - assets/data_diseases/immune/images/gumboro/
+    - assets/data_diseases/immune/images/leukosis/
+    
+    # ─── Nervous Images ───
+    - assets/data_diseases/nervous/images/
+    - assets/data_diseases/nervous/images/avian_encephalomyelitis/
+    - assets/data_diseases/nervous/images/botulism/
+    - assets/data_diseases/nervous/images/marek/
+    - assets/data_diseases/nervous/images/sodium_toxicosis/
+    
+    # ─── Nutritional & Metabolic Images ───
+    - assets/data_diseases/nutritional_metabolic/images/
+    - assets/data_diseases/nutritional_metabolic/images/ascites/
+    - assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/
+    - assets/data_diseases/nutritional_metabolic/images/heat_stress/
+    - assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/
+    - assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/
+    - assets/data_diseases/nutritional_metabolic/images/vitamin_e_deficiency/
+    
+    # ─── Reproductive Images ───
+    - assets/data_diseases/reproductive/images/
+    - assets/data_diseases/reproductive/images/egg_binding_prolapse/
+    - assets/data_diseases/reproductive/images/egg_drop_syndrome/
+    - assets/data_diseases/reproductive/images/egg_peritonitis/
+    - assets/data_diseases/reproductive/images/salpingitis/
+    
+    # ─── Skeletal Images ───
+    - assets/data_diseases/skeletal/images/
+    - assets/data_diseases/skeletal/images/bacterial_chondronecrosis_osteomyelitis/
+    - assets/data_diseases/skeletal/images/osteoporosis/
+    - assets/data_diseases/skeletal/images/perosis/
+    - assets/data_diseases/skeletal/images/rickets/
+    - assets/data_diseases/skeletal/images/staphylococcosis/
+    - assets/data_diseases/skeletal/images/tibial_dyschondroplasia/
+    - assets/data_diseases/skeletal/images/viral_arthritis_reovirus/
+    
+    # ─── Skin & Feathers Images ───
+    - assets/data_diseases/skin_feathers/images/
+    - assets/data_diseases/skin_feathers/images/dermatitis/
+    - assets/data_diseases/skin_feathers/images/feather_parasites/
+    - assets/data_diseases/skin_feathers/images/footpad_dermatitis_hock_burn/
+    - assets/data_diseases/skin_feathers/images/fowl_pox/
+    - assets/data_diseases/skin_feathers/images/gangrenous_dermatitis/

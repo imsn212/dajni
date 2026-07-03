@@ -1,0 +1,120 @@
+{
+  "id": "oral_cavity",
+  "label": "الفم / اللسان",
+  "description": "الفم واللسان مسؤولان عن تناول الطعام والبلع في الدواجن",
+  "normal_images": [],
+  "diseases": [
+    {
+      "id": "candidiasis_thrush",
+      "disease_id": "candidiasis_thrush",
+      "part_id": "oral_cavity",
+      "section": "digestive",
+      "label": "فطريات الفم",
+      "name": "فطريات الفم",
+      "quick_view": {
+        "quick_treatment": "نيستاتين في الماء أو العلف حسب المنتج + فيتامين أ + تحسين النظافة",
+        "short_description": "عدوى فطرية انتهازية بتظهر كبقع بيضاء في الفم. شائعة في الكتاكيت والطيور اللي بتاخد مضادات حيوية كتير.",
+        "main_symptoms": [
+          "بقع بيضاء سميكة على اللسان والحلق",
+          "صعوبة في البلع والأكل",
+          "رائحة كريهة من الفم",
+          "فقدان الشهية وفقدان الوزن"
+        ],
+        "key_action": "نيستاتين حسب المنتج + فيتامين أ + تنظيف المشارب وتحسين النظافة",
+        "severity": "متوسط",
+        "contagious": true,
+        "incubation_period": "3-7 أيام"
+      },
+      "images": [
+        {
+          "path": "assets/images/head/mouth_and_tongue/candidiasis_thrush/candidiasis_thrush_1.jpg",
+          "label": "فطريات الفم - بقع بيضاء على اللسان"
+        },
+        {
+          "path": "assets/images/head/mouth_and_tongue/candidiasis_thrush/candidiasis_thrush_2.jpg",
+          "label": "فطريات الفم - طبقة بيضاء في الفم"
+        },
+        {
+          "path": "assets/images/head/mouth_and_tongue/candidiasis_thrush/candidiasis_thrush_3.jpg",
+          "label": "فطريات الفم - التهاب شديد"
+        }
+      ]
+    },
+    {
+      "id": "fowl_pox_wet",
+      "disease_id": "fowl_pox",
+      "part_id": "oral_cavity",
+      "section": "skin_feathers",
+      "label": "جدري الدواجن الرطب",
+      "name": "جدري الدواجن - الشكل الرطب",
+      "quick_view": {
+        "quick_treatment": "عزل فوري + تنظيف التقرحات بيود مخفف + مضاد حيوي للعدوى الثانوية عند الحاجة + فيتامينات أ وج",
+        "short_description": "الشكل الخطير من الجدري بيصيب الفم والحلق. تقرحات متجبنة بتعيق التنفس والبلع. معدل النفوق أعلى من الجدري الجاف.",
+        "main_symptoms": [
+          "تقرحات صفراء متجبنة في الفم والحلق",
+          "صعوبة شديدة في التنفس والبلع",
+          "رائحة كريهة من الفم",
+          "نفوق مفاجئ بسبب الاختناق"
+        ],
+        "key_action": "عزل عاجل + التعامل مع الأغشية المتجبنة بحذر + مطهر موضعي + دعم عام ومضاد للعدوى الثانوية عند الحاجة",
+        "severity": "شديد إلى خطير",
+        "contagious": true,
+        "incubation_period": "4-10 أيام"
+      },
+      "images": [
+        {
+          "path": "assets/images/head/mouth_and_tongue/fowl_pox_wet/fowl_pox_wet.jpg",
+          "label": "جدري الدواجن الرطب - تقرحات في الفم"
+        },
+        {
+          "path": "assets/images/head/mouth_and_tongue/fowl_pox_wet/fowl_pox_wet_1.jpg",
+          "label": "جدري الدواجن الرطب - نموات دفتيرية"
+        },
+        {
+          "path": "assets/images/head/mouth_and_tongue/fowl_pox_wet/fowl_pox_wet_2.jpg",
+          "label": "جدري الدواجن الرطب - التهاب شديد"
+        },
+        {
+          "path": "assets/images/head/mouth_and_tongue/fowl_pox_wet/fowl_pox_wet_3.jpg",
+          "label": "جدري الدواجن الرطب - حالة متقدمة"
+        }
+      ]
+    },
+    {
+      "id": "trichomoniasis_canker",
+      "disease_id": "trichomoniasis_canker",
+      "part_id": "oral_cavity",
+      "section": "digestive",
+      "label": "داء المشعرات",
+      "name": "داء المشعرات",
+      "quick_view": {
+        "quick_treatment": "مضاد مشعرات حسب المنتج + تنظيف المشارب + تنظيف موضعي لطيف + فيتامين أ",
+        "short_description": "مرض طفيلي يسبب لويحات صفراء في الفم تشبه الجبن. شائع في الحمام وقد ينتقل للدجاج عبر المياه الملوثة.",
+        "main_symptoms": [
+          "تقرحات صفراء متجبنة في الفم",
+          "رائحة كريهة جداً من الفم",
+          "صعوبة في البلع وفقدان الشهية",
+          "سيلان لعاب كثيف ولزج"
+        ],
+        "key_action": "تنظيف المياه والمشارب + مضاد مشعرات مناسب حسب المنتج + فيتامين أ + عزل الحالات الشديدة",
+        "severity": "متوسط إلى شديد",
+        "contagious": true,
+        "incubation_period": "4-18 يوم"
+      },
+      "images": [
+        {
+          "path": "assets/images/head/mouth_and_tongue/trichomoniasis_canker/trichomoniasis_canker_1.jpg",
+          "label": "داء المشعرات - تقرحات صفراء في الفم"
+        },
+        {
+          "path": "assets/images/head/mouth_and_tongue/trichomoniasis_canker/trichomoniasis_canker_2.jpg",
+          "label": "داء المشعرات - نموات متجبنة"
+        },
+        {
+          "path": "assets/images/head/mouth_and_tongue/trichomoniasis_canker/trichomoniasis_canker_3.jpg",
+          "label": "داء المشعرات - حالة شديدة"
+        }
+      ]
+    }
+  ]
+}

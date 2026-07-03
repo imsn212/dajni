@@ -1,0 +1,110 @@
+{
+  "id": "trachea",
+  "label": "القصبة الهوائية",
+  "description": "القصبة الهوائية تمر في الرقبة وتنقل الهواء من الحنجرة إلى الرئتين، وأعراضها تظهر ككحة أو صفير أو مد الرقبة وفتح الفم للتنفس.",
+  "normal_images": [],
+  "diseases": [
+    {
+      "id": "ilt_neck_trachea",
+      "disease_id": "ilt",
+      "part_id": "trachea",
+      "section": "respiratory",
+      "label": "التهاب الحنجرة والقصبة",
+      "name": "التهاب الحنجرة والقصبة الهوائية المعدي",
+      "quick_view": {
+        "quick_treatment": "لا يوجد علاج نوعي للفيروس؛ دعم عام وتحسين التهوية ومضاد للعدوى الثانوية عند الحاجة.",
+        "short_description": "مرض فيروسي يسبب كحة شديدة ومد الرقبة وصعوبة تنفس، وقد يظهر مخاط أو دم داخل القصبة.",
+        "main_symptoms": [
+          "كحة شديدة",
+          "مد الرقبة وفتح الفم",
+          "مخاط أو دم في القصبة",
+          "نفوق أو انخفاض إنتاج"
+        ],
+        "key_action": "عزل الحالات وتقليل الغبار والإجهاد ومراجعة التحصين.",
+        "severity": "شديد",
+        "contagious": true,
+        "incubation_period": "6 - 12 يوم"
+      },
+      "images": [
+        {
+          "path": "assets/images/chest/trachea/infectious_laryngotracheitis.jpg",
+          "label": "التهاب الحنجرة والقصبة الهوائية المعدي"
+        }
+      ]
+    },
+    {
+      "id": "infectious_bronchitis_neck_trachea",
+      "disease_id": "infectious_bronchitis",
+      "part_id": "trachea",
+      "section": "respiratory",
+      "label": "الالتهاب الشعبي المعدي",
+      "name": "الالتهاب الشعبي المعدي في القصبة",
+      "quick_view": {
+        "quick_treatment": "دعم عام وتحسين التهوية والتدفئة المناسبة، ومضاد للعدوى الثانوية عند الحاجة.",
+        "short_description": "مرض فيروسي سريع الانتشار يسبب عطس وكحة وخشخشة، وقد يؤثر على الكلى أو إنتاج البيض.",
+        "main_symptoms": [
+          "عطس وكحة",
+          "خشخشة أو صفير",
+          "سيلان أنفي وعيني",
+          "انتشار سريع في القطيع"
+        ],
+        "key_action": "حسن التهوية والتدفئة المناسبة وراقب أي عطش شديد أو انخفاض إنتاج.",
+        "severity": "متوسط إلى شديد",
+        "contagious": true,
+        "incubation_period": "18 - 36 ساعة"
+      },
+      "images": [
+        {
+          "path": "assets/images/chest/trachea/tracheitis.jpg",
+          "label": "التهاب وتهيج في القصبة الهوائية"
+        }
+      ]
+    },
+    {
+      "id": "newcastle_neck_trachea",
+      "disease_id": "newcastle",
+      "part_id": "trachea",
+      "section": "respiratory",
+      "label": "النيوكاسل",
+      "name": "النيوكاسل في القصبة الهوائية",
+      "quick_view": {
+        "quick_treatment": "لا يوجد علاج نوعي للفيروس؛ دعم عام وإلكتروليتات ومضاد للعدوى الثانوية عند الحاجة.",
+        "short_description": "النيوكاسل قد يظهر كصعوبة تنفس وخشخشة، وقد يصاحبه إسهال أخضر أو أعراض عصبية ونفوق مرتفع.",
+        "main_symptoms": [
+          "صعوبة تنفس",
+          "سيلان أنفي وعيني",
+          "إسهال أخضر",
+          "التواء رقبة أو نفوق سريع"
+        ],
+        "key_action": "عزل الحالات ومراجعة التحصين وتقليل الإجهاد.",
+        "severity": "شديد",
+        "contagious": true,
+        "incubation_period": "2 - 15 يوم"
+      },
+      "images": []
+    },
+    {
+      "id": "mycoplasma_neck_trachea",
+      "disease_id": "mycoplasma",
+      "part_id": "trachea",
+      "section": "respiratory",
+      "label": "الميكوبلازما",
+      "name": "الميكوبلازما في القصبة الهوائية",
+      "quick_view": {
+        "quick_treatment": "تايلوزين أو تيامولين أو دوكسيسيكلين حسب الحالة، مع تحسين التهوية وتقليل الأمونيا.",
+        "short_description": "مرض تنفسي مزمن يسبب خرخرة وعطس وإفرازات، وغالبا يزيد مع سوء التهوية أو عدوى إي كولاي.",
+        "main_symptoms": [
+          "خرخرة مزمنة",
+          "عطس وإفرازات أنفية",
+          "تورم جيوب أو عين أحيانا",
+          "تأخر نمو"
+        ],
+        "key_action": "حسن بيئة العنبر واستخدم علاج مناسب للصورة المزمنة عند وضوحها.",
+        "severity": "متوسط إلى مزمن",
+        "contagious": true,
+        "incubation_period": "6 - 21 يوم"
+      },
+      "images": []
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "_comment": "ملف تعريف أمراض الجهاز العظمي - يحتوي على قائمة الأمراض المسجلة في هذا الجهاز",
+  "_usage": "عند إضافة مرض جديد للجهاز العظمي، أضف معرّفه واسمه هنا حتى يتعرف عليه التطبيق تلقائياً",
+  "system_id": "skeletal",
+  "system_name": "أمراض الجهاز العظمي",
+  "system_description": "الأمراض التي تصيب العظام والمفاصل والأوتار في الدواجن",
+  "diseases": [
+    {
+      "id": "rickets",
+      "name": "الكساح",
+      "file": "rickets.json"
+    },
+    {
+      "id": "osteoporosis",
+      "name": "هشاشة العظام",
+      "file": "osteoporosis.json"
+    },
+    {
+      "id": "tibial_dyschondroplasia",
+      "name": "خلل تكوين غضروف الساق",
+      "file": "tibial_dyschondroplasia.json"
+    },
+    {
+      "id": "perosis",
+      "name": "انزلاق الوتر (البيروسيس)",
+      "file": "perosis.json"
+    },
+    {
+      "id": "staphylococcosis",
+      "name": "الستافيلوكوكس في الدواجن",
+      "file": "staphylococcosis.json"
+    },
+    {
+      "id": "viral_arthritis_reovirus",
+      "name": "التهاب المفاصل الفيروسي",
+      "file": "viral_arthritis_reovirus.json"
+    },
+    {
+      "id": "bacterial_chondronecrosis_osteomyelitis",
+      "name": "نخر رأس الفخذ البكتيري",
+      "file": "bacterial_chondronecrosis_osteomyelitis.json"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "reproductive_system",
+  "label": "الجهاز التناسلي",
+  "description": "الجهاز التناسلي يشمل المبيض وقناة البيض، وأمراضه تظهر كانخفاض إنتاج أو بيض مشوه أو صفار داخل البطن أو هبوط قناة البيض.",
+  "normal_images": [],
+  "diseases": [
+    {
+      "id": "egg_peritonitis_reproductive_system",
+      "disease_id": "egg_peritonitis",
+      "part_id": "reproductive_system",
+      "section": "reproductive",
+      "label": "التهاب البريتون البيضي",
+      "name": "صفار داخل البطن والتهاب بريتوني",
+      "quick_view": {
+        "quick_treatment": "الحالات المبكرة قد تحتاج مضاد بكتيري ودعم عام، لكن الحالات المتقدمة غالبا ضعيفة الاستجابة وتحتاج فرز.",
+        "short_description": "تسرب صفار البيض إلى البطن يسبب التهاب بريتوني وقد يتلوث بالإي كولاي، ويظهر كبطن منتفخة ومشية غير طبيعية.",
+        "main_symptoms": [
+          "صفار متجبن داخل البطن",
+          "بطن منتفخة",
+          "توقف عن وضع البيض",
+          "خمول ومشية غير طبيعية"
+        ],
+        "key_action": "فرز الحالات المتقدمة ومراجعة الوزن والإضاءة وبداية الإنتاج ونظافة المياه.",
+        "severity": "شديد",
+        "contagious": false,
+        "incubation_period": "أيام بعد حدوث البيض الداخلي"
+      },
+      "images": []
+    },
+    {
+      "id": "salpingitis_reproductive_system",
+      "disease_id": "salpingitis",
+      "part_id": "reproductive_system",
+      "section": "reproductive",
+      "label": "التهاب قناة البيض",
+      "name": "التهاب قناة البيض",
+      "quick_view": {
+        "quick_treatment": "مضاد بكتيري مناسب للحالات المبكرة + تحسين المياه والنظافة + استبعاد الحالات المزمنة المتجبنة.",
+        "short_description": "التهاب قناة البيض يسبب توقف إنتاج أو بيض مشوه أو مواد متجبنة داخل القناة، وغالبا يرتبط بالإي كولاي أو عدوى صاعدة.",
+        "main_symptoms": [
+          "مواد متجبنة داخل قناة البيض",
+          "توقف أو انخفاض إنتاج",
+          "بيض مشوه أو قشرة ضعيفة",
+          "انتفاخ بطن في الحالات المتقدمة"
+        ],
+        "key_action": "حسن المياه والنظافة وراجع بداية الإنتاج والوزن وفرز الحالات المتقدمة.",
+        "severity": "متوسط إلى شديد",
+        "contagious": false,
+        "incubation_period": "أيام إلى أسابيع"
+      },
+      "images": []
+    },
+    {
+      "id": "egg_binding_prolapse_reproductive_system",
+      "disease_id": "egg_binding_prolapse",
+      "part_id": "reproductive_system",
+      "section": "reproductive",
+      "label": "احتباس البيض وهبوط قناة البيض",
+      "name": "احتباس البيض وهبوط قناة البيض",
+      "quick_view": {
+        "quick_treatment": "دعم كالسيوم وفيتامين د3 وتحسين الهدوء والفرشة، مع فرز الحالات الشديدة أو التي بها نقر ونزف.",
+        "short_description": "يظهر كصعوبة وضع البيض أو بروز نسيج من المجمع، ويزيد مع بداية الإنتاج أو زيادة الوزن أو ضعف الكالسيوم.",
+        "main_symptoms": [
+          "صعوبة وضع البيض",
+          "بروز نسيج من المجمع",
+          "نقر أو نزف",
+          "جلوس وخمول"
+        ],
+        "key_action": "اعزل الحالة لمنع النقر وراجع الكالسيوم والوزن والإضاءة.",
+        "severity": "متوسط إلى شديد",
+        "contagious": false,
+        "incubation_period": "ساعات إلى أيام"
+      },
+      "images": []
+    },
+    {
+      "id": "egg_drop_syndrome_reproductive_system",
+      "disease_id": "egg_drop_syndrome",
+      "part_id": "reproductive_system",
+      "section": "reproductive",
+      "label": "متلازمة انخفاض البيض",
+      "name": "متلازمة انخفاض البيض",
+      "quick_view": {
+        "quick_treatment": "لا يوجد علاج يزيل الفيروس؛ دعم جودة القشرة ومراجعة التحصين والأمن الحيوي للدفعات التالية.",
+        "short_description": "مرض فيروسي في البياض والأمهات يسبب انخفاضا مفاجئا في الإنتاج وبيض رقيق القشرة أو بدون قشرة غالبا بدون نفوق واضح.",
+        "main_symptoms": [
+          "انخفاض إنتاج مفاجئ",
+          "بيض رقيق القشرة",
+          "بيض بدون قشرة",
+          "الطيور تبدو سليمة غالبا"
+        ],
+        "key_action": "فرّقها عن نقص الكالسيوم والإجهاد الحراري، وراجع برنامج اللقاح قبل الإنتاج.",
+        "severity": "متوسط اقتصاديا",
+        "contagious": true,
+        "incubation_period": "7 - 14 يوم"
+      },
+      "images": []
+    }
+  ]
+}

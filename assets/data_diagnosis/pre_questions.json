@@ -1,0 +1,582 @@
+{
+  "version": 1,
+  "id": "broiler_pre_questions",
+  "name": "الأسئلة الأولية لتشخيص بداري التسمين",
+  "purpose": "أسئلة قصيرة قبل اختيار الأعراض لتحديد عمر القطيع ونمط المشكلة وترجيح الأمراض ومجموعات الأعراض المناسبة في بداري التسمين.",
+  "target_flock": {
+    "type": "broiler",
+    "name": "دواجن التسمين",
+    "age_days_range": { "min": 1, "max": 49 },
+    "age_weeks_range": { "min": 1, "max": 7 }
+  },
+  "usage_notes": [
+    "هذه الأسئلة لا تعطي تشخيصا نهائيا وحدها، لكنها تضبط ترتيب الاحتمالات قبل اختيار الأعراض.",
+    "كل اختيار يحتوي على تأثيرات ترجيح يمكن للفرونت إند استخدامها لرفع أو خفض احتمالات الأمراض أو فتح مجموعة أعراض مناسبة.",
+    "العمر محفوظ بالأيام والأسابيع لأن نفس البيانات قد تستخدم في برنامج التربية."
+  ],
+  "questions": [
+    {
+      "id": "flock_age",
+      "order": 1,
+      "question": "عمر القطيع كام؟",
+      "short_label": "العمر",
+      "type": "single_choice",
+      "required": true,
+      "affects": ["disease_priority", "symptom_group_priority", "broiler_management"],
+      "options": [
+        {
+          "id": "day_1_7",
+          "label": "الأسبوع الأول",
+          "age_days_range": { "min": 1, "max": 7 },
+          "age_weeks_range": { "min": 1, "max": 1 },
+          "broiler_stage": "استقبال وتحضين",
+          "boost_diseases": [
+            { "disease_id": "omphalitis_yolk_sac", "boost": 0.30 },
+            { "disease_id": "salmonella", "boost": 0.20 },
+            { "disease_id": "aspergillosis", "boost": 0.20 },
+            { "disease_id": "heat_stress", "boost": 0.10 }
+          ],
+          "lower_diseases": [
+            { "disease_id": "gumboro", "penalty": -0.20 },
+            { "disease_id": "bacterial_chondronecrosis_osteomyelitis", "penalty": -0.20 },
+            { "disease_id": "tibial_dyschondroplasia", "penalty": -0.15 }
+          ],
+          "boost_symptom_groups": [
+            { "group_id": "general", "boost": 0.15 },
+            { "group_id": "diarrhea", "boost": 0.10 },
+            { "group_id": "respiratory", "boost": 0.10 }
+          ],
+          "hint": "في أول أسبوع ركز على السرة وكيس المح، جودة الكتاكيت، التحضين، السالمونيلا، والتنفس المبكر."
+        },
+        {
+          "id": "day_8_14",
+          "label": "الأسبوع الثاني",
+          "age_days_range": { "min": 8, "max": 14 },
+          "age_weeks_range": { "min": 2, "max": 2 },
+          "broiler_stage": "بادئ",
+          "boost_diseases": [
+            { "disease_id": "coccidiosis", "boost": 0.15 },
+            { "disease_id": "salmonella", "boost": 0.15 },
+            { "disease_id": "infectious_bronchitis", "boost": 0.15 },
+            { "disease_id": "chicken_anemia", "boost": 0.15 },
+            { "disease_id": "rickets", "boost": 0.10 }
+          ],
+          "lower_diseases": [
+            { "disease_id": "osteoporosis", "penalty": -0.25 },
+            { "disease_id": "leukosis", "penalty": -0.25 }
+          ],
+          "boost_symptom_groups": [
+            { "group_id": "diarrhea", "boost": 0.15 },
+            { "group_id": "respiratory", "boost": 0.15 },
+            { "group_id": "general", "boost": 0.10 }
+          ],
+          "hint": "في الأسبوع الثاني تبدأ مشاكل الأمعاء والتنفس والأنيميا المبكرة وسوء التحضين تظهر بوضوح."
+        },
+        {
+          "id": "day_15_21",
+          "label": "الأسبوع الثالث",
+          "age_days_range": { "min": 15, "max": 21 },
+          "age_weeks_range": { "min": 3, "max": 3 },
+          "broiler_stage": "بادئ متأخر",
+          "boost_diseases": [
+            { "disease_id": "coccidiosis", "boost": 0.25 },
+            { "disease_id": "necrotic_enteritis", "boost": 0.20 },
+            { "disease_id": "gumboro", "boost": 0.15 },
+            { "disease_id": "viral_arthritis_reovirus", "boost": 0.10 },
+            { "disease_id": "tibial_dyschondroplasia", "boost": 0.10 }
+          ],
+          "lower_diseases": [
+            { "disease_id": "omphalitis_yolk_sac", "penalty": -0.20 },
+            { "disease_id": "leukosis", "penalty": -0.25 }
+          ],
+          "boost_symptom_groups": [
+            { "group_id": "diarrhea", "boost": 0.20 },
+            { "group_id": "mortality", "boost": 0.15 },
+            { "group_id": "leg_movement", "boost": 0.10 }
+          ],
+          "hint": "في الأسبوع الثالث زود تركيزك على الكوكسيديا والنخري وبداية مشاكل جمبورو والحركة."
+        },
+        {
+          "id": "day_22_35",
+          "label": "الأسبوع الرابع والخامس",
+          "age_days_range": { "min": 22, "max": 35 },
+          "age_weeks_range": { "min": 4, "max": 5 },
+          "broiler_stage": "نامي",
+          "boost_diseases": [
+            { "disease_id": "gumboro", "boost": 0.25 },
+            { "disease_id": "necrotic_enteritis", "boost": 0.20 },
+            { "disease_id": "coccidiosis", "boost": 0.20 },
+            { "disease_id": "bacterial_chondronecrosis_osteomyelitis", "boost": 0.15 },
+            { "disease_id": "ascites", "boost": 0.10 },
+            { "disease_id": "ort", "boost": 0.10 }
+          ],
+          "lower_diseases": [
+            { "disease_id": "omphalitis_yolk_sac", "penalty": -0.30 }
+          ],
+          "boost_symptom_groups": [
+            { "group_id": "mortality", "boost": 0.20 },
+            { "group_id": "diarrhea", "boost": 0.15 },
+            { "group_id": "leg_movement", "boost": 0.15 },
+            { "group_id": "respiratory", "boost": 0.10 }
+          ],
+          "hint": "في عمر 22 إلى 35 يوم راقب جمبورو، النخري، الكوكسيديا، الأرجل، والاستسقاء."
+        },
+        {
+          "id": "day_36_49",
+          "label": "الأسبوع السادس والسابع",
+          "age_days_range": { "min": 36, "max": 49 },
+          "age_weeks_range": { "min": 6, "max": 7 },
+          "broiler_stage": "ناهي",
+          "boost_diseases": [
+            { "disease_id": "ascites", "boost": 0.25 },
+            { "disease_id": "heat_stress", "boost": 0.20 },
+            { "disease_id": "bacterial_chondronecrosis_osteomyelitis", "boost": 0.20 },
+            { "disease_id": "footpad_dermatitis_hock_burn", "boost": 0.15 },
+            { "disease_id": "ort", "boost": 0.15 },
+            { "disease_id": "e_coli", "boost": 0.10 }
+          ],
+          "lower_diseases": [
+            { "disease_id": "omphalitis_yolk_sac", "penalty": -0.35 },
+            { "disease_id": "avian_encephalomyelitis", "penalty": -0.25 }
+          ],
+          "boost_symptom_groups": [
+            { "group_id": "mortality", "boost": 0.20 },
+            { "group_id": "leg_movement", "boost": 0.20 },
+            { "group_id": "respiratory", "boost": 0.15 },
+            { "group_id": "skin_feathers", "boost": 0.10 }
+          ],
+          "hint": "في نهاية الدورة ركز على الحرارة، الاستسقاء، مشاكل الأرجل، الفرشة، والتنفس المعقد."
+        }
+      ]
+    },
+    {
+      "id": "main_problem",
+      "order": 2,
+      "question": "إيه المشكلة الأساسية اللي لاحظتها؟",
+      "short_label": "المشكلة",
+      "type": "multi_choice",
+      "required": true,
+      "affects": ["symptom_group_priority"],
+      "options": [
+        {
+          "id": "diarrhea",
+          "label": "إسهال أو تغير الزرق",
+          "boost_symptom_groups": [
+            { "group_id": "diarrhea", "boost": 0.40 },
+            { "group_id": "general", "boost": 0.10 }
+          ],
+          "boost_diseases": [
+            { "disease_id": "coccidiosis", "boost": 0.15 },
+            { "disease_id": "necrotic_enteritis", "boost": 0.15 },
+            { "disease_id": "salmonella", "boost": 0.10 },
+            { "disease_id": "gumboro", "boost": 0.10 }
+          ],
+          "next_recommended_group": "diarrhea"
+        },
+        {
+          "id": "respiratory",
+          "label": "تنفس أو خنفرة",
+          "boost_symptom_groups": [
+            { "group_id": "respiratory", "boost": 0.40 },
+            { "group_id": "mortality", "boost": 0.10 }
+          ],
+          "boost_diseases": [
+            { "disease_id": "infectious_bronchitis", "boost": 0.15 },
+            { "disease_id": "mycoplasma", "boost": 0.15 },
+            { "disease_id": "newcastle", "boost": 0.10 },
+            { "disease_id": "ort", "boost": 0.10 }
+          ],
+          "next_recommended_group": "respiratory"
+        },
+        {
+          "id": "nervous",
+          "label": "أعراض عصبية أو شلل",
+          "boost_symptom_groups": [
+            { "group_id": "nervous", "boost": 0.45 },
+            { "group_id": "mortality", "boost": 0.10 }
+          ],
+          "boost_diseases": [
+            { "disease_id": "newcastle", "boost": 0.20 },
+            { "disease_id": "marek", "boost": 0.15 },
+            { "disease_id": "botulism", "boost": 0.15 },
+            { "disease_id": "sodium_toxicosis", "boost": 0.10 }
+          ],
+          "next_recommended_group": "nervous"
+        },
+        {
+          "id": "mortality",
+          "label": "نفوق واضح",
+          "boost_symptom_groups": [
+            { "group_id": "mortality", "boost": 0.45 },
+            { "group_id": "general", "boost": 0.10 }
+          ],
+          "boost_diseases": [
+            { "disease_id": "avian_influenza", "boost": 0.15 },
+            { "disease_id": "newcastle", "boost": 0.15 },
+            { "disease_id": "pasteurella", "boost": 0.10 },
+            { "disease_id": "heat_stress", "boost": 0.10 }
+          ],
+          "next_recommended_group": "mortality"
+        },
+        {
+          "id": "leg_movement",
+          "label": "عرج أو مشاكل أرجل",
+          "boost_symptom_groups": [
+            { "group_id": "leg_movement", "boost": 0.45 },
+            { "group_id": "skin_feathers", "boost": 0.10 }
+          ],
+          "boost_diseases": [
+            { "disease_id": "viral_arthritis_reovirus", "boost": 0.15 },
+            { "disease_id": "staphylococcosis", "boost": 0.15 },
+            { "disease_id": "rickets", "boost": 0.10 },
+            { "disease_id": "footpad_dermatitis_hock_burn", "boost": 0.10 }
+          ],
+          "next_recommended_group": "leg_movement"
+        },
+        {
+          "id": "skin_feathers",
+          "label": "جلد أو ريش",
+          "boost_symptom_groups": [
+            { "group_id": "skin_feathers", "boost": 0.45 },
+            { "group_id": "general", "boost": 0.05 }
+          ],
+          "boost_diseases": [
+            { "disease_id": "fowl_pox", "boost": 0.10 },
+            { "disease_id": "feather_parasites", "boost": 0.10 },
+            { "disease_id": "dermatitis", "boost": 0.10 },
+            { "disease_id": "gangrenous_dermatitis", "boost": 0.10 }
+          ],
+          "next_recommended_group": "skin_feathers"
+        },
+        {
+          "id": "general",
+          "label": "خمول أو ضعف نمو",
+          "boost_symptom_groups": [
+            { "group_id": "general", "boost": 0.45 },
+            { "group_id": "mortality", "boost": 0.05 }
+          ],
+          "boost_diseases": [
+            { "disease_id": "mycotoxicosis", "boost": 0.15 },
+            { "disease_id": "gumboro", "boost": 0.10 },
+            { "disease_id": "chicken_anemia", "boost": 0.10 },
+            { "disease_id": "coccidiosis", "boost": 0.10 }
+          ],
+          "next_recommended_group": "general"
+        }
+      ]
+    },
+    {
+      "id": "mortality_level",
+      "order": 3,
+      "question": "نسبة النفوق عاملة إزاي؟",
+      "short_label": "النفوق",
+      "type": "single_choice",
+      "required": false,
+      "affects": ["disease_priority", "severity_priority"],
+      "options": [
+        {
+          "id": "none",
+          "label": "لا يوجد نفوق",
+          "boost_diseases": [
+            { "disease_id": "mycoplasma", "boost": 0.05 },
+            { "disease_id": "footpad_dermatitis_hock_burn", "boost": 0.05 },
+            { "disease_id": "feather_parasites", "boost": 0.05 }
+          ],
+          "lower_diseases": [
+            { "disease_id": "avian_influenza", "penalty": -0.25 },
+            { "disease_id": "pasteurella", "penalty": -0.20 },
+            { "disease_id": "newcastle", "penalty": -0.10 }
+          ]
+        },
+        {
+          "id": "low",
+          "label": "قليل",
+          "boost_diseases": [
+            { "disease_id": "mycoplasma", "boost": 0.10 },
+            { "disease_id": "infectious_bronchitis", "boost": 0.10 },
+            { "disease_id": "coccidiosis", "boost": 0.10 },
+            { "disease_id": "mycotoxicosis", "boost": 0.10 }
+          ],
+          "lower_diseases": [
+            { "disease_id": "avian_influenza", "penalty": -0.10 }
+          ]
+        },
+        {
+          "id": "medium",
+          "label": "متوسط",
+          "boost_diseases": [
+            { "disease_id": "gumboro", "boost": 0.15 },
+            { "disease_id": "necrotic_enteritis", "boost": 0.15 },
+            { "disease_id": "e_coli", "boost": 0.10 },
+            { "disease_id": "newcastle", "boost": 0.10 }
+          ],
+          "lower_diseases": []
+        },
+        {
+          "id": "high",
+          "label": "مرتفع",
+          "boost_diseases": [
+            { "disease_id": "avian_influenza", "boost": 0.25 },
+            { "disease_id": "newcastle", "boost": 0.20 },
+            { "disease_id": "pasteurella", "boost": 0.15 },
+            { "disease_id": "heat_stress", "boost": 0.15 },
+            { "disease_id": "necrotic_enteritis", "boost": 0.10 }
+          ],
+          "boost_symptom_groups": [
+            { "group_id": "mortality", "boost": 0.25 }
+          ]
+        },
+        {
+          "id": "sudden",
+          "label": "مفاجئ",
+          "boost_diseases": [
+            { "disease_id": "avian_influenza", "boost": 0.30 },
+            { "disease_id": "pasteurella", "boost": 0.25 },
+            { "disease_id": "newcastle", "boost": 0.20 },
+            { "disease_id": "heat_stress", "boost": 0.20 },
+            { "disease_id": "sodium_toxicosis", "boost": 0.15 },
+            { "disease_id": "botulism", "boost": 0.15 }
+          ],
+          "boost_symptom_groups": [
+            { "group_id": "mortality", "boost": 0.35 },
+            { "group_id": "nervous", "boost": 0.10 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "onset_speed",
+      "order": 4,
+      "question": "الأعراض ظهرت بسرعة ولا تدريجي؟",
+      "short_label": "الظهور",
+      "type": "single_choice",
+      "required": false,
+      "affects": ["disease_priority"],
+      "options": [
+        {
+          "id": "hours",
+          "label": "خلال ساعات",
+          "boost_diseases": [
+            { "disease_id": "avian_influenza", "boost": 0.25 },
+            { "disease_id": "pasteurella", "boost": 0.20 },
+            { "disease_id": "heat_stress", "boost": 0.20 },
+            { "disease_id": "sodium_toxicosis", "boost": 0.20 },
+            { "disease_id": "botulism", "boost": 0.15 }
+          ],
+          "lower_diseases": [
+            { "disease_id": "mycoplasma", "penalty": -0.15 },
+            { "disease_id": "marek", "penalty": -0.15 }
+          ]
+        },
+        {
+          "id": "one_to_three_days",
+          "label": "خلال يوم إلى 3 أيام",
+          "boost_diseases": [
+            { "disease_id": "newcastle", "boost": 0.20 },
+            { "disease_id": "infectious_bronchitis", "boost": 0.20 },
+            { "disease_id": "gumboro", "boost": 0.15 },
+            { "disease_id": "necrotic_enteritis", "boost": 0.15 },
+            { "disease_id": "coryza", "boost": 0.10 }
+          ],
+          "lower_diseases": []
+        },
+        {
+          "id": "gradual",
+          "label": "تدريجي خلال أسبوع أو أكثر",
+          "boost_diseases": [
+            { "disease_id": "mycoplasma", "boost": 0.20 },
+            { "disease_id": "mycotoxicosis", "boost": 0.20 },
+            { "disease_id": "marek", "boost": 0.15 },
+            { "disease_id": "ascites", "boost": 0.15 },
+            { "disease_id": "footpad_dermatitis_hock_burn", "boost": 0.10 }
+          ],
+          "lower_diseases": [
+            { "disease_id": "avian_influenza", "penalty": -0.15 },
+            { "disease_id": "pasteurella", "penalty": -0.10 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vaccination_status",
+      "order": 5,
+      "question": "برنامج التحصين عامل إزاي؟",
+      "short_label": "التحصين",
+      "type": "single_choice",
+      "required": false,
+      "affects": ["disease_priority"],
+      "options": [
+        {
+          "id": "complete_on_time",
+          "label": "كامل وفي ميعاده",
+          "boost_diseases": [],
+          "lower_diseases": [
+            { "disease_id": "newcastle", "penalty": -0.15 },
+            { "disease_id": "gumboro", "penalty": -0.15 },
+            { "disease_id": "infectious_bronchitis", "penalty": -0.10 }
+          ],
+          "note": "التحصين الجيد يقلل الاحتمال لكنه لا يلغيه إذا كانت العلامات قوية أو التحصين فشل."
+        },
+        {
+          "id": "partial_or_late",
+          "label": "ناقص أو متأخر",
+          "boost_diseases": [
+            { "disease_id": "newcastle", "boost": 0.15 },
+            { "disease_id": "gumboro", "boost": 0.15 },
+            { "disease_id": "infectious_bronchitis", "boost": 0.10 }
+          ],
+          "lower_diseases": []
+        },
+        {
+          "id": "unknown",
+          "label": "مش متأكد",
+          "boost_diseases": [
+            { "disease_id": "newcastle", "boost": 0.05 },
+            { "disease_id": "gumboro", "boost": 0.05 },
+            { "disease_id": "infectious_bronchitis", "boost": 0.05 }
+          ],
+          "lower_diseases": []
+        },
+        {
+          "id": "none",
+          "label": "لا يوجد تحصين",
+          "boost_diseases": [
+            { "disease_id": "newcastle", "boost": 0.25 },
+            { "disease_id": "gumboro", "boost": 0.20 },
+            { "disease_id": "infectious_bronchitis", "boost": 0.15 },
+            { "disease_id": "fowl_pox", "boost": 0.10 }
+          ],
+          "lower_diseases": []
+        }
+      ]
+    },
+    {
+      "id": "environment_trigger",
+      "order": 6,
+      "question": "فيه عامل واضح قبل ظهور المشكلة؟",
+      "short_label": "العامل",
+      "type": "multi_choice",
+      "required": false,
+      "affects": ["disease_priority", "management_priority"],
+      "options": [
+        {
+          "id": "heat",
+          "label": "حرارة عالية أو تهوية ضعيفة",
+          "boost_diseases": [
+            { "disease_id": "heat_stress", "boost": 0.30 },
+            { "disease_id": "ascites", "boost": 0.10 },
+            { "disease_id": "e_coli", "boost": 0.05 }
+          ],
+          "boost_symptom_groups": [
+            { "group_id": "general", "boost": 0.10 },
+            { "group_id": "mortality", "boost": 0.10 },
+            { "group_id": "respiratory", "boost": 0.05 }
+          ]
+        },
+        {
+          "id": "wet_litter",
+          "label": "فرشة رطبة أو أمونيا",
+          "boost_diseases": [
+            { "disease_id": "coccidiosis", "boost": 0.15 },
+            { "disease_id": "footpad_dermatitis_hock_burn", "boost": 0.25 },
+            { "disease_id": "dermatitis", "boost": 0.15 },
+            { "disease_id": "gangrenous_dermatitis", "boost": 0.10 },
+            { "disease_id": "e_coli", "boost": 0.10 }
+          ],
+          "boost_symptom_groups": [
+            { "group_id": "diarrhea", "boost": 0.10 },
+            { "group_id": "skin_feathers", "boost": 0.15 },
+            { "group_id": "leg_movement", "boost": 0.10 }
+          ]
+        },
+        {
+          "id": "feed_change_or_bad_feed",
+          "label": "تغيير علف أو علف مشكوك",
+          "boost_diseases": [
+            { "disease_id": "mycotoxicosis", "boost": 0.30 },
+            { "disease_id": "necrotic_enteritis", "boost": 0.15 },
+            { "disease_id": "clostridia", "boost": 0.10 },
+            { "disease_id": "vitamin_e_deficiency", "boost": 0.10 },
+            { "disease_id": "rickets", "boost": 0.10 }
+          ],
+          "boost_symptom_groups": [
+            { "group_id": "general", "boost": 0.15 },
+            { "group_id": "diarrhea", "boost": 0.10 },
+            { "group_id": "nervous", "boost": 0.05 }
+          ]
+        },
+        {
+          "id": "water_problem",
+          "label": "مشكلة مياه أو ملوحة",
+          "boost_diseases": [
+            { "disease_id": "sodium_toxicosis", "boost": 0.30 },
+            { "disease_id": "e_coli", "boost": 0.15 },
+            { "disease_id": "salmonella", "boost": 0.10 },
+            { "disease_id": "heat_stress", "boost": 0.10 }
+          ],
+          "boost_symptom_groups": [
+            { "group_id": "general", "boost": 0.10 },
+            { "group_id": "diarrhea", "boost": 0.10 },
+            { "group_id": "nervous", "boost": 0.10 }
+          ]
+        },
+        {
+          "id": "recent_respiratory_stress",
+          "label": "برد أو تيار هواء أو إجهاد تنفسي",
+          "boost_diseases": [
+            { "disease_id": "mycoplasma", "boost": 0.20 },
+            { "disease_id": "infectious_bronchitis", "boost": 0.15 },
+            { "disease_id": "e_coli", "boost": 0.10 },
+            { "disease_id": "ort", "boost": 0.10 }
+          ],
+          "boost_symptom_groups": [
+            { "group_id": "respiratory", "boost": 0.20 }
+          ]
+        },
+        {
+          "id": "insects_or_mosquito",
+          "label": "ناموس أو حشرات",
+          "boost_diseases": [
+            { "disease_id": "fowl_pox", "boost": 0.20 },
+            { "disease_id": "feather_parasites", "boost": 0.15 }
+          ],
+          "boost_symptom_groups": [
+            { "group_id": "skin_feathers", "boost": 0.15 }
+          ]
+        }
+      ]
+    }
+  ],
+  "recommended_flow": [
+    {
+      "step": 1,
+      "question_id": "flock_age",
+      "reason": "العمر يخرج احتمالات كثيرة غير مناسبة ويرفع أمراض مرحلة معينة من الدورة."
+    },
+    {
+      "step": 2,
+      "question_id": "main_problem",
+      "reason": "تحديد مجموعة الأعراض التي سيكمل المستخدم داخلها."
+    },
+    {
+      "step": 3,
+      "question_id": "mortality_level",
+      "reason": "النمط الحاد أو النفوق المرتفع يغير ترتيب الاحتمالات بقوة."
+    },
+    {
+      "step": 4,
+      "question_id": "onset_speed",
+      "reason": "يفرق بين الأمراض الحادة والمزمنة والإدارية."
+    },
+    {
+      "step": 5,
+      "question_id": "vaccination_status",
+      "reason": "يضبط احتمال الأمراض المحصن ضدها دون إلغائها تماما."
+    },
+    {
+      "step": 6,
+      "question_id": "environment_trigger",
+      "reason": "يربط التشخيص بعوامل الإدارة مثل الحرارة والفرشة والعلف والمياه."
+    }
+  ]
+}

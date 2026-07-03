@@ -1,0 +1,34 @@
+{
+  "_comment": "ملف تعريف أمراض الجلد والريش - يحتوي على قائمة الأمراض المسجلة في هذا الجهاز",
+  "_usage": "عند إضافة مرض جديد للجلد والريش، أضف معرّفه واسمه هنا حتى يتعرف عليه التطبيق تلقائياً",
+  "system_id": "skin_feathers",
+  "system_name": "أمراض الجلد والريش",
+  "system_description": "الأمراض التي تصيب الجلد والريش والمناطق الخارجية للدواجن",
+  "diseases": [
+    {
+      "id": "fowl_pox",
+      "name": "جدري الدواجن",
+      "file": "fowl_pox.json"
+    },
+    {
+      "id": "dermatitis",
+      "name": "التهاب الجلد",
+      "file": "dermatitis.json"
+    },
+    {
+      "id": "footpad_dermatitis_hock_burn",
+      "name": "التهاب وسادة القدم وحروق العرقوب",
+      "file": "footpad_dermatitis_hock_burn.json"
+    },
+    {
+      "id": "feather_parasites",
+      "name": "طفيليات الريش والجلد",
+      "file": "feather_parasites.json"
+    },
+    {
+      "id": "gangrenous_dermatitis",
+      "name": "التهاب الجلد الغنغريني",
+      "file": "gangrenous_dermatitis.json"
+    }
+  ]
+}

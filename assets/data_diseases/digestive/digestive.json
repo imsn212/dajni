@@ -1,0 +1,59 @@
+{
+  "_comment": "ملف تعريف أمراض الجهاز الهضمي - يحتوي على قائمة الأمراض المسجلة في هذا الجهاز",
+  "_usage": "عند إضافة مرض جديد للجهاز الهضمي، أضف معرّفه واسمه هنا حتى يتعرف عليه التطبيق تلقائياً",
+  "system_id": "digestive",
+  "system_name": "أمراض الجهاز الهضمي",
+  "system_description": "الأمراض التي تصيب الجهاز الهضمي للدواجن بما في ذلك الحوصلة والمعدة والأمعاء والكبد",
+  "diseases": [
+    {
+      "id": "coccidiosis",
+      "name": "الكوكسيديا",
+      "file": "coccidiosis.json"
+    },
+    {
+      "id": "e_coli",
+      "name": "الإي كولاي",
+      "file": "e_coli.json"
+    },
+    {
+      "id": "clostridia",
+      "name": "أمراض الكلوستريديا",
+      "file": "clostridia.json"
+    },
+    {
+      "id": "necrotic_enteritis",
+      "name": "التهاب الأمعاء النخري",
+      "file": "necrotic_enteritis.json"
+    },
+    {
+      "id": "salmonella",
+      "name": "السالمونيلا",
+      "file": "salmonella.json"
+    },
+    {
+      "id": "omphalitis_yolk_sac",
+      "name": "التهاب السرة وكيس المح",
+      "file": "omphalitis_yolk_sac.json"
+    },
+    {
+      "id": "fatty_liver",
+      "name": "الكبد الدهني",
+      "file": "fatty_liver.json"
+    },
+    {
+      "id": "crop_impaction",
+      "name": "انسداد الحوصلة",
+      "file": "crop_impaction.json"
+    },
+    {
+      "id": "candidiasis_thrush",
+      "name": "الكانديدا والقلاع",
+      "file": "candidiasis_thrush.json"
+    },
+    {
+      "id": "trichomoniasis_canker",
+      "name": "داء المشعرات والقلاع الأصفر",
+      "file": "trichomoniasis_canker.json"
+    }
+  ]
+}

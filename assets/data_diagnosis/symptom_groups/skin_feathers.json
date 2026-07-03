@@ -1,0 +1,762 @@
+{
+  "version": 1,
+  "id": "skin_feathers",
+  "name": "الجلد والريش في بداري التسمين",
+  "category": "skin_feathers",
+  "purpose": "ملف تشخيصي مركزي يربط تغيرات الجلد والريش الظاهرية في بداري التسمين بالأمراض المحتملة مع العمر بالأيام والأسابيع وأسئلة تأكيدية تساعد على ترتيب الاحتمالات.",
+  "usage_notes": [
+    "مشاكل الجلد والريش في التسمين غالبا ترتبط بالفرشة والرطوبة والطفيليات والجروح وكبت المناعة، وليست كلها أمراضا معدية مباشرة.",
+    "العمر مكتوب بالأيام والأسابيع لكي يستخدم الملف في التشخيص وبرنامج التربية.",
+    "الأوزان من 1 إلى 10؛ الرقم الأعلى يعني أن العرض أقوى في ترجيح المرض عند وجود العلامات المصاحبة."
+  ],
+  "symptoms": [
+    {
+      "id": "wart_scabs_on_unfeathered_skin",
+      "name": "بثور أو قشور على الجلد غير المغطى بالريش",
+      "question_text": "هل توجد بثور أو قشور بنية أو سوداء على العرف أو حول العين أو المنقار؟",
+      "category": "skin_feathers",
+      "base_weight": 9,
+      "age_days_range": { "min": 7, "max": 49 },
+      "age_weeks_range": { "min": 1, "max": 7 },
+      "visible_cues": [
+        "قشور بنية أو سوداء على الجلد المكشوف",
+        "بثور حول العين أو المنقار أو العرف",
+        "قد يظهر ضعف نمو أو صعوبة أكل إذا امتدت الآفات للفم"
+      ],
+      "important_note": "في بداري التسمين، الجدري أقل شيوعا من مشاكل الفرشة والطفيليات، لكنه يصبح مهما عند وجود آفات قشرية على الجلد المكشوف أو داخل الفم.",
+      "diseases": [
+        {
+          "disease_id": "fowl_pox",
+          "strength": 10,
+          "age_days_range": { "min": 7, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يظهر في أي عمر داخل دورة التسمين، ويزيد مع وجود ناموس أو جروح أو ضعف تحصين في المناطق التي تستخدم تحصين الجدري.",
+          "when_to_suspect": [
+            "قشور أو بثور على الجلد غير المغطى بالريش",
+            "آفات حول العين أو المنقار أو العرف",
+            "وجود ناموس أو حشرات",
+            "آفات صفراء داخل الفم في الصورة الرطبة"
+          ],
+          "confirming_signs": [
+            "قشور جافة متدرجة من بثور إلى قشرة داكنة",
+            "آفات متشابهة في أكثر من طائر",
+            "وجود آفات فموية صفراء عند الصورة الرطبة"
+          ],
+          "weakening_signs": [
+            "احمرار جلدي عام بسبب فرشة رطبة فقط",
+            "حكة شديدة مع وجود طفيليات عند قاعدة الريش"
+          ],
+          "differentiation_note": "الجدري يترك آفات قشرية واضحة على الجلد المكشوف، بينما التهاب الجلد غالبا احمرار وتقرحات مرتبطة بالرطوبة أو الجروح."
+        },
+        {
+          "disease_id": "dermatitis",
+          "strength": 5,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يظهر في أي عمر مع الرطوبة والاحتكاك والنقر والجروح.",
+          "when_to_suspect": [
+            "احمرار أو تهيج جلدي",
+            "قشور سطحية أو جروح",
+            "فرشة رطبة أو أمونيا",
+            "نقر الطيور للجلد"
+          ],
+          "confirming_signs": [
+            "آفات سطحية غير منتظمة",
+            "تحسن مع جفاف الفرشة وتقليل النقر",
+            "غياب آفات جدري نمطية"
+          ],
+          "weakening_signs": [
+            "بثور مرتفعة تتحول لقشور داكنة على الجلد المكشوف",
+            "وجود آفات صفراء داخل الفم"
+          ],
+          "differentiation_note": "التهاب الجلد أقل تحديدا من الجدري ويحتاج ربطه بالرطوبة والجروح والفرشة."
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "id": "mouth_yellow_plaques_check",
+          "question": "هل توجد آفات صفراء أو قشور داخل الفم أو الحلق مع آفات الجلد؟",
+          "yes_boost": [
+            { "disease_id": "fowl_pox", "boost": 0.25 }
+          ],
+          "no_penalty": []
+        },
+        {
+          "id": "mosquito_insects_check",
+          "question": "هل يوجد ناموس أو حشرات كثيرة في العنبر؟",
+          "yes_boost": [
+            { "disease_id": "fowl_pox", "boost": 0.15 }
+          ],
+          "no_penalty": []
+        }
+      ]
+    },
+    {
+      "id": "dark_skin_under_feathers",
+      "name": "تلون داكن أو تورم تحت الجلد",
+      "question_text": "هل الجلد تحت الريش لونه أحمر داكن أو أزرق أو فيه تورم ورائحة؟",
+      "category": "skin_feathers",
+      "base_weight": 10,
+      "age_days_range": { "min": 14, "max": 49 },
+      "age_weeks_range": { "min": 2, "max": 7 },
+      "visible_cues": [
+        "جلد أحمر داكن أو أزرق تحت الريش",
+        "تورم أو سوائل تحت الجلد",
+        "رائحة كريهة أو نفوق سريع"
+      ],
+      "important_note": "التلون الداكن تحت الريش مع نفوق أو رائحة علامة خطيرة وتحتاج التفريق عن الجروح السطحية أو النقر العادي.",
+      "diseases": [
+        {
+          "disease_id": "gangrenous_dermatitis",
+          "strength": 10,
+          "age_days_range": { "min": 14, "max": 49 },
+          "age_weeks_range": { "min": 2, "max": 7 },
+          "age_note": "يظهر في بداري التسمين غالبا مع كبت مناعة أو جروح أو فرشة سيئة، وقد يكون حادا وسريع النفوق.",
+          "when_to_suspect": [
+            "تلون الجلد إلى أحمر داكن أو أزرق",
+            "تورم أو رائحة كريهة تحت الجلد",
+            "نفوق مفاجئ أو خمول شديد",
+            "تاريخ جروح أو كبت مناعة أو فرشة سيئة"
+          ],
+          "confirming_signs": [
+            "جلد رخو أو متحلل تحت الريش",
+            "رائحة كريهة",
+            "سوائل أو نزف تحت الجلد"
+          ],
+          "weakening_signs": [
+            "آفات سطحية فقط بدون نفوق أو رائحة",
+            "قشور جدري جافة على الجلد المكشوف"
+          ],
+          "differentiation_note": "الالتهاب الغنغريني أعمق وأخطر من التهاب الجلد العادي، ويقترن غالبا بتلون داكن ونفوق."
+        },
+        {
+          "disease_id": "avian_influenza",
+          "strength": 6,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "يرتفع فقط إذا كان التلون مع زرقة عرف أو تورم رأس أو نفوق مفاجئ مرتفع.",
+          "when_to_suspect": [
+            "نزف تحت الجلد أو في العضلات",
+            "زرقة العرف والدلايات",
+            "نفوق مفاجئ مرتفع",
+            "تورم رأس أو وجه"
+          ],
+          "confirming_signs": [
+            "نزف عام وليس مجرد آفة جلدية موضعية",
+            "زرقة وتورم مع انتشار سريع",
+            "خمول شديد ونفوق مرتفع"
+          ],
+          "weakening_signs": [
+            "التلون موضعي تحت الريش مع رائحة كريهة وجروح",
+            "غياب زرقة ونفوق وبائي"
+          ],
+          "differentiation_note": "إذا كان التلون جزءا من نزف عام وزرقة ونفوق، يرتفع احتمال الإنفلونزا؛ إذا كان موضعيا ذا رائحة، فالغنغريني أقوى."
+        },
+        {
+          "disease_id": "dermatitis",
+          "strength": 5,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يظهر في أي عمر مع احتكاك ورطوبة ونقر.",
+          "when_to_suspect": [
+            "احمرار أو التهاب جلدي سطحي",
+            "جروح أو خدوش",
+            "نقر أو زحام",
+            "فرشة رطبة"
+          ],
+          "confirming_signs": [
+            "آفة سطحية غير عميقة",
+            "غياب رائحة كريهة أو نفوق مفاجئ",
+            "تحسن مع الإدارة والجفاف"
+          ],
+          "weakening_signs": [
+            "تلون داكن عميق مع رائحة أو نفوق",
+            "نزف عام وزرقة"
+          ],
+          "differentiation_note": "التهاب الجلد البسيط أقل شدة من الغنغريني ولا يفسر نفوقا مفاجئا عاليا وحده."
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "id": "bad_smell_sudden_death_skin",
+          "question": "هل توجد رائحة كريهة أو نفوق سريع مع تلون الجلد؟",
+          "yes_boost": [
+            { "disease_id": "gangrenous_dermatitis", "boost": 0.35 }
+          ],
+          "no_penalty": []
+        },
+        {
+          "id": "cyanosis_general_hemorrhage_skin",
+          "question": "هل يوجد زرقة عرف أو نزف عام أو تورم رأس؟",
+          "yes_boost": [
+            { "disease_id": "avian_influenza", "boost": 0.30 }
+          ],
+          "no_penalty": []
+        }
+      ]
+    },
+    {
+      "id": "itching_feather_damage",
+      "name": "حكة أو تلف الريش",
+      "question_text": "هل الطيور تحك أو تنقر الريش مع وجود ريش مكسور أو غير منتظم؟",
+      "category": "skin_feathers",
+      "base_weight": 8,
+      "age_days_range": { "min": 7, "max": 49 },
+      "age_weeks_range": { "min": 1, "max": 7 },
+      "visible_cues": [
+        "حكة أو نقر متكرر في الريش",
+        "ريش مكسور أو غير مرتب",
+        "قلق في القطيع أو ضعف نمو"
+      ],
+      "important_note": "الحكة وتلف الريش في التسمين قد تكون طفيليات أو التهاب جلد أو سوء إدارة، ويجب فحص قاعدة الريش وتحت الأجنحة وحول المجمع.",
+      "diseases": [
+        {
+          "disease_id": "feather_parasites",
+          "strength": 10,
+          "age_days_range": { "min": 7, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد تظهر في أي مرحلة من دورة التسمين إذا دخلت الطفيليات مع فرشة أو معدات أو طيور حاملة.",
+          "when_to_suspect": [
+            "حكة ونقر متكرر",
+            "رؤية طفيليات أو بيضها عند قاعدة الريش",
+            "ريش متكسر أو باهت",
+            "قلق وانخفاض أداء"
+          ],
+          "confirming_signs": [
+            "وجود طفيليات حية أو بيض عند قاعدة الريش",
+            "زيادة الحكة ليلا في بعض أنواع الطفيليات",
+            "تحسن بعد مكافحة الطفيليات والبيئة"
+          ],
+          "weakening_signs": [
+            "لا توجد طفيليات أو بيض بعد فحص جيد",
+            "التهاب جلدي موضعي مرتبط بجروح أو رطوبة"
+          ],
+          "differentiation_note": "وجود الطفيليات أو البيض عند قاعدة الريش يحسم الترجيح للطفيليات."
+        },
+        {
+          "disease_id": "dermatitis",
+          "strength": 6,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يظهر في أي عمر مع الرطوبة والجروح والنقر.",
+          "when_to_suspect": [
+            "احمرار تحت الريش",
+            "جروح سطحية أو قشور",
+            "نقر الطيور للمنطقة",
+            "عدم رؤية طفيليات واضحة"
+          ],
+          "confirming_signs": [
+            "التهاب جلد تحت الريش",
+            "تحسن مع تقليل النقر والرطوبة",
+            "غياب طفيليات ظاهرة"
+          ],
+          "weakening_signs": [
+            "وجود طفيليات أو بيضها",
+            "تلون داكن ورائحة ونفوق"
+          ],
+          "differentiation_note": "التهاب الجلد يسبب نقر وحكة أيضا، لكن لا توجد طفيليات عند الفحص."
+        },
+        {
+          "disease_id": "mycotoxicosis",
+          "strength": 4,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد تؤثر السموم على جودة الريش والمناعة في أي عمر حسب العلف.",
+          "when_to_suspect": [
+            "ريش باهت أو ضعيف مع تفاوت نمو",
+            "أمراض ثانوية متكررة",
+            "علف سيئ التخزين أو رطب",
+            "تغيرات كبد أو كلى"
+          ],
+          "confirming_signs": [
+            "تاريخ علف مشكوك فيه",
+            "تغيرات كبد أو كلى",
+            "تحسن بعد تغيير العلف ورابط سموم"
+          ],
+          "weakening_signs": [
+            "وجود طفيليات واضحة",
+            "آفة جلدية موضعية محددة"
+          ],
+          "differentiation_note": "السموم لا تشخص من الريش وحده؛ تحتاج ضعف نمو وعلف مشكوك وتغيرات داخلية."
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "id": "parasite_eggs_check",
+          "question": "هل وجدت طفيليات أو بيضا ملتصقا عند قاعدة الريش؟",
+          "yes_boost": [
+            { "disease_id": "feather_parasites", "boost": 0.35 }
+          ],
+          "no_penalty": [
+            { "disease_id": "feather_parasites", "penalty": -0.20 }
+          ]
+        },
+        {
+          "id": "feed_quality_feathers",
+          "question": "هل يوجد علف رطب أو متزنخ مع تفاوت نمو ورداءة ريش؟",
+          "yes_boost": [
+            { "disease_id": "mycotoxicosis", "boost": 0.25 }
+          ],
+          "no_penalty": []
+        }
+      ]
+    },
+    {
+      "id": "feather_loss_or_poor_feathering",
+      "name": "فقد ريش أو سوء تكوين الريش",
+      "question_text": "هل يوجد فقد ريش أو ريش ضعيف أو غير مكتمل؟",
+      "category": "skin_feathers",
+      "base_weight": 6,
+      "age_days_range": { "min": 7, "max": 49 },
+      "age_weeks_range": { "min": 1, "max": 7 },
+      "visible_cues": [
+        "مناطق فقد ريش",
+        "ريش ضعيف أو باهت",
+        "تفاوت في نمو الريش بين الطيور"
+      ],
+      "important_note": "فقد الريش في التسمين غالبا غير نوعي؛ اربطه بالطفيليات والنقر والتغذية والسموم.",
+      "diseases": [
+        {
+          "disease_id": "feather_parasites",
+          "strength": 8,
+          "age_days_range": { "min": 7, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يظهر في أي عمر بعد دخول الطفيليات للعنبر.",
+          "when_to_suspect": [
+            "فقد ريش مع حكة",
+            "نقر أو قلق",
+            "وجود طفيليات أو بيضها",
+            "ريش متكسر حول مناطق معينة"
+          ],
+          "confirming_signs": [
+            "فحص قاعدة الريش يظهر طفيليات أو بيضا",
+            "تحسن بعد مكافحة الطفيليات",
+            "انتشار بين طيور متجاورة"
+          ],
+          "weakening_signs": [
+            "لا توجد حكة ولا طفيليات",
+            "تفاوت نمو عام وعلف مشكوك"
+          ],
+          "differentiation_note": "الحكة مع فقد الريش تجعل الطفيليات أقوى من نقص التغذية وحده."
+        },
+        {
+          "disease_id": "vitamin_a_deficiency",
+          "strength": 5,
+          "age_days_range": { "min": 14, "max": 49 },
+          "age_weeks_range": { "min": 2, "max": 7 },
+          "age_note": "قد يظهر مع سوء العلف أو ضعف مخلوط الفيتامينات، لكنه ليس السبب الوحيد لسوء الريش.",
+          "when_to_suspect": [
+            "جفاف جلد أو ريش باهت",
+            "مشاكل عين أو أغشية مخاطية",
+            "ضعف نمو",
+            "تاريخ علف أو فيتامينات ضعيف"
+          ],
+          "confirming_signs": [
+            "علامات عين أو فم مع الجلد والريش",
+            "تحسن مع تصحيح الفيتامينات",
+            "غياب الطفيليات"
+          ],
+          "weakening_signs": [
+            "وجود طفيليات أو بيضها",
+            "التهاب جلدي موضعي واضح بسبب فرشة"
+          ],
+          "differentiation_note": "نقص فيتامين أ يحتاج علامات أغشية أو عين، وليس سوء ريش فقط."
+        },
+        {
+          "disease_id": "mycotoxicosis",
+          "strength": 6,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يظهر في أي عمر حسب العلف ومدة التعرض.",
+          "when_to_suspect": [
+            "ريش باهت مع تفاوت نمو",
+            "ضعف مناعة وأمراض متكررة",
+            "علف رطب أو سيئ التخزين",
+            "إسهال غير ثابت أو فرشة مبتلة"
+          ],
+          "confirming_signs": [
+            "تغيرات كبد أو كلى",
+            "تحسن بعد تغيير العلف ورابط سموم",
+            "تزامن مع دفعة علف معينة"
+          ],
+          "weakening_signs": [
+            "آفات طفيليات واضحة",
+            "آفة جدري أو جلد موضعية"
+          ],
+          "differentiation_note": "السموم تعطي صورة عامة: ريش رديء مع ضعف نمو ومناعة، وليس فقد ريش موضعي فقط."
+        },
+        {
+          "disease_id": "dermatitis",
+          "strength": 5,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يظهر مع النقر والرطوبة والجروح.",
+          "when_to_suspect": [
+            "فقد ريش فوق منطقة جلد ملتهبة",
+            "احمرار أو جروح سطحية",
+            "نقر أو احتكاك",
+            "فرشة رطبة أو زحام"
+          ],
+          "confirming_signs": [
+            "التهاب الجلد تحت منطقة فقد الريش",
+            "تحسن مع تقليل النقر والرطوبة",
+            "غياب الطفيليات"
+          ],
+          "weakening_signs": [
+            "فقد ريش عام مع علف مشكوك وتغيرات كبد",
+            "قشور جدري نمطية"
+          ],
+          "differentiation_note": "التهاب الجلد يفسر فقد الريش الموضعي فوق منطقة ملتهبة."
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "id": "localized_skin_inflammation_under_feather_loss",
+          "question": "هل يوجد احمرار أو التهاب تحت منطقة فقد الريش؟",
+          "yes_boost": [
+            { "disease_id": "dermatitis", "boost": 0.25 }
+          ],
+          "no_penalty": []
+        }
+      ]
+    },
+    {
+      "id": "footpad_hock_breast_contact_dermatitis",
+      "name": "حروق العرقوب أو تقرح وسادة القدم أو الصدر",
+      "question_text": "هل توجد قروح في وسادة القدم أو حروق في العرقوب أو الصدر؟",
+      "category": "skin_feathers",
+      "base_weight": 9,
+      "age_days_range": { "min": 7, "max": 49 },
+      "age_weeks_range": { "min": 1, "max": 7 },
+      "visible_cues": [
+        "قشور أو قرح أسفل القدم",
+        "اسمرار أو حرق على العرقوب",
+        "التهاب أو احمرار في الصدر عند الطيور كثيرة الجلوس"
+      ],
+      "important_note": "هذه العلامات في التسمين مرتبطة بقوة بجودة الفرشة والرطوبة والكثافة والتهوية، وقد تزيد العرج والعدوى البكتيرية.",
+      "diseases": [
+        {
+          "disease_id": "footpad_dermatitis_hock_burn",
+          "strength": 10,
+          "age_days_range": { "min": 7, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "شائع في بداري التسمين مع الفرشة الرطبة، ويزيد كلما كبر العمر والوزن إذا لم تتحسن الإدارة.",
+          "when_to_suspect": [
+            "تقرحات أو قشور في وسادة القدم",
+            "حرق أو اسمرار في العرقوب",
+            "فرشة رطبة أو أمونيا",
+            "قلة حركة أو عرج"
+          ],
+          "confirming_signs": [
+            "آفات تلامس في القدم أو العرقوب أو الصدر",
+            "ارتباط برطوبة الفرشة وكثافة التربية",
+            "تحسن مع تجفيف الفرشة والتهوية"
+          ],
+          "weakening_signs": [
+            "تورم مفصل صديدي بدون آفات تلامس",
+            "تلون داكن عميق تحت الريش مع نفوق"
+          ],
+          "differentiation_note": "تقرحات التلامس علامة إدارة وفرشة أولا، وليست عدوى جهازية في البداية."
+        },
+        {
+          "disease_id": "dermatitis",
+          "strength": 6,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يظهر كالتهاب جلد سطحي بسبب الرطوبة والاحتكاك.",
+          "when_to_suspect": [
+            "احمرار أو تهيج جلدي",
+            "قشور سطحية",
+            "فرشة رطبة",
+            "عدم وجود قرح عميقة أو صديد"
+          ],
+          "confirming_signs": [
+            "آفات سطحية",
+            "تحسن مع جفاف الفرشة",
+            "غياب صديد عميق"
+          ],
+          "weakening_signs": [
+            "تقرحات وسادة قدم واضحة وعميقة",
+            "خراج أو صديد في القدم"
+          ],
+          "differentiation_note": "التهاب الجلد العام أوسع وأخف من تقرح وسادة القدم المتقدم."
+        },
+        {
+          "disease_id": "staphylococcosis",
+          "strength": 6,
+          "age_days_range": { "min": 14, "max": 700 },
+          "age_weeks_range": { "min": 2, "max": 100 },
+          "age_note": "يرتفع إذا تحولت تقرحات القدم إلى جروح صديدية أو امتدت للمفاصل.",
+          "when_to_suspect": [
+            "خراج أو صديد في القدم",
+            "تورم مؤلم",
+            "قشرة سوداء عميقة",
+            "امتداد العرج أو التهاب المفصل"
+          ],
+          "confirming_signs": [
+            "صديد أو خراج",
+            "تورم مفصل أو قدم",
+            "جروح عميقة كمصدر عدوى"
+          ],
+          "weakening_signs": [
+            "آفات سطحية فقط مرتبطة بالفرشة",
+            "غياب تورم أو صديد"
+          ],
+          "differentiation_note": "الستافيلوكوكس يصبح مهما عندما تتحول آفة التلامس إلى عدوى صديدية."
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "id": "wet_litter_ammonia_contact",
+          "question": "هل الفرشة رطبة أو يوجد أمونيا أو زرق ملتصق بالقدم؟",
+          "yes_boost": [
+            { "disease_id": "footpad_dermatitis_hock_burn", "boost": 0.35 },
+            { "disease_id": "dermatitis", "boost": 0.15 }
+          ],
+          "no_penalty": []
+        },
+        {
+          "id": "deep_pus_contact",
+          "question": "هل توجد قرحة عميقة أو صديد أو تورم مؤلم؟",
+          "yes_boost": [
+            { "disease_id": "staphylococcosis", "boost": 0.30 }
+          ],
+          "no_penalty": []
+        }
+      ]
+    },
+    {
+      "id": "skin_wounds_pecking",
+      "name": "جروح جلدية أو نقر",
+      "question_text": "هل توجد جروح جلدية أو نقر بين الطيور؟",
+      "category": "skin_feathers",
+      "base_weight": 7,
+      "age_days_range": { "min": 7, "max": 49 },
+      "age_weeks_range": { "min": 1, "max": 7 },
+      "visible_cues": [
+        "خدوش أو جروح سطحية",
+        "نقر على الجلد أو الريش",
+        "نزف موضعي أو التهاب حول الجرح"
+      ],
+      "important_note": "الجروح في التسمين قد تكون بسبب زحام أو إضاءة أو نقص إدارة، لكنها مهمة لأنها مدخل للستافيلوكوكس والالتهاب الغنغريني.",
+      "diseases": [
+        {
+          "disease_id": "dermatitis",
+          "strength": 8,
+          "age_days_range": { "min": 1, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "قد يظهر في أي عمر مع الجروح والرطوبة والنقر.",
+          "when_to_suspect": [
+            "احمرار حول الجروح",
+            "التهاب سطحي",
+            "نقر أو خدوش",
+            "زحام أو إضاءة قوية أو فرشة سيئة"
+          ],
+          "confirming_signs": [
+            "آفات جلدية سطحية حول الجروح",
+            "تحسن بعد تقليل النقر وتحسين الإدارة",
+            "غياب صديد عميق أو تلون غنغريني"
+          ],
+          "weakening_signs": [
+            "صديد وخراج واضح",
+            "تلون داكن عميق مع رائحة ونفوق"
+          ],
+          "differentiation_note": "التهاب الجلد هو المرحلة السطحية، وقد يتطور إذا دخلت عدوى بكتيرية."
+        },
+        {
+          "disease_id": "staphylococcosis",
+          "strength": 7,
+          "age_days_range": { "min": 14, "max": 700 },
+          "age_weeks_range": { "min": 2, "max": 100 },
+          "age_note": "يزيد بعد الجروح والخدوش، خاصة مع الفرشة السيئة.",
+          "when_to_suspect": [
+            "جروح ملتهبة مع صديد",
+            "تورم أو خراج",
+            "عرج أو التهاب مفصل بعد جروح",
+            "قشرة سوداء أو التهاب عميق"
+          ],
+          "confirming_signs": [
+            "صديد أو خراجات",
+            "تورم مؤلم",
+            "امتداد للمفصل أو العظم"
+          ],
+          "weakening_signs": [
+            "التهاب سطحي فقط",
+            "آفات جدري نمطية أو طفيليات واضحة"
+          ],
+          "differentiation_note": "الستافيلوكوكس يرتفع عندما الجرح يصبح صديديا أو عميقا أو يمتد للمفصل."
+        },
+        {
+          "disease_id": "gangrenous_dermatitis",
+          "strength": 6,
+          "age_days_range": { "min": 14, "max": 49 },
+          "age_weeks_range": { "min": 2, "max": 7 },
+          "age_note": "يزيد مع الجروح وكبت المناعة وسوء الفرشة في التسمين.",
+          "when_to_suspect": [
+            "جروح يليها تلون داكن أو تورم",
+            "رائحة كريهة",
+            "نفوق سريع",
+            "كبت مناعة أو تاريخ جمبورو أو سموم"
+          ],
+          "confirming_signs": [
+            "جلد داكن أو متحلل",
+            "سوائل تحت الجلد",
+            "رائحة ونفوق"
+          ],
+          "weakening_signs": [
+            "جروح سطحية بلا رائحة أو نفوق",
+            "صديد موضعي محدود فقط"
+          ],
+          "differentiation_note": "الغنغريني خطير ويظهر بعد الجروح مع تلون داكن ونفوق، وليس مجرد خدش."
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "id": "immune_suppression_wounds",
+          "question": "هل سبق ظهور جمبورو أو سموم أو كبت مناعة مع الجروح؟",
+          "yes_boost": [
+            { "disease_id": "gangrenous_dermatitis", "boost": 0.20 }
+          ],
+          "no_penalty": []
+        }
+      ]
+    },
+    {
+      "id": "pale_comb_or_skin",
+      "name": "شحوب الجلد أو العرف",
+      "question_text": "هل العرف أو الجلد شاحب مع ضعف عام؟",
+      "category": "skin_feathers",
+      "base_weight": 6,
+      "age_days_range": { "min": 7, "max": 49 },
+      "age_weeks_range": { "min": 1, "max": 7 },
+      "visible_cues": [
+        "عرف شاحب",
+        "جلد أو عضلات شاحبة",
+        "خمول وضعف نمو"
+      ],
+      "important_note": "الشحوب في التسمين قد يرتبط بفقر الدم المعدي أو طفيليات ماصة للدم أو نزف داخلي أو كبت مناعة، ولا يكفي وحده للتشخيص.",
+      "diseases": [
+        {
+          "disease_id": "chicken_anemia",
+          "strength": 9,
+          "age_days_range": { "min": 7, "max": 28 },
+          "age_weeks_range": { "min": 1, "max": 4 },
+          "age_note": "أهم في الأعمار الصغيرة عندما تكون المناعة الأمية غير كافية أو يوجد ضغط مناعي.",
+          "when_to_suspect": [
+            "شحوب واضح",
+            "ضعف وخمول",
+            "نزف أو كدمات أحيانا",
+            "عدوى ثانوية متكررة أو كبت مناعة"
+          ],
+          "confirming_signs": [
+            "شحوب العضلات",
+            "ضمور أعضاء مناعية أو نخاع شاحب",
+            "زيادة عدوى ثانوية"
+          ],
+          "weakening_signs": [
+            "وجود طفيليات خارجية واضحة وكثيفة",
+            "نزف معوي دموي واضح بسبب كوكسيديا"
+          ],
+          "differentiation_note": "فقر الدم المعدي يقوى في الأعمار الصغيرة مع شحوب وكبت مناعة، وليس مجرد شحوب بسبب إجهاد."
+        },
+        {
+          "disease_id": "feather_parasites",
+          "strength": 6,
+          "age_days_range": { "min": 7, "max": 49 },
+          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_note": "يرتفع إذا وجدت طفيليات خارجية ماصة للدم أو إصابة شديدة.",
+          "when_to_suspect": [
+            "حكة وقلق",
+            "طفيليات ظاهرة بين الريش",
+            "شحوب مع ضعف",
+            "إصابة شديدة أو مستمرة"
+          ],
+          "confirming_signs": [
+            "وجود طفيليات أو بيضها",
+            "تحسن بعد المكافحة",
+            "حكة وتلف ريش مصاحب"
+          ],
+          "weakening_signs": [
+            "لا توجد طفيليات مع كبت مناعة واضح",
+            "نزف عضلي أو ضمور مناعي"
+          ],
+          "differentiation_note": "الطفيليات تسبب شحوبا إذا كانت شديدة، لكنها تظهر معها حكة وطفيليات مرئية غالبا."
+        },
+        {
+          "disease_id": "coccidiosis",
+          "strength": 5,
+          "age_days_range": { "min": 14, "max": 42 },
+          "age_weeks_range": { "min": 2, "max": 6 },
+          "age_note": "قد تسبب شحوبا إذا كان هناك نزف معوي أو كوكسيديا شديدة.",
+          "when_to_suspect": [
+            "شحوب مع إسهال دموي",
+            "خمول وانتفاش ريش",
+            "فرشة رطبة",
+            "نزف معوي عند التشريح"
+          ],
+          "confirming_signs": [
+            "دم في الأعورين أو الأمعاء",
+            "استجابة لعلاج كوكسيديا",
+            "العمر مناسب للكوكسيديا"
+          ],
+          "weakening_signs": [
+            "شحوب بدون إسهال أو آفات أمعاء",
+            "وجود كبت مناعة ونزف عضلي بدلا من نزف معوي"
+          ],
+          "differentiation_note": "الكوكسيديا تسبب شحوبا بسبب فقد الدم، لذلك يلزم وجود إسهال دموي أو آفات أمعاء."
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "id": "bloody_droppings_pale",
+          "question": "هل يوجد إسهال دموي أو نزف بالأمعاء مع الشحوب؟",
+          "yes_boost": [
+            { "disease_id": "coccidiosis", "boost": 0.30 }
+          ],
+          "no_penalty": []
+        },
+        {
+          "id": "immune_anemia_check",
+          "question": "هل العمر صغير مع عدوى ثانوية أو نزف عضلي أو ضعف مناعة؟",
+          "yes_boost": [
+            { "disease_id": "chicken_anemia", "boost": 0.30 }
+          ],
+          "no_penalty": []
+        }
+      ]
+    }
+  ],
+  "global_follow_up_questions": [
+    {
+      "id": "flock_age",
+      "question": "عمر القطيع كام يوم؟",
+      "maps_to": [
+        { "answer_range_days": { "min": 1, "max": 14 }, "boost_diseases": ["dermatitis", "vitamin_a_deficiency", "chicken_anemia"] },
+        { "answer_range_days": { "min": 14, "max": 35 }, "boost_diseases": ["gangrenous_dermatitis", "footpad_dermatitis_hock_burn", "coccidiosis"] },
+        { "answer_range_days": { "min": 21, "max": 49 }, "boost_diseases": ["footpad_dermatitis_hock_burn", "feather_parasites", "mycotoxicosis"] }
+      ]
+    },
+    {
+      "id": "main_skin_pattern",
+      "question": "شكل المشكلة الجلدية الأساسية إيه؟",
+      "answers": [
+        { "id": "pox_scabs", "label": "قشور أو بثور على الجلد المكشوف", "boost_diseases": ["fowl_pox"] },
+        { "id": "dark_bad_smell", "label": "جلد داكن مع رائحة أو نفوق", "boost_diseases": ["gangrenous_dermatitis"] },
+        { "id": "itching_parasites", "label": "حكة وطفيليات", "boost_diseases": ["feather_parasites"] },
+        { "id": "footpad_hock", "label": "وسادة قدم أو عرقوب", "boost_diseases": ["footpad_dermatitis_hock_burn"] },
+        { "id": "wounds_pecking", "label": "جروح أو نقر", "boost_diseases": ["dermatitis", "staphylococcosis", "gangrenous_dermatitis"] },
+        { "id": "pale_comb", "label": "شحوب عرف أو جلد", "boost_diseases": ["chicken_anemia", "feather_parasites", "coccidiosis"] }
+      ]
+    },
+    {
+      "id": "management_context",
+      "question": "هل توجد فرشة رطبة أو أمونيا أو زحام أو حشرات؟",
+      "answers": [
+        { "id": "wet_litter_ammonia", "label": "فرشة رطبة أو أمونيا", "boost_diseases": ["footpad_dermatitis_hock_burn", "dermatitis", "gangrenous_dermatitis"] },
+        { "id": "crowding_pecking", "label": "زحام أو نقر", "boost_diseases": ["dermatitis", "staphylococcosis", "gangrenous_dermatitis"] },
+        { "id": "insects_mosquito", "label": "ناموس أو حشرات", "boost_diseases": ["fowl_pox", "feather_parasites"] },
+        { "id": "bad_feed", "label": "علف سيئ أو رطب", "boost_diseases": ["mycotoxicosis", "vitamin_a_deficiency", "chicken_anemia"] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "neck",
+  "label": "الرقبة",
+  "description": "الرقبة تحتوي على المريء والقصبة الهوائية والحوصلة والغدد الدرقية والفقرة العنقية",
+  "normal_images": [
+    {
+      "id": "esophagus",
+      "label": "المريء",
+      "path": "assets/images/neck/esophagus/normal_esophagus.jpg"
+    },
+    {
+      "id": "crop",
+      "label": "الحوصلة",
+      "path": "assets/images/neck/normal_neck.jpg"
+    },
+    {
+      "id": "trachea",
+      "label": "القصبة الهوائية",
+      "path": "assets/images/chest/trachea/normal_trachea.jpg"
+    },
+    {
+      "id": "thyroid",
+      "label": "الغدة الدرقية",
+      "path": "assets/images/neck/thyroid/normal_thyroid.jpg"
+    },
+    {
+      "id": "parathyroid",
+      "label": "الغدة جنب الدرقية",
+      "path": "assets/images/neck/parathyroid/normal_parathyroid.jpg"
+    },
+    {
+      "id": "cervical_vertebrae",
+      "label": "الفقرات العنقية",
+      "path": "assets/images/neck/cervical_vertebrae/normal_cervical_vertebrae.jpg"
+    }
+  ],
+  "sub_parts": [
+    {
+      "id": "esophagus",
+      "file": "assets/data_symptoms/neck/esophagus.json"
+    },
+    {
+      "id": "crop",
+      "file": "assets/data_symptoms/neck/crop.json"
+    },
+    {
+      "id": "trachea",
+      "file": "assets/data_symptoms/neck/trachea.json"
+    },
+    {
+      "id": "thyroid",
+      "file": "assets/data_symptoms/neck/thyroid.json"
+    },
+    {
+      "id": "parathyroid",
+      "file": "assets/data_symptoms/neck/parathyroid.json"
+    },
+    {
+      "id": "cervical_vertebrae",
+      "file": "assets/data_symptoms/neck/cervical_vertebrae.json"
+    }
+  ],
+  "diseases": []
+}
