@@ -1644,7 +1644,6 @@
           "no_penalty": -0.2,
           "importance": "مميز جدا",
           "supports_differentiation_against": [
-            "dermatitis",
             "fowl_pox"
           ]
         },
@@ -1655,9 +1654,7 @@
           "yes_boost": 0.25,
           "no_penalty": -0.05,
           "importance": "مهم",
-          "supports_differentiation_against": [
-            "dermatitis"
-          ]
+          "supports_differentiation_against": []
         },
         {
           "id": "immune_suppression_history",
@@ -1716,7 +1713,6 @@
           "no_penalty": -0.2,
           "importance": "مميز جدا",
           "supports_differentiation_against": [
-            "dermatitis",
             "gangrenous_dermatitis"
           ]
         },

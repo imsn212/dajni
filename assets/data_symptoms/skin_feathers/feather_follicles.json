@@ -2,37 +2,8 @@
   "id": "feather_follicles",
   "label": "بصيلات الريش",
   "description": "خريطة سريعة للأمراض التي قد تظهر حول بصيلات الريش كالتهاب أو قشور أو تلف في نمو الريش.",
-  "normal_images": [
-    {
-      "id": "feather_follicles_normal",
-      "label": "بصيلات ريش طبيعية",
-      "path": "assets/images/skin_feathers/feather_follicles/normal_follicles.jpg"
-    }
-  ],
+  "normal_images": [],
   "diseases": [
-    {
-      "id": "dermatitis_feather_follicles",
-      "disease_id": "dermatitis",
-      "part_id": "feather_follicles",
-      "section": "skin_feathers",
-      "label": "التهاب الجلد حول بصيلات الريش",
-      "name": "التهاب الجلد حول بصيلات الريش",
-      "quick_view": {
-        "short_description": "التهاب الجلد حول بصيلات الريش قد يسبب احمرارا وقشورا ونموا غير منتظم للريش بسبب الرطوبة أو النقر أو العدوى الثانوية.",
-        "main_symptoms": [
-          "احمرار أو تهيج حول منابت الريش",
-          "قشور أو جروح سطحية",
-          "ريش غير منتظم أو مكسور في المنطقة المصابة",
-          "نقر الطيور للجلد أو حكة متكررة"
-        ],
-        "quick_treatment": "تحسين جفاف الفرشة والتهوية وتقليل الزحام والنقر، مع تطهير موضعي للحالات المحدودة ودعم الزنك والبيوتين، ومضاد حيوي عند وجود صديد أو عدوى ثانوية.",
-        "key_action": "افحص وجود طفيليات قبل الحكم أنها التهاب جلدي فقط، لأن الطفيليات قد تبدأ حول قاعدة الريش.",
-        "severity": "خفيفة إلى متوسطة",
-        "contagious": false,
-        "incubation_period": "لا توجد فترة حضانة ثابتة؛ يظهر مع استمرار التهيج أو الرطوبة أو الجروح."
-      },
-      "images": []
-    },
     {
       "id": "feather_parasites_feather_follicles",
       "disease_id": "feather_parasites",

@@ -16,8 +16,14 @@
       "question_text": "هل يوجد عرج أو صعوبة واضحة في المشي؟",
       "category": "movement",
       "base_weight": 7,
-      "age_days_range": { "min": 7, "max": 700 },
-      "age_weeks_range": { "min": 1, "max": 100 },
+      "age_days_range": {
+        "min": 7,
+        "max": 700
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 100
+      },
       "visible_cues": [
         "مشية غير طبيعية",
         "طيور تجلس كثيرا",
@@ -28,8 +34,14 @@
         {
           "disease_id": "viral_arthritis_reovirus",
           "strength": 8,
-          "age_days_range": { "min": 14, "max": 70 },
-          "age_weeks_range": { "min": 2, "max": 10 },
+          "age_days_range": {
+            "min": 14,
+            "max": 70
+          },
+          "age_weeks_range": {
+            "min": 2,
+            "max": 10
+          },
           "age_note": "يظهر غالبا في الأعمار الصغيرة والمتوسطة، ويهم في بداري التسمين عند وجود تورم أوتار وعرقوب.",
           "when_to_suspect": [
             "عرج مع تورم حول العرقوب",
@@ -51,8 +63,14 @@
         {
           "disease_id": "staphylococcosis",
           "strength": 8,
-          "age_days_range": { "min": 14, "max": 700 },
-          "age_weeks_range": { "min": 2, "max": 100 },
+          "age_days_range": {
+            "min": 14,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 2,
+            "max": 100
+          },
           "age_note": "يرتفع مع وجود جروح أو فرشة سيئة أو التهاب قدم ومفصل.",
           "when_to_suspect": [
             "عرج مع تورم مؤلم",
@@ -74,8 +92,14 @@
         {
           "disease_id": "rickets",
           "strength": 7,
-          "age_days_range": { "min": 7, "max": 35 },
-          "age_weeks_range": { "min": 1, "max": 5 },
+          "age_days_range": {
+            "min": 7,
+            "max": 35
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 5
+          },
           "age_note": "يظهر في الأعمار الصغيرة مع خلل في فيتامين د أو الكالسيوم أو الفوسفور.",
           "when_to_suspect": [
             "عرج مع ليونة أو اعوجاج أرجل",
@@ -97,8 +121,14 @@
         {
           "disease_id": "bacterial_chondronecrosis_osteomyelitis",
           "strength": 7,
-          "age_days_range": { "min": 21, "max": 49 },
-          "age_weeks_range": { "min": 3, "max": 7 },
+          "age_days_range": {
+            "min": 21,
+            "max": 49
+          },
+          "age_weeks_range": {
+            "min": 3,
+            "max": 7
+          },
           "age_note": "مهم في بداري التسمين سريعة النمو بعد عمر 3 أسابيع.",
           "when_to_suspect": [
             "عرج في طيور سريعة النمو",
@@ -123,8 +153,14 @@
           "id": "joint_or_tendon_swelling_check",
           "question": "هل يوجد تورم حول العرقوب أو المفصل أو الوتر؟",
           "yes_boost": [
-            { "disease_id": "viral_arthritis_reovirus", "boost": 0.25 },
-            { "disease_id": "staphylococcosis", "boost": 0.20 }
+            {
+              "disease_id": "viral_arthritis_reovirus",
+              "boost": 0.25
+            },
+            {
+              "disease_id": "staphylococcosis",
+              "boost": 0.2
+            }
           ],
           "no_penalty": []
         },
@@ -132,7 +168,10 @@
           "id": "bone_softness_or_bowing_check",
           "question": "هل يوجد اعوجاج أو ليونة في الأرجل أو تضخم مناطق النمو؟",
           "yes_boost": [
-            { "disease_id": "rickets", "boost": 0.30 }
+            {
+              "disease_id": "rickets",
+              "boost": 0.3
+            }
           ],
           "no_penalty": []
         }
@@ -144,8 +183,14 @@
       "question_text": "هل يوجد تورم واضح في مفصل العرقوب أو الركبة؟",
       "category": "movement",
       "base_weight": 9,
-      "age_days_range": { "min": 10, "max": 700 },
-      "age_weeks_range": { "min": 2, "max": 100 },
+      "age_days_range": {
+        "min": 10,
+        "max": 700
+      },
+      "age_weeks_range": {
+        "min": 2,
+        "max": 100
+      },
       "visible_cues": [
         "تورم عند العرقوب أو الركبة",
         "ألم عند الحركة",
@@ -156,8 +201,14 @@
         {
           "disease_id": "staphylococcosis",
           "strength": 10,
-          "age_days_range": { "min": 14, "max": 700 },
-          "age_weeks_range": { "min": 2, "max": 100 },
+          "age_days_range": {
+            "min": 14,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 2,
+            "max": 100
+          },
           "age_note": "يرتفع مع الجروح والفرشة السيئة والتهاب القدم.",
           "when_to_suspect": [
             "تورم مفصل مؤلم",
@@ -179,8 +230,14 @@
         {
           "disease_id": "viral_arthritis_reovirus",
           "strength": 9,
-          "age_days_range": { "min": 14, "max": 70 },
-          "age_weeks_range": { "min": 2, "max": 10 },
+          "age_days_range": {
+            "min": 14,
+            "max": 70
+          },
+          "age_weeks_range": {
+            "min": 2,
+            "max": 10
+          },
           "age_note": "يرتبط بتورم الأوتار حول العرقوب وعرج في بداري التسمين.",
           "when_to_suspect": [
             "تورم حول العرقوب والأوتار",
@@ -202,8 +259,14 @@
         {
           "disease_id": "mycoplasma",
           "strength": 6,
-          "age_days_range": { "min": 7, "max": 700 },
-          "age_weeks_range": { "min": 1, "max": 100 },
+          "age_days_range": {
+            "min": 7,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 100
+          },
           "age_note": "يترجح إذا كان تورم المفاصل مع أعراض تنفسية أو خنفرة.",
           "when_to_suspect": [
             "تورم مفصلي مع خنفرة أو عطس",
@@ -228,7 +291,10 @@
           "id": "pus_or_wound_joint",
           "question": "هل يوجد صديد أو جرح أو قشرة سوداء في القدم؟",
           "yes_boost": [
-            { "disease_id": "staphylococcosis", "boost": 0.30 }
+            {
+              "disease_id": "staphylococcosis",
+              "boost": 0.3
+            }
           ],
           "no_penalty": []
         },
@@ -236,7 +302,10 @@
           "id": "respiratory_with_joint",
           "question": "هل يوجد خنفرة أو عطس أو أعراض تنفسية مع تورم المفصل؟",
           "yes_boost": [
-            { "disease_id": "mycoplasma", "boost": 0.25 }
+            {
+              "disease_id": "mycoplasma",
+              "boost": 0.25
+            }
           ],
           "no_penalty": []
         }
@@ -248,8 +317,14 @@
       "question_text": "هل يوجد انحراف في العرقوب أو وتر خارج مكانه؟",
       "category": "movement",
       "base_weight": 9,
-      "age_days_range": { "min": 7, "max": 28 },
-      "age_weeks_range": { "min": 1, "max": 4 },
+      "age_days_range": {
+        "min": 7,
+        "max": 28
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 4
+      },
       "visible_cues": [
         "انحراف مفصل العرقوب",
         "وتر ظاهر خارج مكانه",
@@ -260,8 +335,14 @@
         {
           "disease_id": "perosis",
           "strength": 10,
-          "age_days_range": { "min": 7, "max": 28 },
-          "age_weeks_range": { "min": 1, "max": 4 },
+          "age_days_range": {
+            "min": 7,
+            "max": 28
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 4
+          },
           "age_note": "يظهر غالبا في الأعمار الصغيرة مع نقص المنجنيز أو خلل التغذية والنمو السريع.",
           "when_to_suspect": [
             "انزلاق وتر واضح",
@@ -283,8 +364,14 @@
         {
           "disease_id": "viral_arthritis_reovirus",
           "strength": 6,
-          "age_days_range": { "min": 14, "max": 70 },
-          "age_weeks_range": { "min": 2, "max": 10 },
+          "age_days_range": {
+            "min": 14,
+            "max": 70
+          },
+          "age_weeks_range": {
+            "min": 2,
+            "max": 10
+          },
           "age_note": "قد يسبب التهاب أوتار وتمزق وتر، ويختلف عن الانزلاق الغذائي.",
           "when_to_suspect": [
             "تورم أوتار حول العرقوب",
@@ -309,7 +396,10 @@
           "id": "early_nutrition_hock_check",
           "question": "هل الحالة في أعمار صغيرة مع انحراف عرقوب دون صديد أو التهاب؟",
           "yes_boost": [
-            { "disease_id": "perosis", "boost": 0.35 }
+            {
+              "disease_id": "perosis",
+              "boost": 0.35
+            }
           ],
           "no_penalty": []
         }
@@ -321,8 +411,14 @@
       "question_text": "هل الأرجل معوجة أو العظام لينة أو الطيور ضعيفة الوقوف؟",
       "category": "movement",
       "base_weight": 9,
-      "age_days_range": { "min": 7, "max": 42 },
-      "age_weeks_range": { "min": 1, "max": 6 },
+      "age_days_range": {
+        "min": 7,
+        "max": 42
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 6
+      },
       "visible_cues": [
         "تقوس أو اعوجاج في الأرجل",
         "ضعف الوقوف",
@@ -333,8 +429,14 @@
         {
           "disease_id": "rickets",
           "strength": 10,
-          "age_days_range": { "min": 7, "max": 35 },
-          "age_weeks_range": { "min": 1, "max": 5 },
+          "age_days_range": {
+            "min": 7,
+            "max": 35
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 5
+          },
           "age_note": "يرتبط بنقص فيتامين د أو خلل الكالسيوم والفوسفور في الأعمار الصغيرة.",
           "when_to_suspect": [
             "عظام لينة",
@@ -356,8 +458,14 @@
         {
           "disease_id": "calcium_deficiency",
           "strength": 8,
-          "age_days_range": { "min": 7, "max": 700 },
-          "age_weeks_range": { "min": 1, "max": 100 },
+          "age_days_range": {
+            "min": 7,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 100
+          },
           "age_note": "قد يظهر في التسمين كضعف عظام، وفي البياض كضعف قشرة وكسور.",
           "when_to_suspect": [
             "ضعف وقوف",
@@ -379,8 +487,14 @@
         {
           "disease_id": "tibial_dyschondroplasia",
           "strength": 8,
-          "age_days_range": { "min": 14, "max": 42 },
-          "age_weeks_range": { "min": 2, "max": 6 },
+          "age_days_range": {
+            "min": 14,
+            "max": 42
+          },
+          "age_weeks_range": {
+            "min": 2,
+            "max": 6
+          },
           "age_note": "مهم في بداري التسمين سريعة النمو.",
           "when_to_suspect": [
             "عرج في طيور سريعة النمو",
@@ -405,7 +519,10 @@
           "id": "growth_plate_cartilage_check",
           "question": "هل يوجد غضروف أبيض غير طبيعي في أعلى عظمة الساق عند الفحص؟",
           "yes_boost": [
-            { "disease_id": "tibial_dyschondroplasia", "boost": 0.35 }
+            {
+              "disease_id": "tibial_dyschondroplasia",
+              "boost": 0.35
+            }
           ],
           "no_penalty": []
         },
@@ -413,7 +530,10 @@
           "id": "egg_shell_or_fractures_check",
           "question": "هل توجد كسور سهلة أو قشرة بيض ضعيفة في الطيور المنتجة؟",
           "yes_boost": [
-            { "disease_id": "calcium_deficiency", "boost": 0.25 }
+            {
+              "disease_id": "calcium_deficiency",
+              "boost": 0.25
+            }
           ],
           "no_penalty": []
         }
@@ -425,8 +545,14 @@
       "question_text": "هل الطيور تجلس كثيرا أو غير قادرة على الوقوف؟",
       "category": "movement",
       "base_weight": 8,
-      "age_days_range": { "min": 1, "max": 700 },
-      "age_weeks_range": { "min": 1, "max": 100 },
+      "age_days_range": {
+        "min": 1,
+        "max": 700
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 100
+      },
       "visible_cues": [
         "جلوس طويل",
         "عدم وصول للعلف والماء",
@@ -437,8 +563,14 @@
         {
           "disease_id": "bacterial_chondronecrosis_osteomyelitis",
           "strength": 8,
-          "age_days_range": { "min": 21, "max": 49 },
-          "age_weeks_range": { "min": 3, "max": 7 },
+          "age_days_range": {
+            "min": 21,
+            "max": 49
+          },
+          "age_weeks_range": {
+            "min": 3,
+            "max": 7
+          },
           "age_note": "مهم في بداري التسمين سريعة النمو بعد عمر 3 أسابيع.",
           "when_to_suspect": [
             "جلوس طويل في طيور سريعة النمو",
@@ -460,8 +592,14 @@
         {
           "disease_id": "marek",
           "strength": 8,
-          "age_days_range": { "min": 28, "max": 700 },
-          "age_weeks_range": { "min": 4, "max": 100 },
+          "age_days_range": {
+            "min": 28,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 4,
+            "max": 100
+          },
           "age_note": "يرتفع في الأعمار الأكبر نسبيا ومع الشلل غير المتناظر.",
           "when_to_suspect": [
             "شلل أو فرد رجل بشكل غير طبيعي",
@@ -483,8 +621,14 @@
         {
           "disease_id": "botulism",
           "strength": 7,
-          "age_days_range": { "min": 1, "max": 700 },
-          "age_weeks_range": { "min": 1, "max": 100 },
+          "age_days_range": {
+            "min": 1,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 100
+          },
           "age_note": "قد يحدث في أي عمر عند وجود سموم من جثث أو مياه أو علف فاسد.",
           "when_to_suspect": [
             "شلل رخو",
@@ -506,8 +650,14 @@
         {
           "disease_id": "vitamin_e_deficiency",
           "strength": 6,
-          "age_days_range": { "min": 7, "max": 42 },
-          "age_weeks_range": { "min": 1, "max": 6 },
+          "age_days_range": {
+            "min": 7,
+            "max": 42
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 6
+          },
           "age_note": "يظهر في الأعمار الصغيرة مع خلل علف أو نقص مضادات أكسدة.",
           "when_to_suspect": [
             "ترنح وسقوط",
@@ -532,7 +682,10 @@
           "id": "flaccid_neck_stand_check",
           "question": "هل الرقبة مرتخية أو الشلل رخو بدون ألم واضح؟",
           "yes_boost": [
-            { "disease_id": "botulism", "boost": 0.30 }
+            {
+              "disease_id": "botulism",
+              "boost": 0.3
+            }
           ],
           "no_penalty": []
         },
@@ -540,7 +693,10 @@
           "id": "femoral_head_check",
           "question": "هل يوجد نخر أو التهاب في رأس عظمة الفخذ عند الفحص؟",
           "yes_boost": [
-            { "disease_id": "bacterial_chondronecrosis_osteomyelitis", "boost": 0.35 }
+            {
+              "disease_id": "bacterial_chondronecrosis_osteomyelitis",
+              "boost": 0.35
+            }
           ],
           "no_penalty": []
         }
@@ -552,8 +708,14 @@
       "question_text": "هل يوجد احمرار أو قروح في وسادة القدم أو العرقوب؟",
       "category": "movement",
       "base_weight": 8,
-      "age_days_range": { "min": 7, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
+      "age_days_range": {
+        "min": 7,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
       "visible_cues": [
         "احمرار أو اسمرار في وسادة القدم",
         "قشور أو قرح أسفل القدم",
@@ -564,8 +726,14 @@
         {
           "disease_id": "footpad_dermatitis_hock_burn",
           "strength": 10,
-          "age_days_range": { "min": 7, "max": 49 },
-          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_days_range": {
+            "min": 7,
+            "max": 49
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 7
+          },
           "age_note": "شائع في بداري التسمين مع الفرشة الرطبة أو سيئة الإدارة.",
           "when_to_suspect": [
             "قروح أو قشور أسفل القدم",
@@ -587,8 +755,14 @@
         {
           "disease_id": "staphylococcosis",
           "strength": 8,
-          "age_days_range": { "min": 14, "max": 700 },
-          "age_weeks_range": { "min": 2, "max": 100 },
+          "age_days_range": {
+            "min": 14,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 2,
+            "max": 100
+          },
           "age_note": "يرتفع عند تحول جروح وسادة القدم إلى عدوى صديدية.",
           "when_to_suspect": [
             "قشرة سوداء أو جرح عميق",
@@ -606,29 +780,6 @@
             "سبب عظمي أو غذائي واضح"
           ],
           "differentiation_note": "إذا أصبحت آفة القدم صديدية أو ممتدة للمفصل، ترتفع الستافيلوكوكس."
-        },
-        {
-          "disease_id": "dermatitis",
-          "strength": 5,
-          "age_days_range": { "min": 1, "max": 700 },
-          "age_weeks_range": { "min": 1, "max": 100 },
-          "age_note": "قد يظهر حول القدم أو الجلد مع الرطوبة والاحتكاك.",
-          "when_to_suspect": [
-            "احمرار أو تهيج جلدي حول القدم",
-            "قشور سطحية",
-            "رطوبة وفرشة سيئة",
-            "غياب صديد عميق"
-          ],
-          "confirming_signs": [
-            "التهاب جلد سطحي",
-            "تحسن مع جفاف الفرشة وتقليل الأمونيا",
-            "عدم وجود خراج أو مفصل ملتهب"
-          ],
-          "weakening_signs": [
-            "تقرح عميق في وسادة القدم",
-            "تورم مفصل صديدي"
-          ],
-          "differentiation_note": "التهاب الجلد أوسع وأسطح، أما تقرح وسادة القدم وحرق العرقوب أكثر تحديدا."
         }
       ],
       "follow_up_questions": [
@@ -636,8 +787,10 @@
           "id": "wet_litter_footpad",
           "question": "هل الفرشة رطبة أو بها أمونيا أو التصاق زرق بالقدم؟",
           "yes_boost": [
-            { "disease_id": "footpad_dermatitis_hock_burn", "boost": 0.30 },
-            { "disease_id": "dermatitis", "boost": 0.15 }
+            {
+              "disease_id": "footpad_dermatitis_hock_burn",
+              "boost": 0.3
+            }
           ],
           "no_penalty": []
         },
@@ -645,7 +798,10 @@
           "id": "pus_footpad",
           "question": "هل يوجد صديد أو خراج أو تورم مؤلم في القدم؟",
           "yes_boost": [
-            { "disease_id": "staphylococcosis", "boost": 0.30 }
+            {
+              "disease_id": "staphylococcosis",
+              "boost": 0.3
+            }
           ],
           "no_penalty": []
         }
@@ -657,8 +813,14 @@
       "question_text": "هل توجد كسور سهلة أو عظام هشة عند التعامل أو الفحص؟",
       "category": "movement",
       "base_weight": 7,
-      "age_days_range": { "min": 7, "max": 700 },
-      "age_weeks_range": { "min": 1, "max": 100 },
+      "age_days_range": {
+        "min": 7,
+        "max": 700
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 100
+      },
       "visible_cues": [
         "كسر مع مجهود بسيط",
         "عظام خفيفة أو هشة",
@@ -669,8 +831,14 @@
         {
           "disease_id": "calcium_deficiency",
           "strength": 9,
-          "age_days_range": { "min": 7, "max": 700 },
-          "age_weeks_range": { "min": 1, "max": 100 },
+          "age_days_range": {
+            "min": 7,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 100
+          },
           "age_note": "في التسمين يظهر كضعف عظام، وفي البياض يظهر مع قشرة ضعيفة أو احتباس بيض أحيانا.",
           "when_to_suspect": [
             "كسور سهلة",
@@ -692,8 +860,14 @@
         {
           "disease_id": "osteoporosis",
           "strength": 8,
-          "age_days_range": { "min": 126, "max": 700 },
-          "age_weeks_range": { "min": 18, "max": 100 },
+          "age_days_range": {
+            "min": 126,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 18,
+            "max": 100
+          },
           "age_note": "أهم في البياض والأمهات أكثر من بداري التسمين.",
           "when_to_suspect": [
             "طيور إنتاج أو أمهات",
@@ -715,8 +889,14 @@
         {
           "disease_id": "rickets",
           "strength": 7,
-          "age_days_range": { "min": 7, "max": 35 },
-          "age_weeks_range": { "min": 1, "max": 5 },
+          "age_days_range": {
+            "min": 7,
+            "max": 35
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 5
+          },
           "age_note": "في الأعمار الصغيرة مع خلل التمعدن.",
           "when_to_suspect": [
             "عظام لينة",
@@ -741,8 +921,14 @@
           "id": "production_flock_bone_check",
           "question": "هل القطيع بياض أو أمهات وفيه كسور متكررة أو قشرة ضعيفة؟",
           "yes_boost": [
-            { "disease_id": "osteoporosis", "boost": 0.25 },
-            { "disease_id": "calcium_deficiency", "boost": 0.25 }
+            {
+              "disease_id": "osteoporosis",
+              "boost": 0.25
+            },
+            {
+              "disease_id": "calcium_deficiency",
+              "boost": 0.25
+            }
           ],
           "no_penalty": []
         }
@@ -754,32 +940,147 @@
       "id": "flock_age",
       "question": "عمر القطيع كام يوم؟",
       "maps_to": [
-        { "answer_range_days": { "min": 7, "max": 28 }, "boost_diseases": ["perosis", "rickets", "calcium_deficiency"] },
-        { "answer_range_days": { "min": 14, "max": 42 }, "boost_diseases": ["tibial_dyschondroplasia", "viral_arthritis_reovirus"] },
-        { "answer_range_days": { "min": 21, "max": 49 }, "boost_diseases": ["bacterial_chondronecrosis_osteomyelitis", "footpad_dermatitis_hock_burn"] },
-        { "answer_range_days": { "min": 126, "max": 700 }, "boost_diseases": ["osteoporosis", "calcium_deficiency", "staphylococcosis"] }
+        {
+          "answer_range_days": {
+            "min": 7,
+            "max": 28
+          },
+          "boost_diseases": [
+            "perosis",
+            "rickets",
+            "calcium_deficiency"
+          ]
+        },
+        {
+          "answer_range_days": {
+            "min": 14,
+            "max": 42
+          },
+          "boost_diseases": [
+            "tibial_dyschondroplasia",
+            "viral_arthritis_reovirus"
+          ]
+        },
+        {
+          "answer_range_days": {
+            "min": 21,
+            "max": 49
+          },
+          "boost_diseases": [
+            "bacterial_chondronecrosis_osteomyelitis",
+            "footpad_dermatitis_hock_burn"
+          ]
+        },
+        {
+          "answer_range_days": {
+            "min": 126,
+            "max": 700
+          },
+          "boost_diseases": [
+            "osteoporosis",
+            "calcium_deficiency",
+            "staphylococcosis"
+          ]
+        }
       ]
     },
     {
       "id": "main_movement_pattern",
       "question": "شكل المشكلة الأساسي إيه؟",
       "answers": [
-        { "id": "swollen_joint", "label": "تورم مفصل", "boost_diseases": ["staphylococcosis", "viral_arthritis_reovirus", "mycoplasma"] },
-        { "id": "slipped_tendon", "label": "انزلاق وتر", "boost_diseases": ["perosis", "viral_arthritis_reovirus"] },
-        { "id": "bowed_legs", "label": "اعوجاج أو ليونة", "boost_diseases": ["rickets", "calcium_deficiency", "tibial_dyschondroplasia"] },
-        { "id": "footpad_wound", "label": "تقرح أسفل القدم", "boost_diseases": ["footpad_dermatitis_hock_burn", "staphylococcosis"] },
-        { "id": "unable_to_stand", "label": "عدم قدرة على الوقوف", "boost_diseases": ["bacterial_chondronecrosis_osteomyelitis", "marek", "botulism"] },
-        { "id": "brittle_bones", "label": "كسور أو هشاشة", "boost_diseases": ["calcium_deficiency", "osteoporosis", "rickets"] }
+        {
+          "id": "swollen_joint",
+          "label": "تورم مفصل",
+          "boost_diseases": [
+            "staphylococcosis",
+            "viral_arthritis_reovirus",
+            "mycoplasma"
+          ]
+        },
+        {
+          "id": "slipped_tendon",
+          "label": "انزلاق وتر",
+          "boost_diseases": [
+            "perosis",
+            "viral_arthritis_reovirus"
+          ]
+        },
+        {
+          "id": "bowed_legs",
+          "label": "اعوجاج أو ليونة",
+          "boost_diseases": [
+            "rickets",
+            "calcium_deficiency",
+            "tibial_dyschondroplasia"
+          ]
+        },
+        {
+          "id": "footpad_wound",
+          "label": "تقرح أسفل القدم",
+          "boost_diseases": [
+            "footpad_dermatitis_hock_burn",
+            "staphylococcosis"
+          ]
+        },
+        {
+          "id": "unable_to_stand",
+          "label": "عدم قدرة على الوقوف",
+          "boost_diseases": [
+            "bacterial_chondronecrosis_osteomyelitis",
+            "marek",
+            "botulism"
+          ]
+        },
+        {
+          "id": "brittle_bones",
+          "label": "كسور أو هشاشة",
+          "boost_diseases": [
+            "calcium_deficiency",
+            "osteoporosis",
+            "rickets"
+          ]
+        }
       ]
     },
     {
       "id": "management_context",
       "question": "هل توجد فرشة رطبة أو أرضية زلقة أو كثافة عالية؟",
       "answers": [
-        { "id": "wet_litter", "label": "فرشة رطبة", "boost_diseases": ["footpad_dermatitis_hock_burn", "staphylococcosis", "dermatitis"] },
-        { "id": "slippery_floor", "label": "أرضية زلقة", "boost_diseases": ["perosis", "viral_arthritis_reovirus", "bacterial_chondronecrosis_osteomyelitis"] },
-        { "id": "fast_growth", "label": "نمو سريع", "boost_diseases": ["tibial_dyschondroplasia", "bacterial_chondronecrosis_osteomyelitis", "ascites"] },
-        { "id": "feed_mineral_issue", "label": "اشتباه علف أو معادن", "boost_diseases": ["rickets", "calcium_deficiency", "perosis"] }
+        {
+          "id": "wet_litter",
+          "label": "فرشة رطبة",
+          "boost_diseases": [
+            "footpad_dermatitis_hock_burn",
+            "staphylococcosis"
+          ]
+        },
+        {
+          "id": "slippery_floor",
+          "label": "أرضية زلقة",
+          "boost_diseases": [
+            "perosis",
+            "viral_arthritis_reovirus",
+            "bacterial_chondronecrosis_osteomyelitis"
+          ]
+        },
+        {
+          "id": "fast_growth",
+          "label": "نمو سريع",
+          "boost_diseases": [
+            "tibial_dyschondroplasia",
+            "bacterial_chondronecrosis_osteomyelitis",
+            "ascites"
+          ]
+        },
+        {
+          "id": "feed_mineral_issue",
+          "label": "اشتباه علف أو معادن",
+          "boost_diseases": [
+            "rickets",
+            "calcium_deficiency",
+            "perosis"
+          ]
+        }
       ]
     }
   ]

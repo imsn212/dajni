@@ -164,7 +164,56 @@
       "notes": "اللقاح وقائي وليس علاجيا، وفائدته أعلى في الأمهات والبياض أو المزارع المتكرر بها المرض"
     }
   ],
-  "images": [],
+  "images": [
+    {
+  "path": "assets/data_diseases/respiratory/images/ort/1.jpg",
+  "label": "التهاب الأكياس الهوائية مع وجود إفرازات متجبنة."
+},
+{
+  "path": "assets/data_diseases/respiratory/images/ort/2.jpg",
+  "label": "التهاب رئوي شديد مع ترسبات والتصاق في غشاء الرئة."
+},
+{
+  "path": "assets/data_diseases/respiratory/images/ort/3.jpg",
+  "label": "التهاب وتصلب شديد في الرئة مع وجود إفرازات."
+},
+{
+  "path": "assets/data_diseases/respiratory/images/ort/4.jpg",
+  "label": "التهاب الأكياس الهوائية مع وجود إفرازات متجبنة."
+},
+{
+  "path": "assets/data_diseases/respiratory/images/ort/5.jpg",
+  "label": "التهاب الأكياس الهوائية مع تجمع إفرازات متجبنة."
+},
+{
+  "path": "assets/data_diseases/respiratory/images/ort/6.jpg",
+  "label": "تورم في الوجه مع تغير لون الجلد وصعوبة في التنفس."
+},
+{
+  "path": "assets/data_diseases/respiratory/images/ort/7.jpg",
+  "label": "التهاب غشاء البطن مع وجود ترسبات وإفرازات."
+},
+{
+  "path": "assets/data_diseases/respiratory/images/ort/8.jpg",
+  "label": "التهاب غشاء البطن مع وجود نزيف وترسبات."
+},
+{
+  "path": "assets/data_diseases/respiratory/images/ort/9.jpg",
+  "label": "التهاب شديد في غشاء البطن والأغشية المحيطة بالأمعاء."
+},
+{
+  "path": "assets/data_diseases/respiratory/images/ort/10.jpg",
+  "label": "التهاب الأكياس الهوائية مع وجود إفرازات متجبنة."
+},
+{
+  "path": "assets/data_diseases/respiratory/images/ort/11.jpg",
+  "label": "تصلب الرئة مع وجود مناطق نزيف متعددة."
+},
+{
+  "path": "assets/data_diseases/respiratory/images/ort/12.jpg",
+  "label": "احتقان شديد ونزيف في الرئتين."
+}
+  ],
   "severity": "متوسط إلى شديد حسب العدوى المشتركة والتهوية",
   "contagious": true,
   "mortality_rate": "غالبا منخفض إلى متوسط بمفرده، وقد يرتفع مع إيكولاي أو ميكوبلازما أو فيروسات تنفسية",

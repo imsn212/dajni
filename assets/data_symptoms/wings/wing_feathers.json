@@ -2,13 +2,7 @@
   "id": "wing_feathers",
   "label": "ريش الجناح",
   "description": "خريطة سريعة للأمراض التي تظهر على ريش الجناح أو الجلد أسفله، مثل تلف الريش والحكة والتهابات الجلد.",
-  "normal_images": [
-    {
-      "id": "wing_feathers_normal",
-      "label": "ريش جناح طبيعي",
-      "path": "assets/images/wings/wing_feathers/normal_wing_feathers.jpg"
-    }
-  ],
+  "normal_images": [],
   "diseases": [
     {
       "id": "feather_parasites_wing_feathers",
@@ -30,29 +24,6 @@
         "severity": "خفيفة إلى متوسطة",
         "contagious": true,
         "incubation_period": "تزداد تدريجيا بعد دخول الطفيليات للعنبر، وقد تنتشر خلال أيام إلى أسابيع."
-      },
-      "images": []
-    },
-    {
-      "id": "dermatitis_wing_feathers",
-      "disease_id": "dermatitis",
-      "part_id": "wing_feathers",
-      "section": "skin_feathers",
-      "label": "التهاب الجلد تحت الريش",
-      "name": "التهاب الجلد تحت الريش",
-      "quick_view": {
-        "short_description": "التهاب الجلد حول ريش الجناح يظهر مع الرطوبة والاحتكاك والجروح أو نقر الطيور لبعضها، وقد يصاحبه فقدان أو اتساخ الريش.",
-        "main_symptoms": [
-          "احمرار الجلد تحت ريش الجناح",
-          "ريش متسخ أو ملتصق بإفرازات",
-          "نقر أو حكة في المنطقة المصابة",
-          "قشور أو جروح سطحية"
-        ],
-        "quick_treatment": "تحسين التهوية وجفاف الفرشة وتقليل الزحام والنقر، مع تطهير موضعي للحالات المحدودة ودعم الزنك والبيوتين، ومضاد حيوي عند وجود صديد أو عدوى ثانوية.",
-        "key_action": "افرق بين طفيليات الريش والتهاب الجلد؛ وجود طفيليات حية أو بيضها يغير خطة المكافحة بالكامل.",
-        "severity": "خفيفة إلى متوسطة",
-        "contagious": false,
-        "incubation_period": "لا توجد فترة حضانة ثابتة؛ يظهر مع استمرار التهيج أو الجروح أو الرطوبة."
       },
       "images": []
     },

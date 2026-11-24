@@ -2,28 +2,7 @@
   "id": "legs",
   "label": "الأرجل والأقدام",
   "description": "الأرجل والأقدام تحتوي على العظام والمفاصل والأظافر ووسائد القدم",
-  "normal_images": [
-    {
-      "id": "leg_bones",
-      "label": "عظام الساق",
-      "path": "assets/images/legs/leg_bones_normal.jpg"
-    },
-    {
-      "id": "foot_pads",
-      "label": "وسائد القدم",
-      "path": "assets/images/legs/foot_pads_normal.jpg"
-    },
-    {
-      "id": "claws",
-      "label": "الأظافر",
-      "path": "assets/images/legs/claws_normal.jpg"
-    },
-    {
-      "id": "leg_joints",
-      "label": "مفاصل الساق",
-      "path": "assets/images/legs/leg_joints_normal.jpg"
-    }
-  ],
+  "normal_images": [],
   "sub_parts": [
     {
       "id": "leg_bones",

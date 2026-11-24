@@ -2,13 +2,7 @@
   "id": "wing_bones",
   "label": "عظام الجناح",
   "description": "خريطة سريعة للأمراض التي قد يظهر أثرها على عظام الجناح مثل ضعف التمعدن أو الهشاشة أو التهاب العظم.",
-  "normal_images": [
-    {
-      "id": "wing_bones_normal",
-      "label": "عظام جناح طبيعية",
-      "path": "assets/images/wings/wing_bones/normal_wing_bones.jpg"
-    }
-  ],
+  "normal_images": [],
   "diseases": [
     {
       "id": "rickets_wing_bones",

@@ -11,11 +11,6 @@
       "file": "fowl_pox.json"
     },
     {
-      "id": "dermatitis",
-      "name": "التهاب الجلد",
-      "file": "dermatitis.json"
-    },
-    {
       "id": "footpad_dermatitis_hock_burn",
       "name": "التهاب وسادة القدم وحروق العرقوب",
       "file": "footpad_dermatitis_hock_burn.json"

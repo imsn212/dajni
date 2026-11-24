@@ -17,21 +17,6 @@
       "id": "trachea",
       "label": "القصبة الهوائية",
       "path": "assets/images/chest/trachea/normal_trachea.jpg"
-    },
-    {
-      "id": "thyroid",
-      "label": "الغدة الدرقية",
-      "path": "assets/images/neck/thyroid/normal_thyroid.jpg"
-    },
-    {
-      "id": "parathyroid",
-      "label": "الغدة جنب الدرقية",
-      "path": "assets/images/neck/parathyroid/normal_parathyroid.jpg"
-    },
-    {
-      "id": "cervical_vertebrae",
-      "label": "الفقرات العنقية",
-      "path": "assets/images/neck/cervical_vertebrae/normal_cervical_vertebrae.jpg"
     }
   ],
   "sub_parts": [

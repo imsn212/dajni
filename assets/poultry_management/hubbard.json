@@ -28,7 +28,13 @@
         }
       ],
       "ideal_body_weight_grams": 42,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "فترة حساسة: تأكد من توفر المياه النظيفة والدافئة، وراقب توزيع الكتاكيت في العنبر."
     },
     {
       "day": 2,
@@ -55,7 +61,13 @@
         }
       ],
       "ideal_body_weight_grams": 54,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "فترة حساسة: تأكد من توفر المياه النظيفة والدافئة، وراقب توزيع الكتاكيت في العنبر."
     },
     {
       "day": 3,
@@ -82,7 +94,13 @@
         }
       ],
       "ideal_body_weight_grams": 66,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "فترة حساسة: تأكد من توفر المياه النظيفة والدافئة، وراقب توزيع الكتاكيت في العنبر."
     },
     {
       "day": 4,
@@ -109,7 +127,13 @@
         }
       ],
       "ideal_body_weight_grams": 79,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "بداية مرحلة التحصين: راقب رد فعل الطيور بعد التطعيم، وتأكد من جودة العلف البادي."
     },
     {
       "day": 5,
@@ -136,7 +160,13 @@
         }
       ],
       "ideal_body_weight_grams": 93,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "بداية مرحلة التحصين: راقب رد فعل الطيور بعد التطعيم، وتأكد من جودة العلف البادي."
     },
     {
       "day": 6,
@@ -157,7 +187,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 108,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "بداية مرحلة التحصين: راقب رد فعل الطيور بعد التطعيم، وتأكد من جودة العلف البادي."
     },
     {
       "day": 7,
@@ -178,7 +214,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 125,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "بداية مرحلة التحصين: راقب رد فعل الطيور بعد التطعيم، وتأكد من جودة العلف البادي."
     },
     {
       "day": 8,
@@ -205,7 +247,13 @@
         }
       ],
       "ideal_body_weight_grams": 144,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "مرحلة خطر الكوكسيديا: راقب البراز والنشاط، وتأكد من نظافة الماء والعلف."
     },
     {
       "day": 9,
@@ -232,7 +280,13 @@
         }
       ],
       "ideal_body_weight_grams": 165,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "مرحلة خطر الكوكسيديا: راقب البراز والنشاط، وتأكد من نظافة الماء والعلف."
     },
     {
       "day": 10,
@@ -259,7 +313,13 @@
         }
       ],
       "ideal_body_weight_grams": 188,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "مرحلة خطر الكوكسيديا: راقب البراز والنشاط، وتأكد من نظافة الماء والعلف."
     },
     {
       "day": 11,
@@ -280,7 +340,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 213,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "مرحلة خطر الكوكسيديا: راقب البراز والنشاط، وتأكد من نظافة الماء والعلف."
     },
     {
       "day": 12,
@@ -301,7 +367,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 238,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "مرحلة خطر الكوكسيديا: راقب البراز والنشاط، وتأكد من نظافة الماء والعلف."
     },
     {
       "day": 13,
@@ -322,7 +394,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 265,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "مرحلة خطر الكوكسيديا: راقب البراز والنشاط، وتأكد من نظافة الماء والعلف."
     },
     {
       "day": 14,
@@ -349,7 +427,13 @@
         }
       ],
       "ideal_body_weight_grams": 295,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "مرحلة خطر الكوكسيديا: راقب البراز والنشاط، وتأكد من نظافة الماء والعلف."
     },
     {
       "day": 15,
@@ -376,7 +460,13 @@
         }
       ],
       "ideal_body_weight_grams": 326,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التغيير لعلف النامي: راقب استهلاك العلف ووزن الطيور أسبوعياً."
     },
     {
       "day": 16,
@@ -403,7 +493,13 @@
         }
       ],
       "ideal_body_weight_grams": 360,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التغيير لعلف النامي: راقب استهلاك العلف ووزن الطيور أسبوعياً."
     },
     {
       "day": 17,
@@ -424,7 +520,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 396,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التغيير لعلف النامي: راقب استهلاك العلف ووزن الطيور أسبوعياً."
     },
     {
       "day": 18,
@@ -445,7 +547,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 434,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التغيير لعلف النامي: راقب استهلاك العلف ووزن الطيور أسبوعياً."
     },
     {
       "day": 19,
@@ -466,7 +574,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 474,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التغيير لعلف النامي: راقب استهلاك العلف ووزن الطيور أسبوعياً."
     },
     {
       "day": 20,
@@ -487,7 +601,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 516,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التغيير لعلف النامي: راقب استهلاك العلف ووزن الطيور أسبوعياً."
     },
     {
       "day": 21,
@@ -508,7 +628,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 560,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التغيير لعلف النامي: راقب استهلاك العلف ووزن الطيور أسبوعياً."
     },
     {
       "day": 22,
@@ -535,7 +661,13 @@
         }
       ],
       "ideal_body_weight_grams": 606,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "نمو سريع: زيادة مساحة التهوية، وراقب درجة الحرارة باستمرار."
     },
     {
       "day": 23,
@@ -562,7 +694,13 @@
         }
       ],
       "ideal_body_weight_grams": 654,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "نمو سريع: زيادة مساحة التهوية، وراقب درجة الحرارة باستمرار."
     },
     {
       "day": 24,
@@ -583,7 +721,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 704,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "نمو سريع: زيادة مساحة التهوية، وراقب درجة الحرارة باستمرار."
     },
     {
       "day": 25,
@@ -610,7 +754,13 @@
         }
       ],
       "ideal_body_weight_grams": 756,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "نمو سريع: زيادة مساحة التهوية، وراقب درجة الحرارة باستمرار."
     },
     {
       "day": 26,
@@ -637,7 +787,13 @@
         }
       ],
       "ideal_body_weight_grams": 810,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "نمو سريع: زيادة مساحة التهوية، وراقب درجة الحرارة باستمرار."
     },
     {
       "day": 27,
@@ -664,7 +820,13 @@
         }
       ],
       "ideal_body_weight_grams": 868,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "نمو سريع: زيادة مساحة التهوية، وراقب درجة الحرارة باستمرار."
     },
     {
       "day": 28,
@@ -685,7 +847,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 928,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "نمو سريع: زيادة مساحة التهوية، وراقب درجة الحرارة باستمرار."
     },
     {
       "day": 29,
@@ -706,7 +874,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 990,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "نمو سريع: زيادة مساحة التهوية، وراقب درجة الحرارة باستمرار."
     },
     {
       "day": 30,
@@ -727,7 +901,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 1054,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "نمو سريع: زيادة مساحة التهوية، وراقب درجة الحرارة باستمرار."
     },
     {
       "day": 31,
@@ -748,7 +928,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 1120,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التجهيز للتسويق: قلل الإضاءة تدريجياً، وراقب الوزن النهائي."
     },
     {
       "day": 32,
@@ -769,7 +955,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 1188,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التجهيز للتسويق: قلل الإضاءة تدريجياً، وراقب الوزن النهائي."
     },
     {
       "day": 33,
@@ -790,7 +982,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 1258,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التجهيز للتسويق: قلل الإضاءة تدريجياً، وراقب الوزن النهائي."
     },
     {
       "day": 34,
@@ -811,7 +1009,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 1330,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التجهيز للتسويق: قلل الإضاءة تدريجياً، وراقب الوزن النهائي."
     },
     {
       "day": 35,
@@ -838,7 +1042,13 @@
         }
       ],
       "ideal_body_weight_grams": 1404,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التجهيز للتسويق: قلل الإضاءة تدريجياً، وراقب الوزن النهائي."
     },
     {
       "day": 36,
@@ -859,7 +1069,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 1480,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التجهيز للتسويق: قلل الإضاءة تدريجياً، وراقب الوزن النهائي."
     },
     {
       "day": 37,
@@ -880,7 +1096,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 1558,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التجهيز للتسويق: قلل الإضاءة تدريجياً، وراقب الوزن النهائي."
     },
     {
       "day": 38,
@@ -901,7 +1123,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 1638,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التجهيز للتسويق: قلل الإضاءة تدريجياً، وراقب الوزن النهائي."
     },
     {
       "day": 39,
@@ -922,7 +1150,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 1720,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التجهيز للتسويق: قلل الإضاءة تدريجياً، وراقب الوزن النهائي."
     },
     {
       "day": 40,
@@ -949,7 +1183,13 @@
         }
       ],
       "ideal_body_weight_grams": 1804,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التجهيز للتسويق: قلل الإضاءة تدريجياً، وراقب الوزن النهائي."
     },
     {
       "day": 41,
@@ -970,7 +1210,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 1890,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التجهيز للتسويق: قلل الإضاءة تدريجياً، وراقب الوزن النهائي."
     },
     {
       "day": 42,
@@ -991,7 +1237,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 1978,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "التجهيز للتسويق: قلل الإضاءة تدريجياً، وراقب الوزن النهائي."
     },
     {
       "day": 43,
@@ -1012,7 +1264,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 2068,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "الأسبوع الأخير: تجنب أي إجهاد، وراقب جودة الهواء في العنبر."
     },
     {
       "day": 44,
@@ -1033,7 +1291,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 2160,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "الأسبوع الأخير: تجنب أي إجهاد، وراقب جودة الهواء في العنبر."
     },
     {
       "day": 45,
@@ -1054,7 +1318,13 @@
       "expected_diseases": "",
       "recommended_medications": [],
       "ideal_body_weight_grams": 2254,
-      "notes": ""
+      "notes": "",
+      "feed_tolerance_percentage": 10,
+      "water_tolerance_percentage": 15,
+      "weight_tolerance_percentage": 10,
+      "temperature_tolerance_celsius": 1.5,
+      "humidity_tolerance_percentage": 10,
+      "critical_warnings": "الأسبوع الأخير: تجنب أي إجهاد، وراقب جودة الهواء في العنبر."
     }
   ]
 }

@@ -2,13 +2,7 @@
   "id": "wing_joints",
   "label": "مفاصل الجناح",
   "description": "خريطة سريعة للأمراض التي قد تظهر علاماتها على مفاصل الجناح مثل الكتف والكوع والرسغ، خصوصا عند وجود تورم أو ألم أو ضعف استخدام الجناح.",
-  "normal_images": [
-    {
-      "id": "wing_joints_normal",
-      "label": "مفاصل جناح طبيعية",
-      "path": "assets/images/wings/wing_joints/normal_wing_joints.jpg"
-    }
-  ],
+  "normal_images": [],
   "diseases": [
     {
       "id": "staphylococcosis_wing_joints",

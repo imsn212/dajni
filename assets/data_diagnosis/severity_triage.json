@@ -6,32 +6,50 @@
   "target_flock": {
     "type": "broiler",
     "name": "دواجن التسمين",
-    "age_days_range": { "min": 1, "max": 49 },
-    "age_weeks_range": { "min": 1, "max": 7 }
+    "age_days_range": {
+      "min": 1,
+      "max": 49
+    },
+    "age_weeks_range": {
+      "min": 1,
+      "max": 7
+    }
   },
   "severity_levels": [
     {
       "id": "low",
       "name": "منخفضة",
-      "score_range": { "min": 0, "max": 29 },
+      "score_range": {
+        "min": 0,
+        "max": 29
+      },
       "meaning": "أعراض محدودة أو بطيئة، بدون نفوق واضح أو علامات جهازية قوية."
     },
     {
       "id": "medium",
       "name": "متوسطة",
-      "score_range": { "min": 30, "max": 59 },
+      "score_range": {
+        "min": 30,
+        "max": 59
+      },
       "meaning": "أعراض مؤثرة على الأداء أو الانتشار، وتحتاج متابعة دقيقة وتأكيد بالأسئلة المكملة."
     },
     {
       "id": "high",
       "name": "عالية",
-      "score_range": { "min": 60, "max": 79 },
+      "score_range": {
+        "min": 60,
+        "max": 79
+      },
       "meaning": "حالة مرجحة التأثير على نسبة النفوق أو النمو أو انتقال العدوى داخل القطيع."
     },
     {
       "id": "critical",
       "name": "حرجة",
-      "score_range": { "min": 80, "max": 100 },
+      "score_range": {
+        "min": 80,
+        "max": 100
+      },
       "meaning": "نفوق سريع أو علامات وبائية أو تسمم أو مرض شديد الانتشار، ويجب إعطاؤها أولوية قصوى داخل التشخيص."
     }
   ],
@@ -39,12 +57,25 @@
     {
       "id": "sudden_high_mortality",
       "title": "نفوق مفاجئ مرتفع",
-      "age_days_range": { "min": 1, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
       "trigger": "نفوق مفاجئ أو زيادة واضحة في النافق خلال ساعات أو يوم واحد.",
       "severity_boost": 35,
       "minimum_level": "high",
-      "probable_diseases": ["avian_influenza", "newcastle", "heat_stress", "pasteurella", "necrotic_enteritis", "sodium_toxicosis"],
+      "probable_diseases": [
+        "avian_influenza",
+        "newcastle",
+        "heat_stress",
+        "pasteurella",
+        "necrotic_enteritis",
+        "sodium_toxicosis"
+      ],
       "follow_up_questions": [
         "هل توجد زرقة أو تلون بنفسجي في العرف أو الوجه؟",
         "هل توجد حرارة عالية أو لهاث وفرد أجنحة؟",
@@ -55,12 +86,23 @@
     {
       "id": "cyanosis_or_general_hemorrhage",
       "title": "زرقة أو نزف عام",
-      "age_days_range": { "min": 1, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
       "trigger": "زرقة بالعرف أو الوجه أو نزيفات متعددة في الجلد أو العضلات أو الأعضاء.",
       "severity_boost": 40,
       "minimum_level": "critical",
-      "probable_diseases": ["avian_influenza", "newcastle", "gumboro", "mycotoxicosis"],
+      "probable_diseases": [
+        "avian_influenza",
+        "newcastle",
+        "gumboro",
+        "mycotoxicosis"
+      ],
       "follow_up_questions": [
         "هل النفوق شديد ومفاجئ؟",
         "هل يوجد تورم في الرأس أو الوجه؟",
@@ -71,12 +113,23 @@
     {
       "id": "nervous_with_respiratory",
       "title": "أعراض عصبية مع تنفسية",
-      "age_days_range": { "min": 1, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
       "trigger": "التواء رقبة أو شلل أو رعشة مع عطس أو خنفرة أو صعوبة تنفس.",
       "severity_boost": 35,
       "minimum_level": "high",
-      "probable_diseases": ["newcastle", "avian_influenza", "sodium_toxicosis", "vitamin_e_deficiency"],
+      "probable_diseases": [
+        "newcastle",
+        "avian_influenza",
+        "sodium_toxicosis",
+        "vitamin_e_deficiency"
+      ],
       "follow_up_questions": [
         "هل يوجد إسهال أخضر؟",
         "هل توجد نقاط نزفية في المعدة الغدية؟",
@@ -87,12 +140,23 @@
     {
       "id": "bloody_diarrhea_or_intestinal_bleeding",
       "title": "إسهال دموي أو نزف معوي",
-      "age_days_range": { "min": 7, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
+      "age_days_range": {
+        "min": 7,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
       "trigger": "دم في الزرق أو نزف واضح في الأمعاء أو الأعورين عند الفحص.",
       "severity_boost": 30,
       "minimum_level": "high",
-      "probable_diseases": ["coccidiosis", "necrotic_enteritis", "newcastle", "gumboro"],
+      "probable_diseases": [
+        "coccidiosis",
+        "necrotic_enteritis",
+        "newcastle",
+        "gumboro"
+      ],
       "follow_up_questions": [
         "هل الدم داخل الأعورين أو منتشر في الأمعاء؟",
         "هل بطانة الأمعاء عليها طبقة خشنة أو بنية؟",
@@ -103,12 +167,24 @@
     {
       "id": "severe_gasping_or_bloody_trachea",
       "title": "صعوبة تنفس شديدة أو دم في القصبة",
-      "age_days_range": { "min": 7, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
+      "age_days_range": {
+        "min": 7,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
       "trigger": "مد الرقبة للتنفس أو فتح الفم بشدة أو وجود دم أو سدادات في القصبة.",
       "severity_boost": 30,
       "minimum_level": "high",
-      "probable_diseases": ["ilt", "newcastle", "infectious_bronchitis", "heat_stress", "aspergillosis"],
+      "probable_diseases": [
+        "ilt",
+        "newcastle",
+        "infectious_bronchitis",
+        "heat_stress",
+        "aspergillosis"
+      ],
       "follow_up_questions": [
         "هل توجد كحة عنيفة أو إفرازات مدممة؟",
         "هل الأعراض بدأت مع حرارة عالية في العنبر؟",
@@ -119,12 +195,25 @@
     {
       "id": "first_week_mortality",
       "title": "نفوق أو ضعف في الأسبوع الأول",
-      "age_days_range": { "min": 1, "max": 10 },
-      "age_weeks_range": { "min": 1, "max": 2 },
+      "age_days_range": {
+        "min": 1,
+        "max": 10
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 2
+      },
       "trigger": "نفوق مبكر أو كتاكيت ضعيفة أو تجمع وخمول في أول أيام الاستقبال.",
       "severity_boost": 25,
       "minimum_level": "medium",
-      "probable_diseases": ["omphalitis_yolk_sac", "salmonella", "aspergillosis", "e_coli", "heat_stress", "sodium_toxicosis"],
+      "probable_diseases": [
+        "omphalitis_yolk_sac",
+        "salmonella",
+        "aspergillosis",
+        "e_coli",
+        "heat_stress",
+        "sodium_toxicosis"
+      ],
       "follow_up_questions": [
         "هل السرة مفتوحة أو ملتهبة؟",
         "هل كيس المح غير ممتص أو رائحته غير طبيعية؟",
@@ -135,12 +224,23 @@
     {
       "id": "wet_litter_with_kidney_or_thirst",
       "title": "فرشة مبتلة مع عطش أو مشكلة كلوية",
-      "age_days_range": { "min": 1, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
       "trigger": "فرشة مبتلة أو زيادة شرب أو يورات بيضاء أو كلى متضخمة.",
       "severity_boost": 20,
       "minimum_level": "medium",
-      "probable_diseases": ["infectious_bronchitis", "sodium_toxicosis", "gumboro", "heat_stress"],
+      "probable_diseases": [
+        "infectious_bronchitis",
+        "sodium_toxicosis",
+        "gumboro",
+        "heat_stress"
+      ],
       "follow_up_questions": [
         "هل توجد أعراض تنفسية سريعة الانتشار؟",
         "هل توجد ملوحة مياه أو إضافة أملاح زائدة؟",
@@ -151,12 +251,25 @@
     {
       "id": "severe_lameness_or_joint_swelling",
       "title": "عرج شديد أو تورم مفاصل",
-      "age_days_range": { "min": 7, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
+      "age_days_range": {
+        "min": 7,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
       "trigger": "نسبة ملحوظة من الطيور لا تتحرك جيدا أو يوجد تورم مفاصل أو صديد أو قرح قدم.",
       "severity_boost": 20,
       "minimum_level": "medium",
-      "probable_diseases": ["staphylococcosis", "viral_arthritis_reovirus", "rickets", "perosis", "footpad_dermatitis_hock_burn", "bacterial_chondronecrosis_osteomyelitis"],
+      "probable_diseases": [
+        "staphylococcosis",
+        "viral_arthritis_reovirus",
+        "rickets",
+        "perosis",
+        "footpad_dermatitis_hock_burn",
+        "bacterial_chondronecrosis_osteomyelitis"
+      ],
       "follow_up_questions": [
         "هل يوجد صديد أو خراج أو جرح واضح؟",
         "هل التورم حول العرقوب أو الوتر؟",
@@ -167,12 +280,22 @@
     {
       "id": "dark_skin_bad_smell",
       "title": "جلد داكن أو رائحة كريهة",
-      "age_days_range": { "min": 7, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
+      "age_days_range": {
+        "min": 7,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
       "trigger": "جلد أزرق أو داكن تحت الريش مع رائحة كريهة أو سوائل تحت الجلد.",
       "severity_boost": 30,
       "minimum_level": "high",
-      "probable_diseases": ["gangrenous_dermatitis", "staphylococcosis", "dermatitis", "fowl_pox"],
+      "probable_diseases": [
+        "gangrenous_dermatitis",
+        "staphylococcosis",
+        "fowl_pox"
+      ],
       "follow_up_questions": [
         "هل توجد سوائل أو نزف تحت الجلد؟",
         "هل سبق جروح أو نقر أو كبت مناعي؟",
@@ -183,12 +306,23 @@
     {
       "id": "suspected_feed_or_water_toxicity",
       "title": "اشتباه تسمم علف أو مياه",
-      "age_days_range": { "min": 1, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
       "trigger": "بداية مفاجئة بعد تغيير علف أو مياه أو إضافة أملاح أو وجود عفن أو رائحة غير طبيعية.",
       "severity_boost": 30,
       "minimum_level": "high",
-      "probable_diseases": ["mycotoxicosis", "sodium_toxicosis", "botulism", "heat_stress"],
+      "probable_diseases": [
+        "mycotoxicosis",
+        "sodium_toxicosis",
+        "botulism",
+        "heat_stress"
+      ],
       "follow_up_questions": [
         "هل يوجد علف متعفن أو متكتل أو رائحته غير طبيعية؟",
         "هل تم إضافة أملاح أو أدوية في المياه قبل الحالة؟",
@@ -202,32 +336,67 @@
       "id": "many_birds_same_time",
       "condition": "أعراض متشابهة ظهرت في عدد كبير من الطيور في وقت قصير.",
       "score_change": 15,
-      "applies_to": ["avian_influenza", "newcastle", "infectious_bronchitis", "heat_stress", "sodium_toxicosis"]
+      "applies_to": [
+        "avian_influenza",
+        "newcastle",
+        "infectious_bronchitis",
+        "heat_stress",
+        "sodium_toxicosis"
+      ]
     },
     {
       "id": "slow_chronic_spread",
       "condition": "الأعراض بطيئة أو مزمنة والنفوق منخفض.",
       "score_change": -10,
-      "applies_to": ["avian_influenza", "newcastle", "heat_stress"],
-      "boosts_instead": ["mycoplasma", "rickets", "footpad_dermatitis_hock_burn"]
+      "applies_to": [
+        "avian_influenza",
+        "newcastle",
+        "heat_stress"
+      ],
+      "boosts_instead": [
+        "mycoplasma",
+        "rickets",
+        "footpad_dermatitis_hock_burn"
+      ]
     },
     {
       "id": "clear_postmortem_match",
       "condition": "الفحص التشريحي أظهر علامة أساسية مطابقة للمرض.",
       "score_change": 20,
-      "applies_to": ["coccidiosis", "necrotic_enteritis", "gumboro", "ilt", "e_coli", "aspergillosis", "omphalitis_yolk_sac"]
+      "applies_to": [
+        "coccidiosis",
+        "necrotic_enteritis",
+        "gumboro",
+        "ilt",
+        "e_coli",
+        "aspergillosis",
+        "omphalitis_yolk_sac"
+      ]
     },
     {
       "id": "management_trigger_present",
       "condition": "يوجد سبب إداري واضح مثل حرارة شديدة أو فرشة رطبة أو ملوحة أو علف مشكوك فيه.",
       "score_change": 15,
-      "applies_to": ["heat_stress", "footpad_dermatitis_hock_burn", "sodium_toxicosis", "mycotoxicosis", "botulism"]
+      "applies_to": [
+        "heat_stress",
+        "footpad_dermatitis_hock_burn",
+        "sodium_toxicosis",
+        "mycotoxicosis",
+        "botulism"
+      ]
     },
     {
       "id": "age_strongly_mismatch",
       "condition": "العمر لا يناسب المرض المرجح إلا في حالات نادرة.",
       "score_change": -20,
-      "applies_to": ["gumboro", "omphalitis_yolk_sac", "salmonella", "perosis", "aspergillosis", "chicken_anemia"]
+      "applies_to": [
+        "gumboro",
+        "omphalitis_yolk_sac",
+        "salmonella",
+        "perosis",
+        "aspergillosis",
+        "chicken_anemia"
+      ]
     }
   ],
   "display_rules": {

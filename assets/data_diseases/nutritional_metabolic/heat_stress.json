@@ -138,6 +138,22 @@
     {
       "path": "assets/data_diseases/nutritional_metabolic/images/heat_stress/1.jpg",
       "label": "عرض ظاهري: تجمع وخمول الكتاكيت مع علامات الإجهاد الحراري"
+    },
+    {
+      "path": "assets/data_diseases/nutritional_metabolic/images/heat_stress/2.jpg",
+      "label": "رسم توضيحي يوضح تجمع الطيور على جانبي العنبر، بما قد يشير إلى تجنب منطقة غير مناسبة داخل العنبر."
+    },
+    {
+      "path": "assets/data_diseases/nutritional_metabolic/images/heat_stress/3.jpg",
+      "label": "دجاجة تفتح منقارها أثناء الشرب، مع ظهور اللهاث واحمرار العُرف والدلايات."
+    },
+    {
+      "path": "assets/data_diseases/nutritional_metabolic/images/heat_stress/4.jpg",
+      "label": "رقود عدة دجاجات على الأرض مع الخمول، وهي علامات قد تظهر أثناء الإجهاد الحراري."
+    },
+    {
+      "path": "assets/data_diseases/nutritional_metabolic/images/heat_stress/5.jpg",
+      "label": "دجاجة تفتح منقارها وتلهث، وهي علامة شائعة لمحاولة التخلص من الحرارة الزائدة."
     }
   ],
   "severity": "شديد جداً",

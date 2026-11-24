@@ -2,13 +2,7 @@
   "id": "leg_bones",
   "label": "عظام الساق",
   "description": "خريطة سريعة للأمراض التي تظهر علاماتها على عظام الساق في الدواجن، خصوصا عظام الفخذ والساق ومناطق النمو في بداري التسمين.",
-  "normal_images": [
-    {
-      "id": "leg_bones_normal",
-      "label": "عظام ساق طبيعية",
-      "path": "assets/images/legs/leg_bones/normal_leg_bones.jpg"
-    }
-  ],
+  "normal_images": [],
   "diseases": [
     {
       "id": "rickets_leg_bones",

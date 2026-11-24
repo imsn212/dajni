@@ -2,13 +2,7 @@
   "id": "flight_muscles",
   "label": "عضلات الطيران",
   "description": "خريطة سريعة للأمراض التي قد يظهر أثرها على عضلات الطيران أو عضلات الصدر والجناح، مثل الضعف العضلي أو الشحوب أو النزيف.",
-  "normal_images": [
-    {
-      "id": "flight_muscles_normal",
-      "label": "عضلات طيران طبيعية",
-      "path": "assets/images/wings/flight_muscles/normal_flight_muscles.jpg"
-    }
-  ],
+  "normal_images": [],
   "diseases": [
     {
       "id": "vitamin_e_deficiency_flight_muscles",

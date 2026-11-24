@@ -6,8 +6,14 @@
   "target_flock": {
     "type": "broiler",
     "name": "دواجن التسمين",
-    "age_days_range": { "min": 1, "max": 49 },
-    "age_weeks_range": { "min": 1, "max": 7 }
+    "age_days_range": {
+      "min": 1,
+      "max": 49
+    },
+    "age_weeks_range": {
+      "min": 1,
+      "max": 7
+    }
   },
   "usage_notes": [
     "استخدم هذه القواعد بعد ظهور أكثر من مرض محتمل من ملفات الأعراض والأسئلة الأولية.",
@@ -18,57 +24,99 @@
     {
       "id": "respiratory_common_broilers",
       "title": "أعراض تنفسية عامة في التسمين",
-      "age_days_range": { "min": 1, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
-      "diseases": ["infectious_bronchitis", "mycoplasma", "coryza", "ilt", "newcastle", "avian_influenza", "e_coli", "aspergillosis"],
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "diseases": [
+        "infectious_bronchitis",
+        "mycoplasma",
+        "coryza",
+        "ilt",
+        "newcastle",
+        "avian_influenza",
+        "e_coli",
+        "aspergillosis"
+      ],
       "main_confusion": "العطس والخنفرة ومد الرقبة وصعوبة التنفس قد تظهر في أكثر من مرض، لذلك يجب التفريق بسرعة الانتشار وشكل الإفرازات والآفات التشريحية.",
       "differentiators": [
         {
           "if_present": "انتشار سريع جدا في القطيع مع عطس وخنفرة، ومعه احتمال كلى متضخمة أو يورات بيضاء",
           "prefer": "infectious_bronchitis",
-          "against": ["mycoplasma", "coryza"],
+          "against": [
+            "mycoplasma",
+            "coryza"
+          ],
           "weight": 0.25
         },
         {
           "if_present": "خنفرة مزمنة أو بطيئة الانتشار مع رغوة في العين أو أكياس هوائية معتمة",
           "prefer": "mycoplasma",
-          "against": ["infectious_bronchitis", "newcastle"],
+          "against": [
+            "infectious_bronchitis",
+            "newcastle"
+          ],
           "weight": 0.25
         },
         {
           "if_present": "تورم شديد تحت العين أو في الوجه مع إفرازات أنفية كريهة الرائحة",
           "prefer": "coryza",
-          "against": ["mycoplasma", "infectious_bronchitis"],
-          "weight": 0.30
+          "against": [
+            "mycoplasma",
+            "infectious_bronchitis"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "كحة عنيفة مع دم أو سدادات داخل القصبة",
           "prefer": "ilt",
-          "against": ["infectious_bronchitis", "mycoplasma", "heat_stress"],
+          "against": [
+            "infectious_bronchitis",
+            "mycoplasma",
+            "heat_stress"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "تنفس صعب مع أعراض عصبية أو إسهال أخضر أو نزف بالمعدة الغدية",
           "prefer": "newcastle",
-          "against": ["infectious_bronchitis", "mycoplasma"],
-          "weight": 0.30
+          "against": [
+            "infectious_bronchitis",
+            "mycoplasma"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "نفوق مفاجئ مرتفع مع زرقة أو نزف عام أو تورم رأس شديد",
           "prefer": "avian_influenza",
-          "against": ["newcastle", "heat_stress", "coryza"],
+          "against": [
+            "newcastle",
+            "heat_stress",
+            "coryza"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "ترسبات بيضاء أو ليفية حول القلب أو الكبد مع أكياس هوائية معتمة",
           "prefer": "e_coli",
-          "against": ["mycoplasma", "infectious_bronchitis"],
-          "weight": 0.30
+          "against": [
+            "mycoplasma",
+            "infectious_bronchitis"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "كتاكيت صغيرة بها صعوبة تنفس بدون رشح واضح، ومعها حبيبات فطرية في الرئة أو الأكياس الهوائية",
           "prefer": "aspergillosis",
-          "against": ["infectious_bronchitis", "mycoplasma", "e_coli"],
+          "against": [
+            "infectious_bronchitis",
+            "mycoplasma",
+            "e_coli"
+          ],
           "weight": 0.35
         }
       ]
@@ -76,119 +124,201 @@
     {
       "id": "bloody_or_red_diarrhea",
       "title": "إسهال دموي أو أحمر",
-      "age_days_range": { "min": 7, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
-      "diseases": ["coccidiosis", "necrotic_enteritis", "newcastle", "gumboro", "mycotoxicosis"],
+      "age_days_range": {
+        "min": 7,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "diseases": [
+        "coccidiosis",
+        "necrotic_enteritis",
+        "newcastle",
+        "gumboro",
+        "mycotoxicosis"
+      ],
       "main_confusion": "اللون الأحمر أو النزف قد يكون من الأمعاء أو من نزف عام، لذلك يجب ربطه بمكان الآفة والعمر وشكل النفوق.",
       "differentiators": [
         {
           "if_present": "دم واضح في الزرق أو الأعورين أو الأمعاء مع فرشة رطبة وعمر غالبا من الأسبوع الثاني للسادس",
           "prefer": "coccidiosis",
-          "against": ["necrotic_enteritis", "gumboro"],
+          "against": [
+            "necrotic_enteritis",
+            "gumboro"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "نفوق مفاجئ مع بطانة أمعاء خشنة أو طبقة بنية أو صفراء ورائحة كريهة",
           "prefer": "necrotic_enteritis",
-          "against": ["coccidiosis", "salmonella"],
+          "against": [
+            "coccidiosis",
+            "salmonella"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "نزف في المعدة الغدية أو الأعورين مع أعراض عصبية أو إسهال أخضر",
           "prefer": "newcastle",
-          "against": ["coccidiosis", "necrotic_enteritis"],
-          "weight": 0.30
+          "against": [
+            "coccidiosis",
+            "necrotic_enteritis"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "نزف عضلي أو غدة فابريشيوس متضخمة أو نزفية في عمر 3 إلى 6 أسابيع",
           "prefer": "gumboro",
-          "against": ["coccidiosis", "mycotoxicosis"],
-          "weight": 0.30
+          "against": [
+            "coccidiosis",
+            "mycotoxicosis"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "نزف متفرق أو ضعف عام مع تاريخ علف مشكوك فيه أو سموم فطرية",
           "prefer": "mycotoxicosis",
-          "against": ["coccidiosis", "gumboro"],
-          "weight": 0.20
+          "against": [
+            "coccidiosis",
+            "gumboro"
+          ],
+          "weight": 0.2
         }
       ]
     },
     {
       "id": "watery_or_white_diarrhea",
       "title": "إسهال مائي أو أبيض",
-      "age_days_range": { "min": 1, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
-      "diseases": ["gumboro", "infectious_bronchitis", "salmonella", "omphalitis_yolk_sac", "heat_stress", "sodium_toxicosis"],
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "diseases": [
+        "gumboro",
+        "infectious_bronchitis",
+        "salmonella",
+        "omphalitis_yolk_sac",
+        "heat_stress",
+        "sodium_toxicosis"
+      ],
       "main_confusion": "الإسهال المائي أو الأبيض قد يكون عدوى معوية أو كلوية أو مشكلة إدارة ومياه وحرارة.",
       "differentiators": [
         {
           "if_present": "إسهال مائي مع انتفاش ريش وخمول وغدة فابريشيوس متضخمة في عمر 3 إلى 6 أسابيع",
           "prefer": "gumboro",
-          "against": ["heat_stress", "infectious_bronchitis"],
+          "against": [
+            "heat_stress",
+            "infectious_bronchitis"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "فرشة مبتلة وعطش زائد مع كلى متضخمة أو يورات بيضاء ومع أعراض تنفسية",
           "prefer": "infectious_bronchitis",
-          "against": ["gumboro", "sodium_toxicosis"],
-          "weight": 0.30
+          "against": [
+            "gumboro",
+            "sodium_toxicosis"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "إسهال أبيض أو التصاق زرق حول المجمع في أول 3 أسابيع",
           "prefer": "salmonella",
-          "against": ["infectious_bronchitis", "coccidiosis"],
+          "against": [
+            "infectious_bronchitis",
+            "coccidiosis"
+          ],
           "weight": 0.25
         },
         {
           "if_present": "السرة مفتوحة أو ملتهبة أو كيس المح غير ممتص في أول 10 أيام",
           "prefer": "omphalitis_yolk_sac",
-          "against": ["salmonella", "heat_stress"],
+          "against": [
+            "salmonella",
+            "heat_stress"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "لهاث وفرد أجنحة وحرارة عنبر مرتفعة مع تحسن عند التبريد",
           "prefer": "heat_stress",
-          "against": ["gumboro", "infectious_bronchitis"],
-          "weight": 0.30
+          "against": [
+            "gumboro",
+            "infectious_bronchitis"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "عطش شديد وإسهال مائي مع اشتباه ملوحة مياه أو خطأ أملاح",
           "prefer": "sodium_toxicosis",
-          "against": ["infectious_bronchitis", "heat_stress"],
-          "weight": 0.30
+          "against": [
+            "infectious_bronchitis",
+            "heat_stress"
+          ],
+          "weight": 0.3
         }
       ]
     },
     {
       "id": "green_diarrhea",
       "title": "إسهال أخضر",
-      "age_days_range": { "min": 1, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
-      "diseases": ["newcastle", "pasteurella", "avian_influenza", "heat_stress", "mycotoxicosis"],
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "diseases": [
+        "newcastle",
+        "pasteurella",
+        "avian_influenza",
+        "heat_stress",
+        "mycotoxicosis"
+      ],
       "main_confusion": "الإسهال الأخضر غالبا علامة عامة على خمول شديد أو توقف أكل، ولا يكفي وحده للتشخيص.",
       "differentiators": [
         {
           "if_present": "إسهال أخضر مع التواء رقبة أو رعشة أو شلل أو نزف بالمعدة الغدية",
           "prefer": "newcastle",
-          "against": ["pasteurella", "heat_stress"],
+          "against": [
+            "pasteurella",
+            "heat_stress"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "إسهال أخضر مع نفوق مفاجئ وطيور كانت بحالة جسم جيدة وبؤر صغيرة على الكبد",
           "prefer": "pasteurella",
-          "against": ["newcastle", "mycotoxicosis"],
-          "weight": 0.30
+          "against": [
+            "newcastle",
+            "mycotoxicosis"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "إسهال أخضر مع زرقة أو نزف عام أو نفوق شديد جدا",
           "prefer": "avian_influenza",
-          "against": ["newcastle", "pasteurella"],
+          "against": [
+            "newcastle",
+            "pasteurella"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "إسهال أخضر أثناء موجة حرارة مع لهاث وفرد أجنحة بدون آفات عدوى واضحة",
           "prefer": "heat_stress",
-          "against": ["newcastle", "avian_influenza"],
+          "against": [
+            "newcastle",
+            "avian_influenza"
+          ],
           "weight": 0.25
         }
       ]
@@ -196,45 +326,76 @@
     {
       "id": "nervous_signs_broilers",
       "title": "أعراض عصبية أو شلل",
-      "age_days_range": { "min": 1, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
-      "diseases": ["newcastle", "marek", "botulism", "sodium_toxicosis", "vitamin_e_deficiency", "avian_encephalomyelitis"],
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "diseases": [
+        "newcastle",
+        "marek",
+        "botulism",
+        "sodium_toxicosis",
+        "vitamin_e_deficiency",
+        "avian_encephalomyelitis"
+      ],
       "main_confusion": "الرعشة والشلل والتواء الرقبة قد تنتج من عدوى فيروسية أو سموم أو نقص غذائي، لذلك نمط الشلل والعمر والتاريخ الإداري مهم جدا.",
       "differentiators": [
         {
           "if_present": "التواء رقبة أو شلل مع أعراض تنفسية أو إسهال أخضر",
           "prefer": "newcastle",
-          "against": ["marek", "botulism"],
+          "against": [
+            "marek",
+            "botulism"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "شلل غير متناظر في رجل أو جناح مع احتمال تضخم أعصاب",
           "prefer": "marek",
-          "against": ["botulism", "rickets"],
-          "weight": 0.30
+          "against": [
+            "botulism",
+            "rickets"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "شلل رخو ورقبة مرتخية مع وجود جثث نافقة أو علف فاسد أو مياه راكدة",
           "prefer": "botulism",
-          "against": ["newcastle", "marek"],
+          "against": [
+            "newcastle",
+            "marek"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "عطش شديد أو تاريخ ملوحة مياه مع أعراض عصبية وانتفاخ أو فرشة مبتلة",
           "prefer": "sodium_toxicosis",
-          "against": ["newcastle", "vitamin_e_deficiency"],
-          "weight": 0.30
+          "against": [
+            "newcastle",
+            "vitamin_e_deficiency"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "ترنح أو رقبة ملتوية مع اشتباه نقص فيتامين هـ أو سيلينيوم",
           "prefer": "vitamin_e_deficiency",
-          "against": ["newcastle", "botulism"],
+          "against": [
+            "newcastle",
+            "botulism"
+          ],
           "weight": 0.25
         },
         {
           "if_present": "رعشة دقيقة في كتاكيت صغيرة جدا بدون آفات تنفسية أو معوية واضحة",
           "prefer": "avian_encephalomyelitis",
-          "against": ["newcastle", "sodium_toxicosis"],
+          "against": [
+            "newcastle",
+            "sodium_toxicosis"
+          ],
           "weight": 0.25
         }
       ]
@@ -242,51 +403,86 @@
     {
       "id": "sudden_mortality",
       "title": "نفوق مفاجئ أو مرتفع",
-      "age_days_range": { "min": 1, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
-      "diseases": ["avian_influenza", "newcastle", "heat_stress", "pasteurella", "necrotic_enteritis", "sodium_toxicosis", "ascites"],
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "diseases": [
+        "avian_influenza",
+        "newcastle",
+        "heat_stress",
+        "pasteurella",
+        "necrotic_enteritis",
+        "sodium_toxicosis",
+        "ascites"
+      ],
       "main_confusion": "النفوق المفاجئ قد يكون عدوى شديدة أو تسمم أو حرارة أو مشكلة قلبية، لذلك شكل الطائر النافق والجو والآفات الداخلية يفرقوا.",
       "differentiators": [
         {
           "if_present": "نفوق شديد جدا في وقت قصير مع زرقة أو نزف عام",
           "prefer": "avian_influenza",
-          "against": ["heat_stress", "pasteurella"],
+          "against": [
+            "heat_stress",
+            "pasteurella"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "نفوق مع أعراض عصبية أو تنفسية وإسهال أخضر ونزف بالمعدة الغدية",
           "prefer": "newcastle",
-          "against": ["heat_stress", "necrotic_enteritis"],
-          "weight": 0.30
+          "against": [
+            "heat_stress",
+            "necrotic_enteritis"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "نفوق أثناء حرارة عالية مع لهاث وفرد أجنحة وطيور نافقة قرب الجدران أو المعالف",
           "prefer": "heat_stress",
-          "against": ["avian_influenza", "newcastle"],
-          "weight": 0.30
+          "against": [
+            "avian_influenza",
+            "newcastle"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "نفوق مفاجئ في طيور بحالة جيدة مع بؤر كبدية صغيرة",
           "prefer": "pasteurella",
-          "against": ["heat_stress", "mycotoxicosis"],
-          "weight": 0.30
+          "against": [
+            "heat_stress",
+            "mycotoxicosis"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "نفوق مفاجئ مع أمعاء منتفخة وبطانة نخارية خشنة",
           "prefer": "necrotic_enteritis",
-          "against": ["coccidiosis", "pasteurella"],
+          "against": [
+            "coccidiosis",
+            "pasteurella"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "نفوق أو ترنح مع عطش شديد وملوحة مياه أو جرعة أملاح زائدة",
           "prefer": "sodium_toxicosis",
-          "against": ["heat_stress", "newcastle"],
-          "weight": 0.30
+          "against": [
+            "heat_stress",
+            "newcastle"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "نفوق في طيور سريعة النمو مع سوائل بالبطن أو تضخم قلب أو كبد محتقن",
           "prefer": "ascites",
-          "against": ["pasteurella", "heat_stress"],
+          "against": [
+            "pasteurella",
+            "heat_stress"
+          ],
           "weight": 0.25
         }
       ]
@@ -294,131 +490,208 @@
     {
       "id": "leg_lameness_joint_swelling",
       "title": "عرج أو تورم مفاصل أو صعوبة حركة",
-      "age_days_range": { "min": 7, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
-      "diseases": ["staphylococcosis", "viral_arthritis_reovirus", "rickets", "perosis", "tibial_dyschondroplasia", "bacterial_chondronecrosis_osteomyelitis", "footpad_dermatitis_hock_burn"],
+      "age_days_range": {
+        "min": 7,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "diseases": [
+        "staphylococcosis",
+        "viral_arthritis_reovirus",
+        "rickets",
+        "perosis",
+        "tibial_dyschondroplasia",
+        "bacterial_chondronecrosis_osteomyelitis",
+        "footpad_dermatitis_hock_burn"
+      ],
       "main_confusion": "العرج في التسمين شائع وقد يكون عدوى أو تغذية أو نمو سريع أو فرشة سيئة.",
       "differentiators": [
         {
           "if_present": "صديد أو خراج أو قشرة سوداء مع مفصل ساخن أو مؤلم",
           "prefer": "staphylococcosis",
-          "against": ["viral_arthritis_reovirus", "rickets"],
+          "against": [
+            "viral_arthritis_reovirus",
+            "rickets"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "تورم حول العرقوب أو الأوتار مع احتمال تمزق وتر وبدون صديد واضح",
           "prefer": "viral_arthritis_reovirus",
-          "against": ["staphylococcosis", "perosis"],
-          "weight": 0.30
+          "against": [
+            "staphylococcosis",
+            "perosis"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "ليونة عظام أو اعوجاج أرجل في أكثر من طائر مع اشتباه خلل كالسيوم أو فوسفور أو فيتامين د",
           "prefer": "rickets",
-          "against": ["staphylococcosis", "viral_arthritis_reovirus"],
-          "weight": 0.30
+          "against": [
+            "staphylococcosis",
+            "viral_arthritis_reovirus"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "وتر خارج مكانه أو عرقوب منحرف في عمر صغير",
           "prefer": "perosis",
-          "against": ["viral_arthritis_reovirus", "rickets"],
+          "against": [
+            "viral_arthritis_reovirus",
+            "rickets"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "عرج في طيور سريعة النمو مع آفة غضروفية في عظمة الساق دون التهاب صديدي",
           "prefer": "tibial_dyschondroplasia",
-          "against": ["staphylococcosis", "rickets"],
+          "against": [
+            "staphylococcosis",
+            "rickets"
+          ],
           "weight": 0.25
         },
         {
           "if_present": "عرج مفاجئ في طيور ثقيلة مع نخر أو التهاب رأس الفخذ أو العظم",
           "prefer": "bacterial_chondronecrosis_osteomyelitis",
-          "against": ["viral_arthritis_reovirus", "perosis"],
+          "against": [
+            "viral_arthritis_reovirus",
+            "perosis"
+          ],
           "weight": 0.25
         },
         {
           "if_present": "قرح وسادة القدم أو حرق العرقوب مع فرشة رطبة أو أمونيا",
           "prefer": "footpad_dermatitis_hock_burn",
-          "against": ["staphylococcosis", "rickets"],
-          "weight": 0.30
+          "against": [
+            "staphylococcosis",
+            "rickets"
+          ],
+          "weight": 0.3
         }
       ]
     },
     {
       "id": "skin_lesions_and_feathers",
       "title": "آفات جلد وريش",
-      "age_days_range": { "min": 7, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
-      "diseases": ["fowl_pox", "gangrenous_dermatitis", "dermatitis", "feather_parasites", "staphylococcosis", "footpad_dermatitis_hock_burn"],
+      "age_days_range": {
+        "min": 7,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "diseases": [
+        "fowl_pox",
+        "gangrenous_dermatitis",
+        "feather_parasites",
+        "staphylococcosis",
+        "footpad_dermatitis_hock_burn"
+      ],
       "main_confusion": "تغيرات الجلد قد تكون عدوى موضعية أو جدري أو فرشة سيئة أو طفيليات، وشكل الآفة ومكانها هو الفاصل.",
       "differentiators": [
         {
           "if_present": "بثور أو قشور بنية أو سوداء على الجلد المكشوف أو آفات صفراء بالفم",
           "prefer": "fowl_pox",
-          "against": ["dermatitis", "gangrenous_dermatitis"],
+          "against": [
+            "gangrenous_dermatitis"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "جلد داكن أو أزرق تحت الريش مع رائحة كريهة وسوائل تحت الجلد",
           "prefer": "gangrenous_dermatitis",
-          "against": ["dermatitis", "fowl_pox"],
+          "against": [
+            "fowl_pox"
+          ],
           "weight": 0.35
-        },
-        {
-          "if_present": "احمرار أو التهاب جلدي سطحي مرتبط برطوبة أو احتكاك بدون رائحة غنغرينية",
-          "prefer": "dermatitis",
-          "against": ["gangrenous_dermatitis", "fowl_pox"],
-          "weight": 0.20
         },
         {
           "if_present": "حكة أو تلف ريش أو طفيليات ظاهرة على الريش والجلد",
           "prefer": "feather_parasites",
-          "against": ["dermatitis", "fowl_pox"],
-          "weight": 0.30
+          "against": [
+            "fowl_pox"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "خراج أو صديد أو قشرة سوداء عميقة في القدم أو الجلد",
           "prefer": "staphylococcosis",
-          "against": ["footpad_dermatitis_hock_burn", "dermatitis"],
-          "weight": 0.30
+          "against": [
+            "footpad_dermatitis_hock_burn"
+          ],
+          "weight": 0.3
         }
       ]
     },
     {
       "id": "first_week_chick_problems",
       "title": "مشاكل الأسبوع الأول",
-      "age_days_range": { "min": 1, "max": 10 },
-      "age_weeks_range": { "min": 1, "max": 2 },
-      "diseases": ["omphalitis_yolk_sac", "salmonella", "aspergillosis", "e_coli", "heat_stress", "sodium_toxicosis"],
+      "age_days_range": {
+        "min": 1,
+        "max": 10
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 2
+      },
+      "diseases": [
+        "omphalitis_yolk_sac",
+        "salmonella",
+        "aspergillosis",
+        "e_coli",
+        "heat_stress",
+        "sodium_toxicosis"
+      ],
       "main_confusion": "في أول أسبوع، النفوق والضعف قد يكون من الفقاسة أو العدوى المبكرة أو الحرارة أو المياه.",
       "differentiators": [
         {
           "if_present": "سرة مفتوحة أو ملتهبة مع كيس مح غير ممتص أو رائحة غير طبيعية",
           "prefer": "omphalitis_yolk_sac",
-          "against": ["salmonella", "heat_stress"],
+          "against": [
+            "salmonella",
+            "heat_stress"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "إسهال أبيض أو اتساخ مجمع مع نفوق وتجمع في أول 3 أسابيع",
           "prefer": "salmonella",
-          "against": ["omphalitis_yolk_sac", "infectious_bronchitis"],
-          "weight": 0.30
+          "against": [
+            "omphalitis_yolk_sac",
+            "infectious_bronchitis"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "صعوبة تنفس بدون رشح في كتاكيت صغيرة مع حبيبات فطرية في الرئة أو الأكياس الهوائية",
           "prefer": "aspergillosis",
-          "against": ["e_coli", "infectious_bronchitis"],
+          "against": [
+            "e_coli",
+            "infectious_bronchitis"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "ترسبات حول القلب أو الكبد أو أكياس هوائية معتمة في عمر صغير",
           "prefer": "e_coli",
-          "against": ["aspergillosis", "salmonella"],
-          "weight": 0.30
+          "against": [
+            "aspergillosis",
+            "salmonella"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "لهاث أو تجمع بعيد عن الحرارة أو قربها حسب سوء ضبط التحضين",
           "prefer": "heat_stress",
-          "against": ["omphalitis_yolk_sac", "salmonella"],
+          "against": [
+            "omphalitis_yolk_sac",
+            "salmonella"
+          ],
           "weight": 0.25
         }
       ]
@@ -426,79 +699,133 @@
     {
       "id": "oral_plaques_and_canker",
       "title": "آفات الفم والحلق",
-      "age_days_range": { "min": 1, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
-      "diseases": ["candidiasis_thrush", "trichomoniasis_canker", "fowl_pox", "vitamin_a_deficiency"],
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "diseases": [
+        "candidiasis_thrush",
+        "trichomoniasis_canker",
+        "fowl_pox",
+        "vitamin_a_deficiency"
+      ],
       "main_confusion": "اللويحات داخل الفم قد تكون فطرية أو مشعرات أو جدري رطب أو نقص فيتامين أ.",
       "differentiators": [
         {
           "if_present": "لويحات بيضاء أو كريمية في الفم أو الحوصلة مع تاريخ مضاد حيوي أو ضعف عام",
           "prefer": "candidiasis_thrush",
-          "against": ["trichomoniasis_canker", "fowl_pox"],
-          "weight": 0.30
+          "against": [
+            "trichomoniasis_canker",
+            "fowl_pox"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "كتل صفراء جبنية في الفم أو الحلق مع رائحة أو صعوبة بلع",
           "prefer": "trichomoniasis_canker",
-          "against": ["candidiasis_thrush", "fowl_pox"],
-          "weight": 0.30
+          "against": [
+            "candidiasis_thrush",
+            "fowl_pox"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "آفات صفراء داخل الفم مع قشور جلدية خارجية أو وجود حشرات",
           "prefer": "fowl_pox",
-          "against": ["candidiasis_thrush", "trichomoniasis_canker"],
-          "weight": 0.30
+          "against": [
+            "candidiasis_thrush",
+            "trichomoniasis_canker"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "ترسبات أو جفاف أغشية مع مشاكل عين أو تنفس مزمنة وسوء تغذية",
           "prefer": "vitamin_a_deficiency",
-          "against": ["fowl_pox", "candidiasis_thrush"],
-          "weight": 0.20
+          "against": [
+            "fowl_pox",
+            "candidiasis_thrush"
+          ],
+          "weight": 0.2
         }
       ]
     },
     {
       "id": "growth_and_metabolic_confusion",
       "title": "ضعف نمو أو مشاكل تمثيل غذائي",
-      "age_days_range": { "min": 7, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
-      "diseases": ["mycotoxicosis", "fatty_liver", "ascites", "rickets", "calcium_deficiency", "vitamin_e_deficiency"],
+      "age_days_range": {
+        "min": 7,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "diseases": [
+        "mycotoxicosis",
+        "fatty_liver",
+        "ascites",
+        "rickets",
+        "calcium_deficiency",
+        "vitamin_e_deficiency"
+      ],
       "main_confusion": "ضعف النمو والخمول قد يبدوان متشابهين، لكن تاريخ العلف والآفات الداخلية ومكان المشكلة يفرقوا.",
       "differentiators": [
         {
           "if_present": "تفاوت نمو أو ضعف عام مع اشتباه علف متعفن أو سموم وتأثر أكثر من جهاز",
           "prefer": "mycotoxicosis",
-          "against": ["rickets", "ascites"],
-          "weight": 0.30
+          "against": [
+            "rickets",
+            "ascites"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "كبد دهني أو هش مع زيادة وزن أو خلل علفي واضح",
           "prefer": "fatty_liver",
-          "against": ["mycotoxicosis", "pasteurella"],
+          "against": [
+            "mycotoxicosis",
+            "pasteurella"
+          ],
           "weight": 0.25
         },
         {
           "if_present": "سوائل بالبطن مع تضخم قلب أو احتقان كبد في طيور سريعة النمو",
           "prefer": "ascites",
-          "against": ["heat_stress", "pasteurella"],
-          "weight": 0.30
+          "against": [
+            "heat_stress",
+            "pasteurella"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "اعوجاج أرجل أو ليونة عظام مع خلل كالسيوم أو فوسفور أو فيتامين د",
           "prefer": "rickets",
-          "against": ["calcium_deficiency", "tibial_dyschondroplasia"],
-          "weight": 0.30
+          "against": [
+            "calcium_deficiency",
+            "tibial_dyschondroplasia"
+          ],
+          "weight": 0.3
         },
         {
           "if_present": "ضعف عظام أو مشاكل نمو مرتبطة مباشرة بنقص الكالسيوم دون صورة كساح كاملة",
           "prefer": "calcium_deficiency",
-          "against": ["rickets", "perosis"],
-          "weight": 0.20
+          "against": [
+            "rickets",
+            "perosis"
+          ],
+          "weight": 0.2
         },
         {
           "if_present": "ترنح أو رقبة ملتوية أو ضعف عضلي مع اشتباه نقص فيتامين هـ أو سيلينيوم",
           "prefer": "vitamin_e_deficiency",
-          "against": ["newcastle", "botulism"],
+          "against": [
+            "newcastle",
+            "botulism"
+          ],
           "weight": 0.25
         }
       ]
@@ -506,45 +833,75 @@
     {
       "id": "immunosuppression_pattern",
       "title": "نمط كبت مناعي وعدوى ثانوية",
-      "age_days_range": { "min": 7, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
-      "diseases": ["gumboro", "chicken_anemia", "mycotoxicosis", "marek", "e_coli", "gangrenous_dermatitis"],
+      "age_days_range": {
+        "min": 7,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
+      "diseases": [
+        "gumboro",
+        "chicken_anemia",
+        "mycotoxicosis",
+        "marek",
+        "e_coli",
+        "gangrenous_dermatitis"
+      ],
       "main_confusion": "الكبت المناعي يظهر أحيانا كعدوى ثانوية متكررة، لذلك يجب البحث عن سبب الكبت وليس العرض النهائي فقط.",
       "differentiators": [
         {
           "if_present": "غدة فابريشيوس متضخمة أو نزفية مع عمر 3 إلى 6 أسابيع",
           "prefer": "gumboro",
-          "against": ["chicken_anemia", "mycotoxicosis"],
+          "against": [
+            "chicken_anemia",
+            "mycotoxicosis"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "شحوب واضح أو نخاع عظم شاحب مع عدوى ثانوية في عمر صغير",
           "prefer": "chicken_anemia",
-          "against": ["gumboro", "coccidiosis"],
+          "against": [
+            "gumboro",
+            "coccidiosis"
+          ],
           "weight": 0.35
         },
         {
           "if_present": "تاريخ علف مشكوك فيه مع تشتت أعراض في أكثر من جهاز وضعف استجابة",
           "prefer": "mycotoxicosis",
-          "against": ["gumboro", "chicken_anemia"],
+          "against": [
+            "gumboro",
+            "chicken_anemia"
+          ],
           "weight": 0.25
         },
         {
           "if_present": "شلل غير متناظر أو تضخم أعصاب مع ضعف عام",
           "prefer": "marek",
-          "against": ["chicken_anemia", "newcastle"],
+          "against": [
+            "chicken_anemia",
+            "newcastle"
+          ],
           "weight": 0.25
         },
         {
           "if_present": "ترسبات حول القلب أو الكبد بعد مشكلة تنفسية أو كبت مناعي",
           "prefer": "e_coli",
-          "against": ["mycoplasma", "infectious_bronchitis"],
+          "against": [
+            "mycoplasma",
+            "infectious_bronchitis"
+          ],
           "weight": 0.25
         },
         {
           "if_present": "جلد داكن ورائحة كريهة بعد جروح أو كبت مناعي",
           "prefer": "gangrenous_dermatitis",
-          "against": ["dermatitis", "fowl_pox"],
+          "against": [
+            "fowl_pox"
+          ],
           "weight": 0.25
         }
       ]

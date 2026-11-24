@@ -98,6 +98,7 @@ flutter:
     - assets/images/head/brain/avian_encephalomyelitis/
     - assets/images/head/brain/vitamin_e_deficiency/
     - assets/images/neck/
+    - assets/images/neck/diseases/
     - assets/images/neck/esophagus/
     - assets/images/neck/esophagus/esophagitis/
     - assets/images/neck/esophagus/candidiasis_thrush/
@@ -187,6 +188,7 @@ flutter:
     - assets/data_diseases/digestive/images/necrotic_enteritis/
     - assets/data_diseases/digestive/images/omphalitis_yolk_sac/
     - assets/data_diseases/digestive/images/salmonella/
+    - assets/data_diseases/digestive/images/trichomoniasis_canker/
     
     # ─── Immune Images ───
     - assets/data_diseases/immune/images/
@@ -206,6 +208,7 @@ flutter:
     - assets/data_diseases/nutritional_metabolic/images/ascites/
     - assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/
     - assets/data_diseases/nutritional_metabolic/images/heat_stress/
+    - assets/data_diseases/nutritional_metabolic/images/hydropericardium/
     - assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/
     - assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/
     - assets/data_diseases/nutritional_metabolic/images/vitamin_e_deficiency/
@@ -229,7 +232,6 @@ flutter:
     
     # ─── Skin & Feathers Images ───
     - assets/data_diseases/skin_feathers/images/
-    - assets/data_diseases/skin_feathers/images/dermatitis/
     - assets/data_diseases/skin_feathers/images/feather_parasites/
     - assets/data_diseases/skin_feathers/images/footpad_dermatitis_hock_burn/
     - assets/data_diseases/skin_feathers/images/fowl_pox/

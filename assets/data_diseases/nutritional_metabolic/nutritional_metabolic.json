@@ -26,6 +26,11 @@
       "file": "ascites.json"
     },
     {
+      "id": "hydropericardium",
+      "name": "الاستسقاء التاموري (Hydropericardium)",
+      "file": "hydropericardium.json"
+    },
+    {
       "id": "heat_stress",
       "name": "الإجهاد الحراري",
       "file": "heat_stress.json"

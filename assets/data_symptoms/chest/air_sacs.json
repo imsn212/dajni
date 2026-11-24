@@ -2,7 +2,13 @@
   "id": "air_sacs",
   "label": "الأكياس الهوائية",
   "description": "الأكياس الهوائية جزء من الجهاز التنفسي في الدواجن، وتظهر إصابتها غالبا كالتهاب أو تعكر أو ترسبات مع صعوبة تنفس وضعف أداء.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "normal_air_sacs",
+      "label": "أكياس هوائية طبيعية ",
+      "path": "assets/images/chest/air_sacs/normal_air_sacs.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "mycoplasma_air_sacs",

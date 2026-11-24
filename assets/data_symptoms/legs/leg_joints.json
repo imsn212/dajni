@@ -2,13 +2,7 @@
   "id": "leg_joints",
   "label": "مفاصل الساق",
   "description": "مفاصل الساق تشمل العرقوب والركبة والورك، وأمراضها تظهر كعرج أو تورم مفصل أو صعوبة وقوف أو تمزق أوتار.",
-  "normal_images": [
-    {
-      "id": "leg_joints_normal",
-      "label": "مفاصل ساق طبيعية",
-      "path": "assets/images/legs/leg_joints/normal_leg_joints.jpg"
-    }
-  ],
+  "normal_images": [],
   "diseases": [
     {
       "id": "staphylococcosis_leg_joints",
