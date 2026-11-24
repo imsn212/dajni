@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:lucide_icons/lucide_icons.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 import '../models/feed_item.dart';
 import '../controllers/feeding_controller.dart';
 import 'feed_calculator_widget.dart';

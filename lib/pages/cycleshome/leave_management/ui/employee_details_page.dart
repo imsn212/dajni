@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
-import 'package:lucide_icons/lucide_icons.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 import '../logic/leave_provider.dart';
 import '../data/models/employee.dart';
 import '../data/models/leave_record.dart'; // Ensure this model is exported or available

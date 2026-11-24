@@ -71,7 +71,7 @@ class _GovernorateSearchDialogState extends State<GovernorateSearchDialog> {
               ),
               child: Row(
                 children: [
-                  const Icon(
+                  const FaIcon(
                     FontAwesomeIcons.magnifyingGlass,
                     color: Colors.white,
                     size: 20,
@@ -88,7 +88,7 @@ class _GovernorateSearchDialogState extends State<GovernorateSearchDialog> {
                   const Spacer(),
                   GestureDetector(
                     onTap: () => Navigator.of(context).pop(),
-                    child: const Icon(
+                    child: const FaIcon(
                       FontAwesomeIcons.xmark,
                       color: Colors.white,
                       size: 20,
@@ -107,7 +107,7 @@ class _GovernorateSearchDialogState extends State<GovernorateSearchDialog> {
                 decoration: InputDecoration(
                   hintText: 'ابحث عن محافظة...',
                   hintStyle: GoogleFonts.ibmPlexSansArabic(color: Colors.grey),
-                  prefixIcon: const Icon(FontAwesomeIcons.magnifyingGlass),
+                  prefixIcon: const FaIcon(FontAwesomeIcons.magnifyingGlass),
                   border: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(15),
                     borderSide: BorderSide(color: Colors.grey.shade300),
@@ -128,7 +128,7 @@ class _GovernorateSearchDialogState extends State<GovernorateSearchDialog> {
                   String arabicName =
                       widget.governorateNames[governorate] ?? governorate;
                   return ListTile(
-                    leading: const Icon(
+                    leading: const FaIcon(
                       FontAwesomeIcons.locationDot,
                       color: Color(0xFF4ECDC4),
                     ),

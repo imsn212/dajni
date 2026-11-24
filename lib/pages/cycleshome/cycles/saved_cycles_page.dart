@@ -1,6 +1,6 @@
 import 'package:dajn/isar_database/isar_service.dart';
 import 'package:flutter/material.dart';
-import 'package:lucide_icons/lucide_icons.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 import '../../../isar_database/cycles/models/cycle.dart';
 import '../../ads/inline_ads_banner.dart';
 import 'add_saved_cycle_page.dart';

@@ -1,7 +1,7 @@
 // lib/pages/cycles/cycles_page.dart
 
 import 'package:flutter/material.dart';
-import 'package:lucide_icons/lucide_icons.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 
 // استيراد الصفحات والمكونات
 import 'package:dajn/pages/cycleshome/feasibility/feasibility_page.dart';

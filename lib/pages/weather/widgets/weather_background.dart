@@ -168,7 +168,7 @@ class WeatherBackground extends StatelessWidget {
   }
 
   // دالة للحصول على أيقونة الطقس المناسبة
-  static IconData getWeatherIcon(String condition) {
+  static FaIconData getWeatherIcon(String condition) {
     String lowerCondition = condition.toLowerCase();
     if (lowerCondition.contains('sun') ||
         lowerCondition.contains('clear') ||

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'package:lucide_icons/lucide_icons.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'controllers/poultry_section_controller.dart';
 import 'care_schedule_page.dart';
 import 'cycle_data_report_page.dart';

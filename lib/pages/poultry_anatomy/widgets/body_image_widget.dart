@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:lucide_icons/lucide_icons.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'package:photo_view/photo_view.dart';
 import '../controllers/poultry_anatomy_controller.dart';
 import 'package:dajn/pages/poultry_anatomy/body_part_details_page.dart';

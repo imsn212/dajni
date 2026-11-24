@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:fl_chart/fl_chart.dart';
 import 'package:intl/intl.dart';
-import 'package:lucide_icons/lucide_icons.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 import '../../../../isar_database/cycles/models/cycle.dart';
 import '../../../../isar_database/cycles/models/daily_house_stats.dart';
 import 'package:dajn/isar_database/isar_service.dart';

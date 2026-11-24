@@ -71,7 +71,7 @@ class _CitySearchDialogState extends State<CitySearchDialog> {
               ),
               child: Row(
                 children: [
-                  const Icon(
+                  const FaIcon(
                     FontAwesomeIcons.magnifyingGlass,
                     color: Colors.white,
                     size: 20,
@@ -89,7 +89,7 @@ class _CitySearchDialogState extends State<CitySearchDialog> {
                   const Spacer(),
                   GestureDetector(
                     onTap: () => Navigator.of(context).pop(),
-                    child: const Icon(
+                    child: const FaIcon(
                       FontAwesomeIcons.xmark,
                       color: Colors.white,
                       size: 20,
@@ -108,7 +108,7 @@ class _CitySearchDialogState extends State<CitySearchDialog> {
                 decoration: InputDecoration(
                   hintText: 'ابحث عن مدينة...',
                   hintStyle: GoogleFonts.ibmPlexSansArabic(color: Colors.grey),
-                  prefixIcon: const Icon(FontAwesomeIcons.magnifyingGlass),
+                  prefixIcon: const FaIcon(FontAwesomeIcons.magnifyingGlass),
                   border: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(15),
                     borderSide: BorderSide(color: Colors.grey.shade300),
@@ -128,7 +128,7 @@ class _CitySearchDialogState extends State<CitySearchDialog> {
                   String city = filteredCities[index];
                   String arabicName = widget.cityNamesArabic[city] ?? city;
                   return ListTile(
-                    leading: const Icon(
+                    leading: const FaIcon(
                       FontAwesomeIcons.locationDot,
                       color: Color(0xFF4ECDC4),
                     ),

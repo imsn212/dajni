@@ -315,7 +315,7 @@ class _WeatherDetailsPageState extends State<WeatherDetailsPage> {
           onTap: _showGovernorateDialog,
           child: Row(
             children: [
-              const Icon(
+              const FaIcon(
                 FontAwesomeIcons.locationDot,
                 color: Colors.white,
                 size: 20,
@@ -343,7 +343,7 @@ class _WeatherDetailsPageState extends State<WeatherDetailsPage> {
                 ],
               ),
               const SizedBox(width: 5),
-              const Icon(
+              const FaIcon(
                 FontAwesomeIcons.chevronDown,
                 color: Colors.white,
                 size: 14,
@@ -354,7 +354,7 @@ class _WeatherDetailsPageState extends State<WeatherDetailsPage> {
         // تم استبدال "آخر تحديث" بأيقونة التقويم
         // تم إضافة تأثير انتقالي عند الضغط عليها
         IconButton(
-          icon: const Icon(
+          icon: const FaIcon(
             FontAwesomeIcons.calendar,
             color: Colors.white,
             size: 20,
@@ -427,7 +427,7 @@ class _WeatherDetailsPageState extends State<WeatherDetailsPage> {
             ),
           ],
         ),
-        child: Icon(
+        child: FaIcon(
           WeatherBackground.getWeatherIcon(_currentWeather!.conditionText),
           size: 100,
           color: Colors.white,
@@ -503,10 +503,10 @@ class _WeatherDetailsPageState extends State<WeatherDetailsPage> {
     );
   }
 
-  Widget _buildTempColumn(String title, IconData icon, String temp) {
+  Widget _buildTempColumn(String title, FaIconData icon, String temp) {
     return Column(
       children: [
-        Icon(icon, color: Colors.white.withOpacity(0.8), size: 24),
+        FaIcon(icon, color: Colors.white.withOpacity(0.8), size: 24),
         const SizedBox(height: 8),
         Text(
           title,
@@ -537,7 +537,7 @@ class _WeatherDetailsPageState extends State<WeatherDetailsPage> {
       decoration: _getCardDecoration(),
       child: Column(
         children: [
-          Icon(
+          FaIcon(
             FontAwesomeIcons.droplet,
             color: Colors.white.withOpacity(0.8),
             size: 24,
@@ -591,7 +591,7 @@ class _WeatherDetailsPageState extends State<WeatherDetailsPage> {
     );
   }
 
-  Widget _buildInfoPlaceholder(IconData icon) {
+  Widget _buildInfoPlaceholder(FaIconData icon) {
     return Center(
       child: Container(
         padding: const EdgeInsets.all(30),
@@ -600,7 +600,7 @@ class _WeatherDetailsPageState extends State<WeatherDetailsPage> {
           shape: BoxShape.circle,
           border: Border.all(color: Colors.white.withOpacity(0.3), width: 2),
         ),
-        child: Icon(icon, size: 100, color: Colors.white.withOpacity(0.7)),
+        child: FaIcon(icon, size: 100, color: Colors.white.withOpacity(0.7)),
       ),
     );
   }
@@ -626,7 +626,7 @@ class _WeatherDetailsPageState extends State<WeatherDetailsPage> {
       decoration: _getCardDecoration(),
       child: Column(
         children: [
-          Icon(
+          FaIcon(
             FontAwesomeIcons.droplet,
             color: Colors.white.withOpacity(0.8),
             size: 24,

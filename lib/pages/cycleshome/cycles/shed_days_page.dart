@@ -1,6 +1,6 @@
 import 'dart:convert';
 import 'package:flutter/material.dart';
-import 'package:lucide_icons/lucide_icons.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'package:dajn/isar_database/isar_service.dart';
 import '../../../isar_database/cycles/models/cycle_day.dart';
 import '../../../isar_database/cycles/models/daily_house_stats.dart';

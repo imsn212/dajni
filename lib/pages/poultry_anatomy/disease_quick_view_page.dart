@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_card_swiper/flutter_card_swiper.dart';
-import 'package:lucide_icons/lucide_icons.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'models/symptom_entry_model.dart';
 import 'models/disease_model.dart' hide QuickViewModel;
 import 'controllers/disease_details_controller.dart';

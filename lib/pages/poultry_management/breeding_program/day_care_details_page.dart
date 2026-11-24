@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:lucide_icons/lucide_icons.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'models/day_care.dart';
 import 'controllers/poultry_section_controller.dart';
 import '../../poultry_anatomy/models/disease_model.dart';
