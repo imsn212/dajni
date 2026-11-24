@@ -11,12 +11,12 @@
     {
       "id": "muscles",
       "label": "عضلات الظهر",
-      "path": "assets/images/back/tendons/normal_tendons.jpg"
+      "path": "assets/images/back/muscles/normal_muscles.jpg"
     },
     {
       "id": "tendons_ligaments",
       "label": "الأوتار والأربطة",
-      "path": "assets/images/back/muscles/normal_muscles.jpg"
+      "path": "assets/images/back/tendons/normal_tendons.jpg"
     }
   ],
   "sub_parts": [

@@ -23,6 +23,10 @@
     {
       "id": "feathers",
       "file": "assets/data_symptoms/skin_feathers/feathers.json"
+    },
+    {
+      "id": "feather_follicles",
+      "file": "assets/data_symptoms/skin_feathers/feather_follicles.json"
     }
   ]
 }

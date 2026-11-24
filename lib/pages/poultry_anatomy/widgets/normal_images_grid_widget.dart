@@ -16,6 +16,8 @@ class NormalImagesGridWidget extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.all(16),
       child: GridView.builder(
+        shrinkWrap: true,
+        physics: const NeverScrollableScrollPhysics(),
         gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
           crossAxisCount: 2,
           crossAxisSpacing: 16,
