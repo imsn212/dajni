@@ -2,7 +2,13 @@
   "id": "gizzard",
   "label": "القانصة",
   "description": "القانصة تطحن العلف ميكانيكيا، وتغير بطانتها أو امتلاؤها قد يرتبط بجودة العلف أو السموم أو مشاكل مرور العلف.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "gizzard",
+      "label": "القانصة",
+      "path": "assets/images/belly/gizzard/normal_gizzard.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "mycotoxicosis_gizzard",
@@ -25,7 +31,32 @@
         "contagious": false,
         "incubation_period": "أيام إلى أسابيع"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/1.jpg",
+          "label": "السموم الفطرية وتآكل القانصة - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/2.jpg",
+          "label": "السموم الفطرية وتآكل القانصة - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/3.jpg",
+          "label": "السموم الفطرية وتآكل القانصة - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/4.jpg",
+          "label": "السموم الفطرية وتآكل القانصة - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/5.jpg",
+          "label": "السموم الفطرية وتآكل القانصة - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/6.jpg",
+          "label": "السموم الفطرية وتآكل القانصة - صورة 6"
+        }
+      ]
     },
     {
       "id": "crop_impaction_gizzard",
@@ -48,7 +79,32 @@
         "contagious": false,
         "incubation_period": "ساعات إلى أيام"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/digestive/images/crop_impaction/1.jpg",
+          "label": "مشاكل مرور العلف إلى القانصة - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/crop_impaction/2.jpg",
+          "label": "مشاكل مرور العلف إلى القانصة - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/crop_impaction/3.jpg",
+          "label": "مشاكل مرور العلف إلى القانصة - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/crop_impaction/4.jpg",
+          "label": "مشاكل مرور العلف إلى القانصة - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/crop_impaction/5.jpg",
+          "label": "مشاكل مرور العلف إلى القانصة - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/crop_impaction/6.jpg",
+          "label": "مشاكل مرور العلف إلى القانصة - صورة 6"
+        }
+      ]
     }
   ]
 }

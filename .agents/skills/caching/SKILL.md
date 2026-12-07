@@ -1,56 +1,93 @@
 ---
 name: caching
 description: >
-  Implement data caching strategies in Flutter using Riverpod and Isar. Covers in-memory caching, 
-  cache invalidation (keepAlive), and Stale-While-Revalidate patterns.
+  Implement caching in Flutter using Riverpod, Isar, in-memory state, and stale-while-revalidate.
+  Use when data is loaded from services, APIs, local databases, weather endpoints, market pages,
+  ads, or expensive calculators and the UI should avoid unnecessary loading.
 ---
 
-# Caching & Stale-While-Revalidate
+# Caching And Stale-While-Revalidate
 
 ## Purpose
-Prevent redundant network requests, reduce latency, and provide a snappy user experience using Riverpod's built-in caching and Isar local storage.
 
-## 1. Riverpod In-Memory Caching (keepAlive)
-By default, auto-dispose providers destroy their state when nobody is listening. If you want to cache the data for a specific duration, use `keepAlive()` combined with a timer.
+Reduce repeated work and make screens feel instant. Cache at the closest sensible layer:
+controller/provider for short-lived UI state, Isar for durable app data, and simple app
+preferences for small settings.
+
+## Choose The Cache Level
+
+| Data type | Preferred cache |
+|---|---|
+| Screen state while navigating back | Controller/provider memory |
+| API result that can be reused for minutes | In-memory cache with TTL |
+| Durable user/business data | Isar or existing local database helper |
+| Settings/location choice | SharedPreferences or existing preferences helper |
+| Computed calculator result | Memoize only if calculation is expensive or repeated |
+
+## In-Memory TTL Pattern
+
+Use a timestamp, not just a stored value. A stale value without a TTL becomes a hidden bug.
 
 ```dart
-@riverpod
-Future<User> fetchUser(FetchUserRef ref, String userId) async {
-  // Keep the data alive for 5 minutes after the last listener is removed
-  final link = ref.keepAlive();
-  final timer = Timer(const Duration(minutes: 5), () {
-    link.close(); // Destroy state after 5 mins
-  });
+class CachedValue<T> {
+  const CachedValue(this.value, this.fetchedAt);
 
-  ref.onDispose(() => timer.cancel());
+  final T value;
+  final DateTime fetchedAt;
 
-  return ref.watch(userRepositoryProvider).getUser(userId);
+  bool isFresh(Duration ttl) => DateTime.now().difference(fetchedAt) < ttl;
 }
 ```
 
-## 2. The Stale-While-Revalidate Pattern
-Show cached data immediately from local storage (Isar), while simultaneously fetching fresh data from the network in the background to update the cache.
+For Riverpod generated providers, use `ref.keepAlive()` with a timer when the cache should
+survive temporary navigation away from the screen.
 
 ```dart
 @riverpod
-Stream<List<Post>> posts(PostsRef ref) async* {
-  final repo = ref.watch(postRepositoryProvider);
-  
-  // 1. Yield Stale Data (Instant)
-  final localData = await repo.getLocalPosts();
-  if (localData.isNotEmpty) {
-    yield localData; 
+Future<WeatherModel> weather(WeatherRef ref, String cityId) async {
+  final link = ref.keepAlive();
+  final timer = Timer(const Duration(minutes: 10), link.close);
+  ref.onDispose(timer.cancel);
+
+  return ref.watch(weatherServiceProvider).fetchWeather(cityId);
+}
+```
+
+## Stale-While-Revalidate
+
+Show local data first, then refresh in the background and update the store.
+
+```dart
+Stream<List<AdModel>> watchAds(AdRepository repo) async* {
+  final localAds = await repo.getLocalAds();
+  if (localAds.isNotEmpty) {
+    yield localAds;
   }
 
-  // 2. Revalidate (Background Network Request)
-  final freshData = await repo.fetchRemotePosts();
-  await repo.saveLocalPosts(freshData);
-  
-  // 3. Yield Fresh Data
-  yield freshData;
+  final freshAds = await repo.fetchRemoteAds();
+  await repo.saveLocalAds(freshAds);
+  yield freshAds;
 }
 ```
 
-## Checklist for AI
-- [ ] Is `ref.keepAlive()` used correctly with a `Timer` to prevent memory leaks?
-- [ ] For critical data, is the Stale-While-Revalidate pattern used to avoid showing loading spinners to the user?
+## Repository Rules
+
+- The UI should ask a controller/provider for data.
+- The controller/provider asks a service or repository.
+- The service/repository owns cache freshness decisions.
+- Never duplicate cache logic in multiple pages.
+- Add a manual refresh path for user-visible data such as weather, prices, ads, and dashboards.
+
+## Failure Behavior
+
+- If refresh fails and cached data exists, show cached data plus a non-blocking error/refresh state.
+- If refresh fails and no cached data exists, show a proper empty/error state.
+- Do not silently swallow refresh errors in debug builds; log enough context to diagnose.
+
+## Checklist For AI
+
+- [ ] Is there a clear TTL or invalidation rule?
+- [ ] Is cache logic centralized in a service/repository/controller rather than copied in UI?
+- [ ] Does the screen show cached data before network refresh when possible?
+- [ ] Does manual refresh bypass or update the cache?
+- [ ] Are stale data and refresh errors represented honestly in the UI state?

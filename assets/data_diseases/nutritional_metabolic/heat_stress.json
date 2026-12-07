@@ -154,6 +154,16 @@
     {
       "path": "assets/data_diseases/nutritional_metabolic/images/heat_stress/5.jpg",
       "label": "دجاجة تفتح منقارها وتلهث، وهي علامة شائعة لمحاولة التخلص من الحرارة الزائدة."
+    },
+    {
+      "id": "heat_stress_img_6",
+      "path": "assets/data_diseases/nutritional_metabolic/images/heat_stress/6.jpg",
+      "label": "الإجهاد الحراري - رقاد وتباعد الأجنحة لإخراج الحرارة الزائدة"
+    },
+    {
+      "id": "heat_stress_img_7",
+      "path": "assets/data_diseases/nutritional_metabolic/images/heat_stress/7.jpg",
+      "label": "الإجهاد الحراري - نهجان وفتح المنقار واستلقاء بداري التسمين على الفرشة"
     }
   ],
   "severity": "شديد جداً",

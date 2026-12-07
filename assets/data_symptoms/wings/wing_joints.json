@@ -2,7 +2,13 @@
   "id": "wing_joints",
   "label": "مفاصل الجناح",
   "description": "خريطة سريعة للأمراض التي قد تظهر علاماتها على مفاصل الجناح مثل الكتف والكوع والرسغ، خصوصا عند وجود تورم أو ألم أو ضعف استخدام الجناح.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "wing_joints",
+      "label": "مفاصل الجناح",
+      "path": "assets/images/wings/wing_joints/normal_wing_joints.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "staphylococcosis_wing_joints",
@@ -25,7 +31,32 @@
         "contagious": true,
         "incubation_period": "غالبا عدة أيام بعد الجروح أو بعد انتشار العدوى في الدم."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/1.jpg",
+          "label": "التهاب مفاصل بكتيري - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/2.jpg",
+          "label": "التهاب مفاصل بكتيري - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/3.jpg",
+          "label": "التهاب مفاصل بكتيري - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/4.jpg",
+          "label": "التهاب مفاصل بكتيري - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/5.jpg",
+          "label": "التهاب مفاصل بكتيري - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/6.jpg",
+          "label": "التهاب مفاصل بكتيري - صورة 6"
+        }
+      ]
     },
     {
       "id": "viral_arthritis_wing_joints",
@@ -48,7 +79,32 @@
         "contagious": true,
         "incubation_period": "عدة أيام إلى أسابيع حسب العمر والمناعة ومصدر العدوى."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/1.jpg",
+          "label": "التهاب المفاصل الفيروسي - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/2.jpg",
+          "label": "التهاب المفاصل الفيروسي - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/3.jpg",
+          "label": "التهاب المفاصل الفيروسي - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/4.jpg",
+          "label": "التهاب المفاصل الفيروسي - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/5.jpg",
+          "label": "التهاب المفاصل الفيروسي - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/6.jpg",
+          "label": "التهاب المفاصل الفيروسي - صورة 6"
+        }
+      ]
     },
     {
       "id": "mycoplasma_wing_joints",
@@ -71,7 +127,32 @@
         "contagious": true,
         "incubation_period": "غالبا من عدة أيام إلى أسبوعين حسب شدة العدوى والإجهاد."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/1.jpg",
+          "label": "ميكوبلازما مع التهاب مفاصل - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/2.jpg",
+          "label": "ميكوبلازما مع التهاب مفاصل - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/4.jpg",
+          "label": "ميكوبلازما مع التهاب مفاصل - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/6.jpg",
+          "label": "ميكوبلازما مع التهاب مفاصل - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/7.jpg",
+          "label": "ميكوبلازما مع التهاب مفاصل - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/8.jpg",
+          "label": "ميكوبلازما مع التهاب مفاصل - صورة 6"
+        }
+      ]
     }
   ]
 }

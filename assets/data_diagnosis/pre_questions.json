@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 3,
   "id": "broiler_pre_questions",
   "name": "الأسئلة الأولية لتشخيص بداري التسمين",
   "purpose": "أسئلة قصيرة قبل اختيار الأعراض لتحديد عمر القطيع ونمط المشكلة وترجيح الأمراض ومجموعات الأعراض المناسبة في بداري التسمين.",
@@ -351,8 +351,8 @@
     {
       "id": "main_problem",
       "order": 2,
-      "question": "إيه المشكلة الأساسية اللي لاحظتها؟",
-      "short_label": "المشكلة",
+      "question": "إيه أكتر مشكلة ظاهرة دلوقتي في القطيع؟ (اختار 1 أو 2)",
+      "short_label": "المشكلة الرئيسية",
       "type": "multi_choice",
       "required": true,
       "affects": [
@@ -585,6 +585,36 @@
             }
           ],
           "next_recommended_group": "general"
+        },
+        {
+          "id": "reproductive",
+          "label": "مشاكل بيض أو جهاز تناسلي (بياض/أمهات)",
+          "boost_diseases": [
+            {
+              "disease_id": "egg_drop_syndrome",
+              "boost": 0.25
+            },
+            {
+              "disease_id": "egg_peritonitis",
+              "boost": 0.25
+            },
+            {
+              "disease_id": "salpingitis",
+              "boost": 0.25
+            },
+            {
+              "disease_id": "egg_binding_prolapse",
+              "boost": 0.25
+            }
+          ],
+          "lower_diseases": [],
+          "boost_symptom_groups": [
+            {
+              "group_id": "reproductive",
+              "boost": 0.4
+            }
+          ],
+          "hint": "يوجه الأعراض مباشرة لمشاكل القشرة وإنتاج البيض والمجمع."
         }
       ]
     },
@@ -872,7 +902,7 @@
     {
       "id": "vaccination_status",
       "order": 5,
-      "question": "برنامج التحصين عامل إزاي؟",
+      "question": "حالة التحصينات في القطيع؟ (اختياري)",
       "short_label": "التحصين",
       "type": "single_choice",
       "required": false,
@@ -966,8 +996,8 @@
     {
       "id": "environment_trigger",
       "order": 6,
-      "question": "فيه عامل واضح قبل ظهور المشكلة؟",
-      "short_label": "العامل",
+      "question": "هل حصل سبب واضح قبل المشكلة؟ (اختياري - تقدر تتخطاه)",
+      "short_label": "السبب البيئي",
       "type": "multi_choice",
       "required": false,
       "affects": [

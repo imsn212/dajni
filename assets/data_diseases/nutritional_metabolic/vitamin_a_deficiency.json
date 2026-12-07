@@ -152,24 +152,39 @@
       "notes": "يُفضل استخدام مستحضر ثابت ومخصص للدواجن. يمكن استخدام المستحضرات القابلة للذوبان في الماء لتحقيق استجابة أسرع. يجب حساب إجمالي فيتامين أ القادم من العلف والمكملات لتجنب الجرعات الزائدة والتسمم."
     }
   ],
-  "images": 
-  [
-
-
-  {
-    "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/1.jpg",
-    "label": "التهاب ملتحمة العين مع تراكم إفرازات صفراء متجبنة داخل العين، من العلامات المميزة لنقص فيتامين أ."
-  },
-  {
-    "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/2.jpg",
-    "label": "تورم الجفون والتهاب ملتحمة العين مع وجود إفرازات وتغيرات حول العين."
-  },
-  {
-    "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/3.jpg",
-    "label": "تغيرات عينية مصاحبة لنقص فيتامين أ، تشمل تراكم الإفرازات المتجبنة والتهاب العين، مع عتامة واضحة في قرنية طائر آخر."
-  }
-
-
+  "images": [
+    {
+      "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/1.jpg",
+      "label": "التهاب ملتحمة العين مع تراكم إفرازات صفراء متجبنة داخل العين، من العلامات المميزة لنقص فيتامين أ."
+    },
+    {
+      "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/2.jpg",
+      "label": "تورم الجفون والتهاب ملتحمة العين مع وجود إفرازات وتغيرات حول العين."
+    },
+    {
+      "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/3.jpg",
+      "label": "تغيرات عينية مصاحبة لنقص فيتامين أ، تشمل تراكم الإفرازات المتجبنة والتهاب العين، مع عتامة واضحة في قرنية طائر آخر."
+    },
+    {
+      "id": "vitamin_a_deficiency_img_4",
+      "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/1.png",
+      "label": "نقص فيتامين أ - صورة 4"
+    },
+    {
+      "id": "vitamin_a_deficiency_img_5",
+      "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/2.png",
+      "label": "نقص فيتامين أ - صورة 5"
+    },
+    {
+      "id": "vitamin_a_deficiency_img_6",
+      "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/6.jpg",
+      "label": "نقص فيتامين أ - التهاب والتصاق الجفون مع إفرازات متجبنة بالعين"
+    },
+    {
+      "id": "vitamin_a_deficiency_img_7",
+      "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/7.jpg",
+      "label": "نقص فيتامين أ - بثور بيضاء صغيرة منتظمة على بطانة المريء بالتشريح"
+    }
   ],
   "severity": "متوسطة إلى شديدة حسب درجة النقص وعمر الطيور ومدة استمراره. قد يؤدي النقص الحاد في الكتاكيت إلى ضعف شديد ونفوق، بينما يسبب النقص المزمن في الطيور البالغة تدهورًا تدريجيًا في الحالة العامة والإنتاج.",
   "contagious": false,

@@ -2,7 +2,13 @@
   "id": "flight_muscles",
   "label": "عضلات الطيران",
   "description": "خريطة سريعة للأمراض التي قد يظهر أثرها على عضلات الطيران أو عضلات الصدر والجناح، مثل الضعف العضلي أو الشحوب أو النزيف.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "flight_muscles",
+      "label": "عضلات الطيران والصدر",
+      "path": "assets/images/wings/flight_muscles/normal_flight_muscles.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "vitamin_e_deficiency_flight_muscles",
@@ -25,7 +31,32 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة؛ تظهر العلامات حسب مدة النقص وشدة الإجهاد التأكسدي."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_e_deficiency/1.jpg",
+          "label": "نقص فيتامين هـ والسيلينيوم - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_e_deficiency/2.jpg",
+          "label": "نقص فيتامين هـ والسيلينيوم - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_e_deficiency/3.jpg",
+          "label": "نقص فيتامين هـ والسيلينيوم - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_e_deficiency/4.jpg",
+          "label": "نقص فيتامين هـ والسيلينيوم - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_e_deficiency/5.jpg",
+          "label": "نقص فيتامين هـ والسيلينيوم - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_e_deficiency/6.jpg",
+          "label": "نقص فيتامين هـ والسيلينيوم - صورة 6"
+        }
+      ]
     },
     {
       "id": "chicken_anemia_flight_muscles",
@@ -48,7 +79,32 @@
         "contagious": true,
         "incubation_period": "غالبا من أسبوع إلى أسبوعين حسب العمر والمناعة."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/1.jpg",
+          "label": "فقر الدم المعدي - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/2.jpg",
+          "label": "فقر الدم المعدي - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/3.jpg",
+          "label": "فقر الدم المعدي - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/4.jpg",
+          "label": "فقر الدم المعدي - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/5.jpg",
+          "label": "فقر الدم المعدي - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/6.jpg",
+          "label": "فقر الدم المعدي - صورة 6"
+        }
+      ]
     },
     {
       "id": "gumboro_flight_muscles",
@@ -71,7 +127,32 @@
         "contagious": true,
         "incubation_period": "غالبا يومان إلى ثلاثة أيام."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/1.jpg",
+          "label": "جمبورو مع نزيف عضلي - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/2.jpg",
+          "label": "جمبورو مع نزيف عضلي - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/3.jpg",
+          "label": "جمبورو مع نزيف عضلي - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/4.jpg",
+          "label": "جمبورو مع نزيف عضلي - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/5.jpg",
+          "label": "جمبورو مع نزيف عضلي - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/6.jpg",
+          "label": "جمبورو مع نزيف عضلي - صورة 6"
+        }
+      ]
     },
     {
       "id": "avian_influenza_flight_muscles",
@@ -94,7 +175,32 @@
         "contagious": true,
         "incubation_period": "غالبا من يومين إلى سبعة أيام حسب العترة والجرعة والمناعة."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/respiratory/images/avian_influenza/1.jpg",
+          "label": "إنفلونزا الطيور مع نزيف عضلي - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/avian_influenza/2.jpg",
+          "label": "إنفلونزا الطيور مع نزيف عضلي - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/avian_influenza/3.jpg",
+          "label": "إنفلونزا الطيور مع نزيف عضلي - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/avian_influenza/4.jpg",
+          "label": "إنفلونزا الطيور مع نزيف عضلي - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/avian_influenza/5.jpg",
+          "label": "إنفلونزا الطيور مع نزيف عضلي - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/avian_influenza/6.jpg",
+          "label": "إنفلونزا الطيور مع نزيف عضلي - صورة 6"
+        }
+      ]
     }
   ]
 }

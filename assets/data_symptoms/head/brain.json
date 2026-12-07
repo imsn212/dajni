@@ -103,7 +103,32 @@
         "contagious": true,
         "incubation_period": "أسابيع إلى أشهر"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nervous/images/marek/1.jpg",
+          "label": "مرض ماريك والأعراض العصبية - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/2.jpg",
+          "label": "مرض ماريك والأعراض العصبية - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/3.jpg",
+          "label": "مرض ماريك والأعراض العصبية - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/4.jpg",
+          "label": "مرض ماريك والأعراض العصبية - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/5.jpg",
+          "label": "مرض ماريك والأعراض العصبية - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/6.jpg",
+          "label": "مرض ماريك والأعراض العصبية - صورة 6"
+        }
+      ]
     },
     {
       "id": "newcastle_brain",
@@ -126,7 +151,32 @@
         "contagious": true,
         "incubation_period": "2 - 15 يوم"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/1.jpg",
+          "label": "النيوكاسل والأعراض العصبية - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/3.jpg",
+          "label": "النيوكاسل والأعراض العصبية - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/4.jpg",
+          "label": "النيوكاسل والأعراض العصبية - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/5.jpg",
+          "label": "النيوكاسل والأعراض العصبية - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/6.jpg",
+          "label": "النيوكاسل والأعراض العصبية - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/7.jpg",
+          "label": "النيوكاسل والأعراض العصبية - صورة 6"
+        }
+      ]
     },
     {
       "id": "botulism_brain",
@@ -149,7 +199,12 @@
         "contagious": false,
         "incubation_period": "ساعات إلى أيام"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nervous/images/botulism/1.jpg",
+          "label": "التسمم السجقي والشلل الرخو - صورة 1"
+        }
+      ]
     },
     {
       "id": "sodium_toxicosis_brain",
@@ -172,7 +227,32 @@
         "contagious": false,
         "incubation_period": "ساعات إلى أيام حسب التعرض"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nervous/images/sodium_toxicosis/1.jpg",
+          "label": "تسمم الملح والأعراض العصبية - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/sodium_toxicosis/2.jpg",
+          "label": "تسمم الملح والأعراض العصبية - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/sodium_toxicosis/3.jpg",
+          "label": "تسمم الملح والأعراض العصبية - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/sodium_toxicosis/4.jpg",
+          "label": "تسمم الملح والأعراض العصبية - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/sodium_toxicosis/5.jpg",
+          "label": "تسمم الملح والأعراض العصبية - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/sodium_toxicosis/6.jpg",
+          "label": "تسمم الملح والأعراض العصبية - صورة 6"
+        }
+      ]
     }
   ]
 }

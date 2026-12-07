@@ -16,8 +16,14 @@
       "question_text": "هل النفوق ظهر فجأة وبنسبة مرتفعة خلال وقت قصير؟",
       "category": "mortality",
       "base_weight": 10,
-      "age_days_range": { "min": 1, "max": 700 },
-      "age_weeks_range": { "min": 1, "max": 100 },
+      "age_days_range": {
+        "min": 1,
+        "max": 700
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 100
+      },
       "visible_cues": [
         "زيادة نفوق خلال ساعات أو يوم واحد",
         "طيور نافقة بحالة جسم جيدة أحيانا",
@@ -28,8 +34,14 @@
         {
           "disease_id": "avian_influenza",
           "strength": 10,
-          "age_days_range": { "min": 1, "max": 700 },
-          "age_weeks_range": { "min": 1, "max": 100 },
+          "age_days_range": {
+            "min": 1,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 100
+          },
           "age_note": "قد يظهر في كل الأعمار، ويترجح مع نفوق سريع وزرقة أو تورم أو نزف عام.",
           "when_to_suspect": [
             "نفوق مفاجئ مرتفع",
@@ -51,8 +63,14 @@
         {
           "disease_id": "newcastle",
           "strength": 9,
-          "age_days_range": { "min": 1, "max": 700 },
-          "age_weeks_range": { "min": 1, "max": 100 },
+          "age_days_range": {
+            "min": 1,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 100
+          },
           "age_note": "كل الأعمار معرضة حسب التحصين والضغط الوبائي.",
           "when_to_suspect": [
             "نفوق سريع مع أعراض تنفسية",
@@ -74,8 +92,14 @@
         {
           "disease_id": "pasteurella",
           "strength": 8,
-          "age_days_range": { "min": 28, "max": 700 },
-          "age_weeks_range": { "min": 4, "max": 100 },
+          "age_days_range": {
+            "min": 28,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 4,
+            "max": 100
+          },
           "age_note": "أهم في الأعمار الأكبر والبياض والأمهات، وقد يظهر كنفوق مفاجئ جدا.",
           "when_to_suspect": [
             "نفوق مفاجئ في طيور بحالة جسم جيدة",
@@ -97,8 +121,14 @@
         {
           "disease_id": "heat_stress",
           "strength": 8,
-          "age_days_range": { "min": 14, "max": 49 },
-          "age_weeks_range": { "min": 2, "max": 7 },
+          "age_days_range": {
+            "min": 14,
+            "max": 49
+          },
+          "age_weeks_range": {
+            "min": 2,
+            "max": 7
+          },
           "age_note": "يزيد في بداري التسمين الأكبر نسبيا مع ارتفاع الحرارة والكثافة.",
           "when_to_suspect": [
             "نفوق وقت الحر أو بعد موجة حرارة",
@@ -120,8 +150,14 @@
         {
           "disease_id": "necrotic_enteritis",
           "strength": 7,
-          "age_days_range": { "min": 14, "max": 35 },
-          "age_weeks_range": { "min": 2, "max": 5 },
+          "age_days_range": {
+            "min": 14,
+            "max": 35
+          },
+          "age_weeks_range": {
+            "min": 2,
+            "max": 5
+          },
           "age_note": "شائع في بداري التسمين عمر 2 إلى 5 أسابيع، خاصة بعد كوكسيديا أو خلل علف.",
           "when_to_suspect": [
             "زيادة نفوق مفاجئة في عمر 2 إلى 5 أسابيع",
@@ -146,7 +182,10 @@
           "id": "cyanosis_or_head_swelling",
           "question": "هل يوجد زرقة في العرف أو تورم في الرأس أو نزف عام؟",
           "yes_boost": [
-            { "disease_id": "avian_influenza", "boost": 0.30 }
+            {
+              "disease_id": "avian_influenza",
+              "boost": 0.3
+            }
           ],
           "no_penalty": []
         },
@@ -154,7 +193,10 @@
           "id": "green_diarrhea_nervous",
           "question": "هل يوجد إسهال أخضر أو التواء رقبة أو شلل؟",
           "yes_boost": [
-            { "disease_id": "newcastle", "boost": 0.30 }
+            {
+              "disease_id": "newcastle",
+              "boost": 0.3
+            }
           ],
           "no_penalty": []
         },
@@ -162,10 +204,16 @@
           "id": "heat_wave_context",
           "question": "هل النفوق مرتبط بساعات حرارة عالية ولهاث وفرد أجنحة؟",
           "yes_boost": [
-            { "disease_id": "heat_stress", "boost": 0.30 }
+            {
+              "disease_id": "heat_stress",
+              "boost": 0.3
+            }
           ],
           "no_penalty": [
-            { "disease_id": "heat_stress", "penalty": -0.10 }
+            {
+              "disease_id": "heat_stress",
+              "penalty": -0.1
+            }
           ]
         }
       ]
@@ -176,8 +224,14 @@
       "question_text": "هل الطيور النافقة تبدو ممتلئة أو بحالة جسم جيدة قبل النفوق؟",
       "category": "mortality",
       "base_weight": 8,
-      "age_days_range": { "min": 14, "max": 700 },
-      "age_weeks_range": { "min": 2, "max": 100 },
+      "age_days_range": {
+        "min": 14,
+        "max": 700
+      },
+      "age_weeks_range": {
+        "min": 2,
+        "max": 100
+      },
       "visible_cues": [
         "طيور نافقة بدون هزال واضح",
         "نفوق مفاجئ قبل ظهور أعراض طويلة",
@@ -188,8 +242,14 @@
         {
           "disease_id": "ascites",
           "strength": 8,
-          "age_days_range": { "min": 21, "max": 49 },
-          "age_weeks_range": { "min": 3, "max": 7 },
+          "age_days_range": {
+            "min": 21,
+            "max": 49
+          },
+          "age_weeks_range": {
+            "min": 3,
+            "max": 7
+          },
           "age_note": "يزيد في بداري التسمين سريعة النمو من عمر 3 أسابيع فأكثر.",
           "when_to_suspect": [
             "نفوق في طيور كبيرة أو سريعة النمو",
@@ -211,8 +271,14 @@
         {
           "disease_id": "pasteurella",
           "strength": 8,
-          "age_days_range": { "min": 28, "max": 700 },
-          "age_weeks_range": { "min": 4, "max": 100 },
+          "age_days_range": {
+            "min": 28,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 4,
+            "max": 100
+          },
           "age_note": "يظهر أكثر في الأعمار الأكبر والبياض والأمهات.",
           "when_to_suspect": [
             "نفوق مفاجئ في طيور تبدو سليمة",
@@ -234,8 +300,14 @@
         {
           "disease_id": "heat_stress",
           "strength": 7,
-          "age_days_range": { "min": 14, "max": 49 },
-          "age_weeks_range": { "min": 2, "max": 7 },
+          "age_days_range": {
+            "min": 14,
+            "max": 49
+          },
+          "age_weeks_range": {
+            "min": 2,
+            "max": 7
+          },
           "age_note": "يزداد مع الوزن والعمر والكثافة.",
           "when_to_suspect": [
             "نفوق طيور كبيرة وقت الحر",
@@ -257,8 +329,14 @@
         {
           "disease_id": "avian_influenza",
           "strength": 7,
-          "age_days_range": { "min": 1, "max": 700 },
-          "age_weeks_range": { "min": 1, "max": 100 },
+          "age_days_range": {
+            "min": 1,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 100
+          },
           "age_note": "كل الأعمار، ويترجح مع نفوق جماعي سريع.",
           "when_to_suspect": [
             "نفوق مفاجئ في عدد كبير",
@@ -283,7 +361,10 @@
           "id": "abdominal_fluid_check",
           "question": "هل يوجد سوائل واضحة داخل البطن أو قلب متضخم؟",
           "yes_boost": [
-            { "disease_id": "ascites", "boost": 0.30 }
+            {
+              "disease_id": "ascites",
+              "boost": 0.3
+            }
           ],
           "no_penalty": []
         },
@@ -291,7 +372,10 @@
           "id": "liver_spots_check",
           "question": "هل توجد نقاط نخر أو نزف صغيرة على الكبد؟",
           "yes_boost": [
-            { "disease_id": "pasteurella", "boost": 0.30 }
+            {
+              "disease_id": "pasteurella",
+              "boost": 0.3
+            }
           ],
           "no_penalty": []
         }
@@ -303,8 +387,14 @@
       "question_text": "هل النفوق بدأ في أول أسبوع من عمر الكتاكيت؟",
       "category": "mortality",
       "base_weight": 9,
-      "age_days_range": { "min": 1, "max": 7 },
-      "age_weeks_range": { "min": 1, "max": 1 },
+      "age_days_range": {
+        "min": 1,
+        "max": 7
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 1
+      },
       "visible_cues": [
         "نفوق بعد الاستقبال مباشرة",
         "كتاكيت ضعيفة أو متجمعة",
@@ -315,8 +405,14 @@
         {
           "disease_id": "omphalitis_yolk_sac",
           "strength": 10,
-          "age_days_range": { "min": 1, "max": 7 },
-          "age_weeks_range": { "min": 1, "max": 1 },
+          "age_days_range": {
+            "min": 1,
+            "max": 7
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 1
+          },
           "age_note": "أقوى احتمال في الأيام الأولى مع سرة أو كيس مح.",
           "when_to_suspect": [
             "نفوق مبكر بعد الاستقبال",
@@ -338,8 +434,14 @@
         {
           "disease_id": "salmonella",
           "strength": 8,
-          "age_days_range": { "min": 1, "max": 21 },
-          "age_weeks_range": { "min": 1, "max": 3 },
+          "age_days_range": {
+            "min": 1,
+            "max": 21
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 3
+          },
           "age_note": "مهم في أول 3 أسابيع، خصوصا مع مصدر كتاكيت أو فقس مشكوك.",
           "when_to_suspect": [
             "نفوق في الكتاكيت",
@@ -361,8 +463,14 @@
         {
           "disease_id": "aspergillosis",
           "strength": 7,
-          "age_days_range": { "min": 1, "max": 21 },
-          "age_weeks_range": { "min": 1, "max": 3 },
+          "age_days_range": {
+            "min": 1,
+            "max": 21
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 3
+          },
           "age_note": "أهم في الكتاكيت الصغيرة مع فقاسة أو فرشة أو علف ملوث بالفطريات.",
           "when_to_suspect": [
             "صعوبة تنفس في أول العمر",
@@ -384,8 +492,14 @@
         {
           "disease_id": "heat_stress",
           "strength": 5,
-          "age_days_range": { "min": 1, "max": 7 },
-          "age_weeks_range": { "min": 1, "max": 1 },
+          "age_days_range": {
+            "min": 1,
+            "max": 7
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 1
+          },
           "age_note": "في التحضين قد يكون النفوق بسبب حرارة غير مناسبة أو سوء توزيع.",
           "when_to_suspect": [
             "كتاكيت متجمعة تحت الدفاية أو بعيدة عنها",
@@ -410,17 +524,26 @@
           "id": "navel_yolk_check",
           "question": "هل توجد سرة ملتهبة أو كيس مح غير ممتص؟",
           "yes_boost": [
-            { "disease_id": "omphalitis_yolk_sac", "boost": 0.35 }
+            {
+              "disease_id": "omphalitis_yolk_sac",
+              "boost": 0.35
+            }
           ],
           "no_penalty": [
-            { "disease_id": "omphalitis_yolk_sac", "penalty": -0.15 }
+            {
+              "disease_id": "omphalitis_yolk_sac",
+              "penalty": -0.15
+            }
           ]
         },
         {
           "id": "early_respiratory_fungal_check",
           "question": "هل يوجد صعوبة تنفس في كتاكيت صغيرة مع فرشة أو فقاسة مشكوك فيها؟",
           "yes_boost": [
-            { "disease_id": "aspergillosis", "boost": 0.30 }
+            {
+              "disease_id": "aspergillosis",
+              "boost": 0.3
+            }
           ],
           "no_penalty": []
         }
@@ -432,8 +555,14 @@
       "question_text": "هل النفوق مصحوب بإسهال دموي أو بقع دم في الفرشة؟",
       "category": "mortality",
       "base_weight": 8,
-      "age_days_range": { "min": 10, "max": 49 },
-      "age_weeks_range": { "min": 2, "max": 7 },
+      "age_days_range": {
+        "min": 10,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 2,
+        "max": 7
+      },
       "visible_cues": [
         "إسهال أحمر أو بني محمر",
         "خمول وانتفاش ريش",
@@ -444,8 +573,14 @@
         {
           "disease_id": "coccidiosis",
           "strength": 10,
-          "age_days_range": { "min": 14, "max": 42 },
-          "age_weeks_range": { "min": 2, "max": 6 },
+          "age_days_range": {
+            "min": 14,
+            "max": 42
+          },
+          "age_weeks_range": {
+            "min": 2,
+            "max": 6
+          },
           "age_note": "أعلى احتمال في عمر 2 إلى 6 أسابيع مع فرشة رطبة.",
           "when_to_suspect": [
             "إسهال دموي",
@@ -467,8 +602,14 @@
         {
           "disease_id": "necrotic_enteritis",
           "strength": 7,
-          "age_days_range": { "min": 14, "max": 35 },
-          "age_weeks_range": { "min": 2, "max": 5 },
+          "age_days_range": {
+            "min": 14,
+            "max": 35
+          },
+          "age_weeks_range": {
+            "min": 2,
+            "max": 5
+          },
           "age_note": "يظهر غالبا بعد كوكسيديا أو خلل علف في عمر 2 إلى 5 أسابيع.",
           "when_to_suspect": [
             "نفوق مفاجئ مع إسهال بني أو مدمم",
@@ -490,8 +631,14 @@
         {
           "disease_id": "newcastle",
           "strength": 5,
-          "age_days_range": { "min": 1, "max": 700 },
-          "age_weeks_range": { "min": 1, "max": 100 },
+          "age_days_range": {
+            "min": 1,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 100
+          },
           "age_note": "يرتفع إذا كان الدم جزءا من صورة وبائية مع تنفس أو عصبي.",
           "when_to_suspect": [
             "نفوق مع تنفس أو عصبي",
@@ -515,7 +662,10 @@
           "id": "ceca_blood_check",
           "question": "هل يوجد دم واضح في الأعورين أو الأمعاء؟",
           "yes_boost": [
-            { "disease_id": "coccidiosis", "boost": 0.30 }
+            {
+              "disease_id": "coccidiosis",
+              "boost": 0.3
+            }
           ],
           "no_penalty": []
         },
@@ -523,7 +673,10 @@
           "id": "necrotic_membrane_check",
           "question": "هل يوجد غشاء بني أو أصفر على بطانة الأمعاء مع رائحة كريهة؟",
           "yes_boost": [
-            { "disease_id": "necrotic_enteritis", "boost": 0.30 }
+            {
+              "disease_id": "necrotic_enteritis",
+              "boost": 0.3
+            }
           ],
           "no_penalty": []
         }
@@ -535,8 +688,14 @@
       "question_text": "هل النفوق مصحوب بصعوبة تنفس أو زرقة في العرف والدلايات؟",
       "category": "mortality",
       "base_weight": 9,
-      "age_days_range": { "min": 1, "max": 700 },
-      "age_weeks_range": { "min": 1, "max": 100 },
+      "age_days_range": {
+        "min": 1,
+        "max": 700
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 100
+      },
       "visible_cues": [
         "زرقة العرف أو الدلايات",
         "صعوبة تنفس أو خنفرة",
@@ -547,8 +706,14 @@
         {
           "disease_id": "avian_influenza",
           "strength": 10,
-          "age_days_range": { "min": 1, "max": 700 },
-          "age_weeks_range": { "min": 1, "max": 100 },
+          "age_days_range": {
+            "min": 1,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 100
+          },
           "age_note": "كل الأعمار، ويترجح مع نفوق سريع وزرقة ونزف.",
           "when_to_suspect": [
             "زرقة عرف أو دلايات",
@@ -570,8 +735,14 @@
         {
           "disease_id": "newcastle",
           "strength": 8,
-          "age_days_range": { "min": 1, "max": 700 },
-          "age_weeks_range": { "min": 1, "max": 100 },
+          "age_days_range": {
+            "min": 1,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 100
+          },
           "age_note": "يرتفع مع تنفس وعصبي وإسهال أخضر.",
           "when_to_suspect": [
             "صعوبة تنفس وخمول",
@@ -592,8 +763,14 @@
         {
           "disease_id": "infectious_bronchitis",
           "strength": 6,
-          "age_days_range": { "min": 1, "max": 700 },
-          "age_weeks_range": { "min": 1, "max": 100 },
+          "age_days_range": {
+            "min": 1,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 100
+          },
           "age_note": "يصيب كل الأعمار، وقد يسبب نفوقا أعلى في الصورة الكلوية أو مع عدوى ثانوية.",
           "when_to_suspect": [
             "عطس وخنفرة منتشرة بسرعة",
@@ -615,8 +792,14 @@
         {
           "disease_id": "mycoplasma",
           "strength": 5,
-          "age_days_range": { "min": 7, "max": 700 },
-          "age_weeks_range": { "min": 1, "max": 100 },
+          "age_days_range": {
+            "min": 7,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 100
+          },
           "age_note": "غالبا مرض مزمن أو متكرر، ويرتفع النفوق إذا تعقد بالإي كولاي.",
           "when_to_suspect": [
             "خنفرة مزمنة",
@@ -641,7 +824,10 @@
           "id": "kidney_urates_respiratory",
           "question": "هل توجد كلى متضخمة أو يورات بيضاء مع الأعراض التنفسية؟",
           "yes_boost": [
-            { "disease_id": "infectious_bronchitis", "boost": 0.25 }
+            {
+              "disease_id": "infectious_bronchitis",
+              "boost": 0.25
+            }
           ],
           "no_penalty": []
         },
@@ -649,8 +835,14 @@
           "id": "air_sac_e_coli_complication",
           "question": "هل توجد أكياس هوائية معتمة أو ترسبات حول القلب أو الكبد؟",
           "yes_boost": [
-            { "disease_id": "mycoplasma", "boost": 0.15 },
-            { "disease_id": "e_coli", "boost": 0.25 }
+            {
+              "disease_id": "mycoplasma",
+              "boost": 0.15
+            },
+            {
+              "disease_id": "e_coli",
+              "boost": 0.25
+            }
           ],
           "no_penalty": []
         }
@@ -662,8 +854,14 @@
       "question_text": "هل النفوق تدريجي مع تفاوت أو ضعف نمو في القطيع؟",
       "category": "mortality",
       "base_weight": 6,
-      "age_days_range": { "min": 1, "max": 700 },
-      "age_weeks_range": { "min": 1, "max": 100 },
+      "age_days_range": {
+        "min": 1,
+        "max": 700
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 100
+      },
       "visible_cues": [
         "تفاوت واضح في الأحجام",
         "نفوق قليل لكنه مستمر",
@@ -674,8 +872,14 @@
         {
           "disease_id": "mycotoxicosis",
           "strength": 8,
-          "age_days_range": { "min": 1, "max": 49 },
-          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_days_range": {
+            "min": 1,
+            "max": 49
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 7
+          },
           "age_note": "قد يظهر في أي عمر حسب العلف ومدة التعرض.",
           "when_to_suspect": [
             "ضعف نمو وتفاوت",
@@ -697,8 +901,14 @@
         {
           "disease_id": "e_coli",
           "strength": 7,
-          "age_days_range": { "min": 1, "max": 49 },
-          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_days_range": {
+            "min": 1,
+            "max": 49
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 7
+          },
           "age_note": "يظهر في بداري التسمين مع سوء مياه أو تهوية أو عدوى تنفسية أو كبت مناعة.",
           "when_to_suspect": [
             "نفوق تدريجي أو متزايد",
@@ -720,8 +930,14 @@
         {
           "disease_id": "chicken_anemia",
           "strength": 7,
-          "age_days_range": { "min": 7, "max": 28 },
-          "age_weeks_range": { "min": 1, "max": 4 },
+          "age_days_range": {
+            "min": 7,
+            "max": 28
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 4
+          },
           "age_note": "أهم في الكتاكيت الصغيرة عندما تكون المناعة الأمية غير كافية.",
           "when_to_suspect": [
             "شحوب وضعف",
@@ -743,8 +959,14 @@
         {
           "disease_id": "leukosis",
           "strength": 5,
-          "age_days_range": { "min": 112, "max": 700 },
-          "age_weeks_range": { "min": 16, "max": 100 },
+          "age_days_range": {
+            "min": 112,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 16,
+            "max": 100
+          },
           "age_note": "يخص غالبا الأعمار الكبيرة والبياض والأمهات وليس بداري التسمين الصغيرة.",
           "when_to_suspect": [
             "نفوق تدريجي في طيور أكبر عمرا",
@@ -769,7 +991,10 @@
           "id": "feed_batch_history",
           "question": "هل بدأ الضعف أو النفوق بعد علف أو خامة جديدة؟",
           "yes_boost": [
-            { "disease_id": "mycotoxicosis", "boost": 0.25 }
+            {
+              "disease_id": "mycotoxicosis",
+              "boost": 0.25
+            }
           ],
           "no_penalty": []
         },
@@ -777,7 +1002,10 @@
           "id": "polyserositis_check",
           "question": "هل توجد ترسبات حول القلب أو الكبد أو التهاب أكياس هوائية؟",
           "yes_boost": [
-            { "disease_id": "e_coli", "boost": 0.30 }
+            {
+              "disease_id": "e_coli",
+              "boost": 0.3
+            }
           ],
           "no_penalty": []
         }
@@ -789,8 +1017,14 @@
       "question_text": "هل النفوق واضح في عمر 3 إلى 6 أسابيع؟",
       "category": "mortality",
       "base_weight": 7,
-      "age_days_range": { "min": 21, "max": 42 },
-      "age_weeks_range": { "min": 3, "max": 6 },
+      "age_days_range": {
+        "min": 21,
+        "max": 42
+      },
+      "age_weeks_range": {
+        "min": 3,
+        "max": 6
+      },
       "visible_cues": [
         "نفوق في منتصف دورة التسمين",
         "تزامن مع تحصينات أو كوكسيديا أو تغيير علف",
@@ -801,8 +1035,14 @@
         {
           "disease_id": "gumboro",
           "strength": 9,
-          "age_days_range": { "min": 21, "max": 42 },
-          "age_weeks_range": { "min": 3, "max": 6 },
+          "age_days_range": {
+            "min": 21,
+            "max": 42
+          },
+          "age_weeks_range": {
+            "min": 3,
+            "max": 6
+          },
           "age_note": "العمر الكلاسيكي لظهور جمبورو في القطعان الحساسة.",
           "when_to_suspect": [
             "خمول وانتفاش ريش",
@@ -824,8 +1064,14 @@
         {
           "disease_id": "coccidiosis",
           "strength": 8,
-          "age_days_range": { "min": 14, "max": 42 },
-          "age_weeks_range": { "min": 2, "max": 6 },
+          "age_days_range": {
+            "min": 14,
+            "max": 42
+          },
+          "age_weeks_range": {
+            "min": 2,
+            "max": 6
+          },
           "age_note": "شائع في هذا العمر مع الفرشة الرطبة ودورة الكوكسيديا.",
           "when_to_suspect": [
             "إسهال دموي أو بني",
@@ -847,8 +1093,14 @@
         {
           "disease_id": "necrotic_enteritis",
           "strength": 8,
-          "age_days_range": { "min": 14, "max": 35 },
-          "age_weeks_range": { "min": 2, "max": 5 },
+          "age_days_range": {
+            "min": 14,
+            "max": 35
+          },
+          "age_weeks_range": {
+            "min": 2,
+            "max": 5
+          },
           "age_note": "من أهم أسباب النفوق المفاجئ في منتصف دورة التسمين.",
           "when_to_suspect": [
             "نفوق مفاجئ",
@@ -870,8 +1122,14 @@
         {
           "disease_id": "ascites",
           "strength": 7,
-          "age_days_range": { "min": 21, "max": 49 },
-          "age_weeks_range": { "min": 3, "max": 7 },
+          "age_days_range": {
+            "min": 21,
+            "max": 49
+          },
+          "age_weeks_range": {
+            "min": 3,
+            "max": 7
+          },
           "age_note": "يزداد مع النمو السريع والبرد أو التهوية الضعيفة.",
           "when_to_suspect": [
             "طيور كبيرة أو سريعة النمو",
@@ -896,7 +1154,10 @@
           "id": "bursa_age_check",
           "question": "هل غدة فابريشيوس متضخمة أو نازفة أو ضامرة؟",
           "yes_boost": [
-            { "disease_id": "gumboro", "boost": 0.35 }
+            {
+              "disease_id": "gumboro",
+              "boost": 0.35
+            }
           ],
           "no_penalty": []
         },
@@ -904,7 +1165,10 @@
           "id": "abdomen_fluid_midcycle",
           "question": "هل يوجد سوائل في البطن مع طيور كبيرة وسريعة النمو؟",
           "yes_boost": [
-            { "disease_id": "ascites", "boost": 0.30 }
+            {
+              "disease_id": "ascites",
+              "boost": 0.3
+            }
           ],
           "no_penalty": []
         }
@@ -916,8 +1180,14 @@
       "question_text": "هل بدأ النفوق بعد تغيير مياه أو علف أو ظهور علف فاسد؟",
       "category": "mortality",
       "base_weight": 7,
-      "age_days_range": { "min": 1, "max": 49 },
-      "age_weeks_range": { "min": 1, "max": 7 },
+      "age_days_range": {
+        "min": 1,
+        "max": 49
+      },
+      "age_weeks_range": {
+        "min": 1,
+        "max": 7
+      },
       "visible_cues": [
         "تزامن النفوق مع دفعة علف أو مصدر مياه جديد",
         "عطش أو فرشة مبتلة أحيانا",
@@ -928,8 +1198,14 @@
         {
           "disease_id": "sodium_toxicosis",
           "strength": 9,
-          "age_days_range": { "min": 1, "max": 49 },
-          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_days_range": {
+            "min": 1,
+            "max": 49
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 7
+          },
           "age_note": "قد يظهر في أي عمر عند ملوحة المياه أو خلل الصوديوم أو حرمان الماء.",
           "when_to_suspect": [
             "عطش شديد",
@@ -951,8 +1227,14 @@
         {
           "disease_id": "mycotoxicosis",
           "strength": 8,
-          "age_days_range": { "min": 1, "max": 49 },
-          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_days_range": {
+            "min": 1,
+            "max": 49
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 7
+          },
           "age_note": "حسب جودة العلف ومدة التعرض.",
           "when_to_suspect": [
             "علف رطب أو متزنخ أو سيئ التخزين",
@@ -974,8 +1256,14 @@
         {
           "disease_id": "botulism",
           "strength": 8,
-          "age_days_range": { "min": 1, "max": 700 },
-          "age_weeks_range": { "min": 1, "max": 100 },
+          "age_days_range": {
+            "min": 1,
+            "max": 700
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 100
+          },
           "age_note": "قد يحدث في أي عمر عند تناول سموم من مواد عضوية فاسدة أو جثث أو مياه ملوثة.",
           "when_to_suspect": [
             "شلل رخو",
@@ -997,8 +1285,14 @@
         {
           "disease_id": "heat_stress",
           "strength": 5,
-          "age_days_range": { "min": 1, "max": 49 },
-          "age_weeks_range": { "min": 1, "max": 7 },
+          "age_days_range": {
+            "min": 1,
+            "max": 49
+          },
+          "age_weeks_range": {
+            "min": 1,
+            "max": 7
+          },
           "age_note": "قد يتداخل مع مشاكل المياه إذا نقصت المياه وقت الحر.",
           "when_to_suspect": [
             "حرارة عالية",
@@ -1023,7 +1317,10 @@
           "id": "salt_water_test",
           "question": "هل توجد ملوحة مياه أو عطش شديد أو فرشة مبتلة؟",
           "yes_boost": [
-            { "disease_id": "sodium_toxicosis", "boost": 0.30 }
+            {
+              "disease_id": "sodium_toxicosis",
+              "boost": 0.3
+            }
           ],
           "no_penalty": []
         },
@@ -1031,7 +1328,10 @@
           "id": "mold_feed_check",
           "question": "هل العلف رطب أو متزنخ أو سيئ التخزين؟",
           "yes_boost": [
-            { "disease_id": "mycotoxicosis", "boost": 0.30 }
+            {
+              "disease_id": "mycotoxicosis",
+              "boost": 0.3
+            }
           ],
           "no_penalty": []
         },
@@ -1039,9 +1339,100 @@
           "id": "flaccid_paralysis_carcass_check",
           "question": "هل يوجد شلل رخو أو رقبة مرتخية مع جثث أو مياه ملوثة؟",
           "yes_boost": [
-            { "disease_id": "botulism", "boost": 0.35 }
+            {
+              "disease_id": "botulism",
+              "boost": 0.35
+            }
           ],
           "no_penalty": []
+        }
+      ]
+    },
+    {
+      "id": "sudden_death_fluid_heart_liver",
+      "name": "نفوق مفاجئ مع سائل أصفر حول القلب أو كبد دهني نازف بالتشريح",
+      "question_text": "هل يحدث نفوق مفاجئ لطيور تبدو جيدة الوزن، وعند التشريح يظهر سائل أصفر حول القلب أو كبد أصفر هش نازف؟",
+      "category": "mortality",
+      "base_weight": 9,
+      "age_days_range": {
+        "min": 14,
+        "max": 400
+      },
+      "age_weeks_range": {
+        "min": 2,
+        "max": 60
+      },
+      "visible_cues": [
+        "نفوق مفاجئ لطيور ثقيلة الوزن أو سمينة",
+        "تجمع سائل أصفر شفاف/هلامي داخل كيس التامور حول القلب",
+        "كبد متضخم أصفر دهني أو ممزق ونازف"
+      ],
+      "important_note": "التشريح الفوري يفرق فوراً بين متلازمة التهاب التامور المائي (Hydropericardium) والكبد الدهني والاستسقاء.",
+      "diseases": [
+        {
+          "disease_id": "hydropericardium",
+          "strength": 10,
+          "age_note": "شائع في التسمين عمر 3 إلى 6 أسابيع مع نفوق مفاجئ مرتفع.",
+          "when_to_suspect": [
+            "تجمع سائل أصفر شفاف/هلامي بكثرة حول القلب (قلب عائم في السائل)",
+            "تضخم الكبد والكلى"
+          ],
+          "confirming_signs": [
+            "كيس التامور منتفخ جداً بسائل أصفر رائق أو جيلاتيني",
+            "بقع تنخرية على الكبد"
+          ],
+          "weakening_signs": [
+            "كيس القلب طبيعي بدون سوائل"
+          ],
+          "differentiation_note": "امتلاء كيس التامور بسائل أصفر رائق/جيلاتيني في التسمين عمر 3-6 أسابيع مميز لمرض أنجارا (Hydropericardium)."
+        },
+        {
+          "disease_id": "fatty_liver",
+          "strength": 9,
+          "age_note": "يصيب الدجاج البياض السمين أو الطيور عالية الطاقة.",
+          "when_to_suspect": [
+            "نفوق مفاجئ لطيور سمينة وعرف شاحب",
+            "كبد أصفر دهني هش جداً مع جلطة دموية في البطن"
+          ],
+          "confirming_signs": [
+            "تمزق الكبد الدهني ونزيف داخلي بتجويف البطن",
+            "تراكم دهون بطنية كثيفة"
+          ],
+          "weakening_signs": [
+            "طيور نحيفة أو سائل حول القلب فقط"
+          ],
+          "differentiation_note": "الكبد الأصفر الدهني الهش مع النزيف الداخلي والدهون الكثيفة يؤكد متلازمة الكبد الدهني."
+        },
+        {
+          "disease_id": "ascites",
+          "strength": 7,
+          "age_note": "شائع في التسمين سريع النمو بالشتاء وضعف التهوية.",
+          "when_to_suspect": [
+            "انتفاخ البطن بسائل أصفر مائي",
+            "تضخم البطين الأيمن للقلب"
+          ],
+          "confirming_signs": [
+            "سائل غزير في تجويف البطن وتضخم القلب واحتقان الرئتين"
+          ],
+          "weakening_signs": [
+            "تجويف البطن جاف تماماً"
+          ],
+          "differentiation_note": "امتلاء تجويف البطن بالسوائل مع تضخم القلب يرجح الاستسقاء."
+        },
+        {
+          "disease_id": "mycotoxicosis",
+          "strength": 6,
+          "age_note": "قد يسبب تضخم واصفرار الكبد مع نزف تحت الجلد أو بالعضلات.",
+          "when_to_suspect": [
+            "كبد أصفر باهت متضخم مع سوء تخزين علف أو رطوبة"
+          ],
+          "confirming_signs": [
+            "تحسن تدريجي عند تغيير العلف وإضافة مضاد سموم"
+          ],
+          "weakening_signs": [
+            "نفوق وبائي حاد خلال ساعات"
+          ],
+          "differentiation_note": "السموم الفطرية تكون مزمنة وترتبط بدفعة العلف."
         }
       ]
     }
@@ -1051,34 +1442,157 @@
       "id": "flock_age",
       "question": "عمر القطيع كام يوم؟",
       "maps_to": [
-        { "answer_range_days": { "min": 1, "max": 7 }, "boost_diseases": ["omphalitis_yolk_sac", "salmonella", "aspergillosis"] },
-        { "answer_range_days": { "min": 14, "max": 35 }, "boost_diseases": ["coccidiosis", "necrotic_enteritis", "heat_stress"] },
-        { "answer_range_days": { "min": 21, "max": 42 }, "boost_diseases": ["gumboro", "ascites"] },
-        { "answer_range_days": { "min": 28, "max": 700 }, "boost_diseases": ["pasteurella", "avian_influenza", "newcastle"] }
+        {
+          "answer_range_days": {
+            "min": 1,
+            "max": 7
+          },
+          "boost_diseases": [
+            "omphalitis_yolk_sac",
+            "salmonella",
+            "aspergillosis"
+          ]
+        },
+        {
+          "answer_range_days": {
+            "min": 14,
+            "max": 35
+          },
+          "boost_diseases": [
+            "coccidiosis",
+            "necrotic_enteritis",
+            "heat_stress"
+          ]
+        },
+        {
+          "answer_range_days": {
+            "min": 21,
+            "max": 42
+          },
+          "boost_diseases": [
+            "gumboro",
+            "ascites"
+          ]
+        },
+        {
+          "answer_range_days": {
+            "min": 28,
+            "max": 700
+          },
+          "boost_diseases": [
+            "pasteurella",
+            "avian_influenza",
+            "newcastle"
+          ]
+        }
       ]
     },
     {
       "id": "mortality_speed",
       "question": "سرعة النفوق كانت إزاي؟",
       "answers": [
-        { "id": "hours", "label": "خلال ساعات", "boost_diseases": ["avian_influenza", "pasteurella", "heat_stress", "sodium_toxicosis", "botulism"] },
-        { "id": "one_to_three_days", "label": "خلال يوم إلى 3 أيام", "boost_diseases": ["newcastle", "necrotic_enteritis", "gumboro", "infectious_bronchitis"] },
-        { "id": "gradual_week", "label": "تدريجي خلال أسبوع أو أكثر", "boost_diseases": ["mycotoxicosis", "e_coli", "ascites", "leukosis"] }
+        {
+          "id": "hours",
+          "label": "خلال ساعات",
+          "boost_diseases": [
+            "avian_influenza",
+            "pasteurella",
+            "heat_stress",
+            "sodium_toxicosis",
+            "botulism"
+          ]
+        },
+        {
+          "id": "one_to_three_days",
+          "label": "خلال يوم إلى 3 أيام",
+          "boost_diseases": [
+            "newcastle",
+            "necrotic_enteritis",
+            "gumboro",
+            "infectious_bronchitis"
+          ]
+        },
+        {
+          "id": "gradual_week",
+          "label": "تدريجي خلال أسبوع أو أكثر",
+          "boost_diseases": [
+            "mycotoxicosis",
+            "e_coli",
+            "ascites",
+            "leukosis"
+          ]
+        }
       ]
     },
     {
       "id": "main_extra_sign",
       "question": "ما العلامة الأوضح بجانب النفوق؟",
       "answers": [
-        { "id": "cyanosis_swelling", "label": "زرقة أو تورم رأس", "boost_diseases": ["avian_influenza"] },
-        { "id": "green_diarrhea_nervous", "label": "إسهال أخضر أو عصبي", "boost_diseases": ["newcastle"] },
-        { "id": "heat_panting", "label": "لهاث وفرد أجنحة وقت الحر", "boost_diseases": ["heat_stress"] },
-        { "id": "navel_yolk", "label": "سرة أو كيس مح", "boost_diseases": ["omphalitis_yolk_sac"] },
-        { "id": "bloody_diarrhea", "label": "إسهال دموي", "boost_diseases": ["coccidiosis"] },
-        { "id": "bursa", "label": "غدة فابريشيوس", "boost_diseases": ["gumboro"] },
-        { "id": "abdominal_fluid", "label": "سوائل بطن", "boost_diseases": ["ascites"] },
-        { "id": "liver_spots", "label": "نقط على الكبد", "boost_diseases": ["pasteurella"] },
-        { "id": "feed_water_problem", "label": "مشكلة علف أو مياه", "boost_diseases": ["mycotoxicosis", "sodium_toxicosis", "botulism"] }
+        {
+          "id": "cyanosis_swelling",
+          "label": "زرقة أو تورم رأس",
+          "boost_diseases": [
+            "avian_influenza"
+          ]
+        },
+        {
+          "id": "green_diarrhea_nervous",
+          "label": "إسهال أخضر أو عصبي",
+          "boost_diseases": [
+            "newcastle"
+          ]
+        },
+        {
+          "id": "heat_panting",
+          "label": "لهاث وفرد أجنحة وقت الحر",
+          "boost_diseases": [
+            "heat_stress"
+          ]
+        },
+        {
+          "id": "navel_yolk",
+          "label": "سرة أو كيس مح",
+          "boost_diseases": [
+            "omphalitis_yolk_sac"
+          ]
+        },
+        {
+          "id": "bloody_diarrhea",
+          "label": "إسهال دموي",
+          "boost_diseases": [
+            "coccidiosis"
+          ]
+        },
+        {
+          "id": "bursa",
+          "label": "غدة فابريشيوس",
+          "boost_diseases": [
+            "gumboro"
+          ]
+        },
+        {
+          "id": "abdominal_fluid",
+          "label": "سوائل بطن",
+          "boost_diseases": [
+            "ascites"
+          ]
+        },
+        {
+          "id": "liver_spots",
+          "label": "نقط على الكبد",
+          "boost_diseases": [
+            "pasteurella"
+          ]
+        },
+        {
+          "id": "feed_water_problem",
+          "label": "مشكلة علف أو مياه",
+          "boost_diseases": [
+            "mycotoxicosis",
+            "sodium_toxicosis",
+            "botulism"
+          ]
+        }
       ]
     }
   ]

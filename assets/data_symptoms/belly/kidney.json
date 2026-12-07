@@ -2,7 +2,13 @@
   "id": "kidney",
   "label": "الكلى",
   "description": "الكلى مسؤولة عن إخراج الفضلات وتوازن المياه والأملاح، وتظهر إصابتها كتضخم أو شحوب أو ترسيب يورات بيضاء أو عطش وفرشة مبتلة.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "kidney",
+      "label": "الكلى",
+      "path": "assets/images/belly/kidney/normal_kidney.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "infectious_bronchitis_kidney",
@@ -25,7 +31,32 @@
         "contagious": true,
         "incubation_period": "18 - 36 ساعة"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/1.jpg",
+          "label": "الالتهاب الشعبي المعدي الكلوي - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/2.jpg",
+          "label": "الالتهاب الشعبي المعدي الكلوي - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/3.jpg",
+          "label": "الالتهاب الشعبي المعدي الكلوي - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/4.jpg",
+          "label": "الالتهاب الشعبي المعدي الكلوي - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/5.jpg",
+          "label": "الالتهاب الشعبي المعدي الكلوي - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/infectious_bronchitis/6.jpg",
+          "label": "الالتهاب الشعبي المعدي الكلوي - صورة 6"
+        }
+      ]
     },
     {
       "id": "sodium_toxicosis_kidney",
@@ -48,7 +79,32 @@
         "contagious": false,
         "incubation_period": "ساعات إلى أيام"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nervous/images/sodium_toxicosis/1.jpg",
+          "label": "تسمم الملح وتأثيره على الكلى - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/sodium_toxicosis/2.jpg",
+          "label": "تسمم الملح وتأثيره على الكلى - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/sodium_toxicosis/3.jpg",
+          "label": "تسمم الملح وتأثيره على الكلى - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/sodium_toxicosis/4.jpg",
+          "label": "تسمم الملح وتأثيره على الكلى - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/sodium_toxicosis/5.jpg",
+          "label": "تسمم الملح وتأثيره على الكلى - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/sodium_toxicosis/6.jpg",
+          "label": "تسمم الملح وتأثيره على الكلى - صورة 6"
+        }
+      ]
     },
     {
       "id": "mycotoxicosis_kidney",
@@ -71,7 +127,32 @@
         "contagious": false,
         "incubation_period": "أيام إلى أسابيع"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/1.jpg",
+          "label": "السموم الفطرية وتأثيرها على الكلى - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/2.jpg",
+          "label": "السموم الفطرية وتأثيرها على الكلى - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/3.jpg",
+          "label": "السموم الفطرية وتأثيرها على الكلى - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/4.jpg",
+          "label": "السموم الفطرية وتأثيرها على الكلى - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/5.jpg",
+          "label": "السموم الفطرية وتأثيرها على الكلى - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/6.jpg",
+          "label": "السموم الفطرية وتأثيرها على الكلى - صورة 6"
+        }
+      ]
     },
     {
       "id": "gumboro_kidney",
@@ -94,7 +175,32 @@
         "contagious": true,
         "incubation_period": "2 - 3 أيام غالبا"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/1.jpg",
+          "label": "جمبورو وتغيرات الكلى - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/2.jpg",
+          "label": "جمبورو وتغيرات الكلى - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/3.jpg",
+          "label": "جمبورو وتغيرات الكلى - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/4.jpg",
+          "label": "جمبورو وتغيرات الكلى - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/5.jpg",
+          "label": "جمبورو وتغيرات الكلى - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/6.jpg",
+          "label": "جمبورو وتغيرات الكلى - صورة 6"
+        }
+      ]
     }
   ]
 }

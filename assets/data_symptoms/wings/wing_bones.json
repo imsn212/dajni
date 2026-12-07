@@ -2,7 +2,13 @@
   "id": "wing_bones",
   "label": "عظام الجناح",
   "description": "خريطة سريعة للأمراض التي قد يظهر أثرها على عظام الجناح مثل ضعف التمعدن أو الهشاشة أو التهاب العظم.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "wing_bones",
+      "label": "عظام الجناح",
+      "path": "assets/images/wings/wing_bones/normal_wing_bones.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "rickets_wing_bones",
@@ -25,7 +31,32 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة؛ تظهر تدريجيا حسب شدة الخلل الغذائي وسرعة النمو."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/1.jpg",
+          "label": "لين العظام والكساح - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/2.jpg",
+          "label": "لين العظام والكساح - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/3.jpg",
+          "label": "لين العظام والكساح - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/4.jpg",
+          "label": "لين العظام والكساح - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/5.jpg",
+          "label": "لين العظام والكساح - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/6.jpg",
+          "label": "لين العظام والكساح - صورة 6"
+        }
+      ]
     },
     {
       "id": "calcium_deficiency_wing_bones",
@@ -48,7 +79,32 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة؛ العلامات تظهر مع استمرار النقص أو ضعف الاستفادة."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/1.jpg",
+          "label": "نقص الكالسيوم - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/2.jpg",
+          "label": "نقص الكالسيوم - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/12.jpg",
+          "label": "نقص الكالسيوم - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/13.jpg",
+          "label": "نقص الكالسيوم - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/14.jpg",
+          "label": "نقص الكالسيوم - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/15.jpg",
+          "label": "نقص الكالسيوم - صورة 6"
+        }
+      ]
     },
     {
       "id": "osteoporosis_wing_bones",
@@ -71,7 +127,28 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة؛ تتطور تدريجيا مع سوء التغذية أو الإجهاد الإنتاجي."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/osteoporosis/1.jpg",
+          "label": "هشاشة العظام - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/osteoporosis/2.jpg",
+          "label": "هشاشة العظام - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/osteoporosis/3.jpg",
+          "label": "هشاشة العظام - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/osteoporosis/4.jpg",
+          "label": "هشاشة العظام - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/osteoporosis/5.jpg",
+          "label": "هشاشة العظام - صورة 5"
+        }
+      ]
     },
     {
       "id": "staphylococcosis_wing_bones",
@@ -94,7 +171,32 @@
         "contagious": true,
         "incubation_period": "غالبا عدة أيام بعد الجروح أو دخول العدوى للدم."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/1.jpg",
+          "label": "التهاب العظم البكتيري - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/2.jpg",
+          "label": "التهاب العظم البكتيري - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/3.jpg",
+          "label": "التهاب العظم البكتيري - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/4.jpg",
+          "label": "التهاب العظم البكتيري - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/5.jpg",
+          "label": "التهاب العظم البكتيري - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/6.jpg",
+          "label": "التهاب العظم البكتيري - صورة 6"
+        }
+      ]
     }
   ]
 }

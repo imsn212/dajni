@@ -75,6 +75,7 @@ class VentilationCycleRepository {
       existing.actualExhaustsRunningNight = data.actualExhaustsRunningNight;
       existing.actualDutyPercentNight = data.actualDutyPercentNight;
       existing.notes = data.notes;
+      existing.averageWeightGrams = data.averageWeightGrams;
       existing.enteredAt = DateTime.now();
       await _isar.writeTxn(() => _isar.cycleDayTemps.put(existing));
     } else {

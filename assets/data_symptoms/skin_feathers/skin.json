@@ -31,7 +31,32 @@
         "contagious": true,
         "incubation_period": "تزداد تدريجيا بعد دخول الطفيليات للعنبر، وقد تنتشر خلال أيام إلى أسابيع."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/1.jpg",
+          "label": "طفيليات الجلد والريش - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/2.jpg",
+          "label": "طفيليات الجلد والريش - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/3.jpg",
+          "label": "طفيليات الجلد والريش - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/4.jpg",
+          "label": "طفيليات الجلد والريش - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/5.jpg",
+          "label": "طفيليات الجلد والريش - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/6.jpg",
+          "label": "طفيليات الجلد والريش - صورة 6"
+        }
+      ]
     },
     {
       "id": "gangrenous_dermatitis_skin",
@@ -54,7 +79,32 @@
         "contagious": true,
         "incubation_period": "قد تتطور خلال يومين إلى عدة أيام حسب الجروح والمناعة والعدوى الثانوية."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skin_feathers/images/gangrenous_dermatitis/1.jpg",
+          "label": "التهاب الجلد الغنغريني - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/gangrenous_dermatitis/2.jpg",
+          "label": "التهاب الجلد الغنغريني - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/gangrenous_dermatitis/3.jpg",
+          "label": "التهاب الجلد الغنغريني - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/gangrenous_dermatitis/4.jpg",
+          "label": "التهاب الجلد الغنغريني - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/gangrenous_dermatitis/5.jpg",
+          "label": "التهاب الجلد الغنغريني - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/gangrenous_dermatitis/6.jpg",
+          "label": "التهاب الجلد الغنغريني - صورة 6"
+        }
+      ]
     },
     {
       "id": "fowl_pox_skin",
@@ -77,7 +127,32 @@
         "contagious": true,
         "incubation_period": "غالبا من أربعة إلى عشرة أيام حسب طريقة العدوى وحالة المناعة."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/1.jpg",
+          "label": "جدري الدواجن - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/2.jpg",
+          "label": "جدري الدواجن - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/3.jpg",
+          "label": "جدري الدواجن - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/4.jpg",
+          "label": "جدري الدواجن - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/5.jpg",
+          "label": "جدري الدواجن - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/6.jpg",
+          "label": "جدري الدواجن - صورة 6"
+        }
+      ]
     },
     {
       "id": "staphylococcosis_skin",
@@ -100,7 +175,32 @@
         "contagious": true,
         "incubation_period": "غالبا عدة أيام بعد الجرح أو تلوث الجلد بالبكتيريا."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/1.jpg",
+          "label": "عدوى جلدية بكتيرية - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/2.jpg",
+          "label": "عدوى جلدية بكتيرية - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/3.jpg",
+          "label": "عدوى جلدية بكتيرية - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/4.jpg",
+          "label": "عدوى جلدية بكتيرية - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/5.jpg",
+          "label": "عدوى جلدية بكتيرية - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/6.jpg",
+          "label": "عدوى جلدية بكتيرية - صورة 6"
+        }
+      ]
     },
     {
       "id": "footpad_dermatitis_skin",
@@ -123,7 +223,32 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة؛ تظهر تدريجيا مع استمرار البلل والاحتكاك."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skin_feathers/images/footpad_dermatitis_hock_burn/1.jpg",
+          "label": "التهاب وسادة القدم وحرق العرقوب - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/footpad_dermatitis_hock_burn/2.jpg",
+          "label": "التهاب وسادة القدم وحرق العرقوب - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/footpad_dermatitis_hock_burn/3.jpg",
+          "label": "التهاب وسادة القدم وحرق العرقوب - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/footpad_dermatitis_hock_burn/4.jpg",
+          "label": "التهاب وسادة القدم وحرق العرقوب - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/footpad_dermatitis_hock_burn/5.jpg",
+          "label": "التهاب وسادة القدم وحرق العرقوب - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/footpad_dermatitis_hock_burn/6.jpg",
+          "label": "التهاب وسادة القدم وحرق العرقوب - صورة 6"
+        }
+      ]
     },
     {
       "id": "vitamin_a_deficiency_skin",
@@ -146,7 +271,28 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة؛ تظهر تدريجيا مع استمرار النقص."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/1.jpg",
+          "label": "نقص فيتامين أ وتأثر الجلد - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/2.jpg",
+          "label": "نقص فيتامين أ وتأثر الجلد - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/3.jpg",
+          "label": "نقص فيتامين أ وتأثر الجلد - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/1.png",
+          "label": "نقص فيتامين أ وتأثر الجلد - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/2.png",
+          "label": "نقص فيتامين أ وتأثر الجلد - صورة 5"
+        }
+      ]
     }
   ]
 }

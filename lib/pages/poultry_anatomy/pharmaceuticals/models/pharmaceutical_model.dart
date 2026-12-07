@@ -10,6 +10,7 @@ class PharmaceuticalModel {
   final String form; // شكل الدواء
   final String dosage;
   final String notes; // ملاحظات وتحذيرات
+  final String withdrawalPeriod; // فترة السحب
 
   PharmaceuticalModel({
     required this.id,
@@ -23,7 +24,13 @@ class PharmaceuticalModel {
     required this.form,
     required this.dosage,
     required this.notes,
+    this.withdrawalPeriod = '',
   });
+
+  /// هل الدواء محظور الاستخدام نهائياً في الدواجن (لا توجد فترة سحب مسموحة)
+  bool get isProhibited =>
+      withdrawalPeriod.contains('محظور') ||
+      withdrawalPeriod.contains('لا توجد فترة سحب مسموحة');
 
   factory PharmaceuticalModel.fromJson(Map<String, dynamic> json) {
     final category = json['category'] ?? '';
@@ -39,6 +46,7 @@ class PharmaceuticalModel {
       form: json['form'] ?? '',
       dosage: json['dosage'] ?? '',
       notes: json['notes'] ?? '',
+      withdrawalPeriod: (json['withdrawal_period'] ?? '').toString().trim(),
     );
   }
 
@@ -77,6 +85,7 @@ class PharmaceuticalModel {
       'form': form,
       'dosage': dosage,
       'notes': notes,
+      'withdrawal_period': withdrawalPeriod,
     };
   }
 }

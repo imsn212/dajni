@@ -622,6 +622,16 @@
     {
       "path": "assets/data_diseases/digestive/images/e_coli/40.jpg",
       "label": "تجمع سوائل حول القلب والكبد."
+    },
+    {
+      "id": "e_coli_img_41",
+      "path": "assets/data_diseases/digestive/images/e_coli/41.jpg",
+      "label": "الإي كولاي - صورة 41"
+    },
+    {
+      "id": "e_coli_img_42",
+      "path": "assets/data_diseases/digestive/images/e_coli/42.jpg",
+      "label": "الإي كولاي - صورة 42"
     }
   ],
   "severity": "متوسط إلى شديد",

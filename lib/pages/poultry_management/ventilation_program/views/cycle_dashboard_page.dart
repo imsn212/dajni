@@ -8,6 +8,7 @@ import 'day_options_page.dart';
 import 'start_cycle_page.dart';
 import 'barn_setup_page.dart';
 import '../models/barn_data.dart';
+import '../ventilation_studio/engine/diurnal_weather.dart';
 import 'solutions_page.dart';
 
 class CycleDashboardPage extends StatefulWidget {
@@ -715,12 +716,20 @@ class _CycleDashboardPageState extends State<CycleDashboardPage>
   // ── Navigation ────────────────────────────────────────────────────
   void _openDayAnalysis(VentilationController ctrl, int day) async {
     final existingData = ctrl.getDayData(day);
-    final defaultTemp = existingData?.maxOutsideTemp ?? 25.0;
+    final defaultMax = existingData?.maxOutsideTemp ?? 28.0;
+    final defaultMin = existingData?.minOutsideTemp ?? 18.0;
     final defaultHum = existingData?.humidity ?? 55.0;
     final defaultWeight = existingData?.averageWeightGrams;
 
-    final tempCtrl = TextEditingController(
-        text: defaultTemp.toStringAsFixed(1).replaceAll('.0', ''));
+    bool singleReadingMode = false;
+    final maxTempCtrl = TextEditingController(
+        text: defaultMax.toStringAsFixed(1).replaceAll('.0', ''));
+    final minTempCtrl = TextEditingController(
+        text: defaultMin.toStringAsFixed(1).replaceAll('.0', ''));
+    final singleTempCtrl = TextEditingController(
+        text: defaultMax.toStringAsFixed(1).replaceAll('.0', ''));
+    final hourCtrl = TextEditingController(text: DateTime.now().hour.toString());
+    final rangeCtrl = TextEditingController(text: '10');
     final humCtrl =
         TextEditingController(text: defaultHum.toStringAsFixed(0));
     final weightCtrl = TextEditingController(
@@ -728,119 +737,148 @@ class _CycleDashboardPageState extends State<CycleDashboardPage>
 
     final result = await showDialog<bool>(
         context: context,
-        builder: (ctx) => Dialog(
-              backgroundColor: _surface,
-              shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(24)),
-              child: SingleChildScrollView(
-                padding: const EdgeInsets.all(24),
-                child: Column(mainAxisSize: MainAxisSize.min, children: [
-                  // رأس الحوار
-                  Container(
-                    padding: const EdgeInsets.all(12),
-                    decoration: BoxDecoration(
-                      color: _blue.withOpacity(0.12),
-                      borderRadius: BorderRadius.circular(16),
-                      border: Border.all(color: _blue.withOpacity(0.3)),
+        builder: (ctx) => StatefulBuilder(
+              builder: (ctx, setDialogState) => Dialog(
+                backgroundColor: _surface,
+                shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(24)),
+                child: SingleChildScrollView(
+                  padding: const EdgeInsets.all(24),
+                  child: Column(mainAxisSize: MainAxisSize.min, children: [
+                    Container(
+                      padding: const EdgeInsets.all(12),
+                      decoration: BoxDecoration(
+                        color: _blue.withValues(alpha: 0.12),
+                        borderRadius: BorderRadius.circular(16),
+                        border: Border.all(color: _blue.withValues(alpha: 0.3)),
+                      ),
+                      child: const Icon(Icons.wb_sunny_rounded,
+                          color: _orange, size: 32),
                     ),
-                    child: const Icon(Icons.wb_sunny_rounded,
-                        color: _orange, size: 32),
-                  ),
-                  const SizedBox(height: 14),
-                  Text('اليوم $day',
-                      style: const TextStyle(
-                          color: _brightText,
-                          fontWeight: FontWeight.bold,
-                          fontSize: 20)),
-                  const SizedBox(height: 4),
-                  const Text('أدخل ظروف الطقس الحالية',
-                      style: TextStyle(color: _dimText, fontSize: 12)),
-                  const SizedBox(height: 24),
-                  _dialogField(
-                      ctrl: tempCtrl,
-                      label: '🌡️ الحرارة الخارجية (°C)',
-                      icon: Icons.thermostat_rounded,
-                      iconColor: _orange),
-                  const SizedBox(height: 4),
-                  const Text('درجة الحرارة خارج العنبر — الحرارة الداخلية تُحسب من دليل السلالة',
-                      style: TextStyle(color: _dimText, fontSize: 9)),
-                  const SizedBox(height: 12),
-                  _dialogField(
-                      ctrl: humCtrl,
-                      label: '💧 الرطوبة داخل العنبر (%)',
-                      icon: Icons.water_drop_rounded,
-                      iconColor: _cyan),
-                  const SizedBox(height: 4),
-                  const Text('نسبة الرطوبة المقاسة داخل العنبر',
-                      style: TextStyle(color: _dimText, fontSize: 9)),
-                  const SizedBox(height: 12),
-                  // ── حقل الوزن (اختياري) ───────────────────────────
-                  _dialogField(
-                      ctrl: weightCtrl,
-                      label: '⚖️ متوسط وزن الطائر (جرام) — اختياري',
-                      icon: Icons.monitor_weight_rounded,
-                      iconColor: _purple),
-                  const SizedBox(height: 4),
-                  Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-                    decoration: BoxDecoration(
-                      color: _purple.withOpacity(0.08),
-                      borderRadius: BorderRadius.circular(8),
-                      border: Border.all(color: _purple.withOpacity(0.2)),
-                    ),
-                    child: Row(
-                      children: [
-                        Icon(Icons.info_outline_rounded, color: _purple, size: 13),
-                        const SizedBox(width: 6),
-                        Expanded(
-                          child: Text(
-                            weightCtrl.text.isEmpty
-                                ? 'سيتم استخدام دليل السلالة تلقائياً'
-                                : 'سيتم استخدام الوزن المدخل في حسابات التهوية',
-                            style: TextStyle(color: _purple.withOpacity(0.9), fontSize: 9),
-                          ),
-                        ),
+                    const SizedBox(height: 14),
+                    Text('اليوم $day',
+                        style: const TextStyle(
+                            color: _brightText,
+                            fontWeight: FontWeight.bold,
+                            fontSize: 20)),
+                    const SizedBox(height: 4),
+                    const Text('أدخل ظروف الطقس الخارجي',
+                        style: TextStyle(color: _dimText, fontSize: 12)),
+                    const SizedBox(height: 14),
+                    SegmentedButton<bool>(
+                      segments: const [
+                        ButtonSegment(value: false, label: Text('العظمى والصغرى', style: TextStyle(fontSize: 11))),
+                        ButtonSegment(value: true, label: Text('قراءة واحدة', style: TextStyle(fontSize: 11))),
                       ],
+                      selected: {singleReadingMode},
+                      onSelectionChanged: (s) => setDialogState(() => singleReadingMode = s.first),
                     ),
-                  ),
-                  const SizedBox(height: 24),
-                  Row(children: [
-                    Expanded(
-                        child: TextButton(
-                            onPressed: () => Navigator.pop(ctx, false),
-                            child: const Text('إلغاء',
-                                style: TextStyle(color: _dimText)))),
-                    const SizedBox(width: 10),
-                    Expanded(
-                        child: ElevatedButton(
-                            onPressed: () => Navigator.pop(ctx, true),
-                            style: ElevatedButton.styleFrom(
-                              backgroundColor: const Color(0xFF1F6FEB),
-                              foregroundColor: Colors.white,
-                              padding:
-                                  const EdgeInsets.symmetric(vertical: 14),
-                              shape: RoundedRectangleBorder(
-                                  borderRadius: BorderRadius.circular(12)),
-                              elevation: 0,
-                            ),
-                            child: const Text('متابعة',
-                                style: TextStyle(
-                                    fontWeight: FontWeight.bold,
-                                    fontSize: 14)))),
+                    const SizedBox(height: 16),
+                    if (!singleReadingMode) ...[
+                      _dialogField(
+                          ctrl: maxTempCtrl,
+                          label: '☀️ الحرارة العظمى نهاراً (°C)',
+                          icon: Icons.thermostat_rounded,
+                          iconColor: _orange),
+                      const SizedBox(height: 10),
+                      _dialogField(
+                          ctrl: minTempCtrl,
+                          label: '🌙 الحرارة الصغرى ليلاً (°C)',
+                          icon: Icons.nightlight_round,
+                          iconColor: _cyan),
+                    ] else ...[
+                      _dialogField(
+                          ctrl: singleTempCtrl,
+                          label: '🌡️ الحرارة الخارجية الحالية (°C)',
+                          icon: Icons.thermostat_rounded,
+                          iconColor: _orange),
+                      const SizedBox(height: 10),
+                      Row(children: [
+                        Expanded(
+                          child: _dialogField(
+                              ctrl: hourCtrl,
+                              label: 'ساعة القراءة (0-23)',
+                              icon: Icons.schedule_rounded,
+                              iconColor: _blue),
+                        ),
+                        const SizedBox(width: 8),
+                        Expanded(
+                          child: _dialogField(
+                              ctrl: rangeCtrl,
+                              label: 'المدى اليومي (°C)',
+                              icon: Icons.swap_vert_rounded,
+                              iconColor: _purple),
+                        ),
+                      ]),
+                    ],
+                    const SizedBox(height: 12),
+                    _dialogField(
+                        ctrl: humCtrl,
+                        label: '💧 رطوبة الجو الخارجي (%)',
+                        icon: Icons.water_drop_rounded,
+                        iconColor: _cyan),
+                    const SizedBox(height: 12),
+                    _dialogField(
+                        ctrl: weightCtrl,
+                        label: '⚖️ متوسط وزن الطائر (جرام) — اختياري',
+                        icon: Icons.monitor_weight_rounded,
+                        iconColor: _purple),
+                    const SizedBox(height: 20),
+                    Row(children: [
+                      Expanded(
+                          child: TextButton(
+                              onPressed: () => Navigator.pop(ctx, false),
+                              child: const Text('إلغاء',
+                                  style: TextStyle(color: _dimText)))),
+                      const SizedBox(width: 10),
+                      Expanded(
+                          child: ElevatedButton(
+                              onPressed: () => Navigator.pop(ctx, true),
+                              style: ElevatedButton.styleFrom(
+                                backgroundColor: const Color(0xFF1F6FEB),
+                                foregroundColor: Colors.white,
+                                padding:
+                                    const EdgeInsets.symmetric(vertical: 14),
+                                shape: RoundedRectangleBorder(
+                                    borderRadius: BorderRadius.circular(12)),
+                                elevation: 0,
+                              ),
+                              child: const Text('متابعة',
+                                  style: TextStyle(
+                                      fontWeight: FontWeight.bold,
+                                      fontSize: 14)))),
+                    ]),
                   ]),
-                ]),
+                ),
               ),
             ));
 
     if (result == true && mounted) {
-      final t = double.tryParse(tempCtrl.text) ?? 25.0;
+      double tMax;
+      double tMin;
+      if (singleReadingMode) {
+        final t = double.tryParse(singleTempCtrl.text) ?? 25.0;
+        final h = double.tryParse(hourCtrl.text) ?? DateTime.now().hour.toDouble();
+        final rg = double.tryParse(rangeCtrl.text) ?? 10.0;
+        final est = DiurnalWeather.estimateFromReading(t, h, rg);
+        tMax = est.$1;
+        tMin = est.$2;
+      } else {
+        tMax = double.tryParse(maxTempCtrl.text) ?? 28.0;
+        tMin = double.tryParse(minTempCtrl.text) ?? (tMax - 10.0);
+        if (tMin > tMax) {
+          final tmp = tMax;
+          tMax = tMin;
+          tMin = tmp;
+        }
+      }
       final hum = double.tryParse(humCtrl.text) ?? 55.0;
       final wt = double.tryParse(weightCtrl.text);
 
       await ctrl.saveDayData(
         day: day,
-        maxTemp: t,
-        minTemp: t,
+        maxTemp: tMax,
+        minTemp: tMin,
         humidity: hum,
         averageWeightGrams: wt,
       );
@@ -852,7 +890,11 @@ class _CycleDashboardPageState extends State<CycleDashboardPage>
               builder: (_) => ChangeNotifierProvider.value(
                   value: ctrl,
                   child: DayOptionsPage(
-                      day: day, currentTemp: t, currentHumidity: hum))));
+                      day: day,
+                      currentTemp: tMax,
+                      maxTemp: tMax,
+                      minTemp: tMin,
+                      currentHumidity: hum))));
     }
   }
 

@@ -40,7 +40,7 @@ class PoultryManagementDatabase {
   static const String _keyDailyLogs = 'poultry_daily_logs';
   static const String _keyCycleExpenses = 'poultry_cycle_expenses';
 
-  /// حفظ بيانات اليوم في السجل (محدث ليشمل الحرارة والرطوبة)
+  /// حفظ بيانات اليوم في السجل (محسّن: يشمل المياه والملاحظات)
   static Future<void> saveDailyLog(int day, Map<String, dynamic> data) async {
     final prefs = await SharedPreferences.getInstance();
     final logsJson = prefs.getString(_keyDailyLogs);
@@ -50,7 +50,22 @@ class PoultryManagementDatabase {
       logs = json.decode(logsJson);
     }
 
-    logs[day.toString()] = data;
+    // التأكد من وجود الحقول الأساسية
+    final normalizedData = {
+      'day': data['day'] ?? day,
+      'mortality': data['mortality'] ?? 0.0,
+      'feed_actual_kg': data['feed_actual_kg'] ?? data['feed'] ?? 0.0,
+      'water_actual_liters': data['water_actual_liters'] ?? 0.0,
+      'weight_actual_grams':
+          data['weight_actual_grams'] ?? data['weight'] ?? 0.0,
+      'temp_actual': data['temp_actual'] ?? data['temp'] ?? 0.0,
+      'humidity_actual': data['humidity_actual'] ?? data['humidity'] ?? 0.0,
+      'meds': data['meds'] ?? [],
+      'user_notes': data['user_notes'] ?? data['notes'] ?? '',
+      'date': data['date'] ?? DateTime.now().toIso8601String(),
+    };
+
+    logs[day.toString()] = normalizedData;
     await prefs.setString(_keyDailyLogs, json.encode(logs));
   }
 

@@ -44,11 +44,12 @@ dependencies:
   data_table_2: ^2.7.2
   isar: ^3.1.0
   isar_flutter_libs: ^3.1.0
-  share_plus: ^12.0.1
+  share_plus: ^13.0.0
   url_launcher: ^6.3.2
 
   path: any
   flame: ^1.37.0
+  webview_flutter: ^4.14.1
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -62,6 +63,7 @@ flutter:
   assets:
     - assets/fonts/
     - assets/images/
+    - assets/ventilation_3d/
     - assets/poultry_management/
     - assets/poultry_management/images/
     - assets/poultry_management/images/air_draft_chicks.jpg
@@ -103,7 +105,8 @@ flutter:
     - assets/images/neck/esophagus/esophagitis/
     - assets/images/neck/esophagus/candidiasis_thrush/
     - assets/images/neck/crop/
-    - assets/images/neck/thyroid/
+    - assets/images/neck/cervical_vertebrae/
+    - assets/images/neck/parathyroid/
     - assets/images/chest/
     - assets/images/chest/heart/
     - assets/images/chest/lungs/
@@ -120,11 +123,11 @@ flutter:
     - assets/images/belly/intestine/
     - assets/images/belly/gizzard/
     - assets/images/belly/spleen/
-    - assets/images/belly/pancreas/
-    - assets/images/belly/gallbladder/
     - assets/images/belly/cloaca/
     - assets/images/belly/reproductive_system/
     - assets/images/belly/proventriculus/
+    - assets/images/belly/bursa/
+    - assets/images/belly/ovary/
     - assets/images/wings/
     - assets/images/wings/wing_bones/
     - assets/images/wings/flight_muscles/

@@ -31,7 +31,32 @@
         "contagious": true,
         "incubation_period": "غالبا عدة أسابيع، وقد تظهر العلامات بعد عمر ستة أسابيع أو أكثر حسب المناعة والعترة."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nervous/images/marek/1.jpg",
+          "label": "ماريك مع شلل - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/2.jpg",
+          "label": "ماريك مع شلل - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/3.jpg",
+          "label": "ماريك مع شلل - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/4.jpg",
+          "label": "ماريك مع شلل - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/5.jpg",
+          "label": "ماريك مع شلل - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/6.jpg",
+          "label": "ماريك مع شلل - صورة 6"
+        }
+      ]
     },
     {
       "id": "rickets_spine",
@@ -54,7 +79,32 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة؛ تظهر تدريجيا حسب شدة الخلل الغذائي وسرعة النمو."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/1.jpg",
+          "label": "لين العظام والكساح - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/2.jpg",
+          "label": "لين العظام والكساح - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/3.jpg",
+          "label": "لين العظام والكساح - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/4.jpg",
+          "label": "لين العظام والكساح - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/5.jpg",
+          "label": "لين العظام والكساح - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/6.jpg",
+          "label": "لين العظام والكساح - صورة 6"
+        }
+      ]
     },
     {
       "id": "calcium_deficiency_spine",
@@ -77,7 +127,32 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة؛ تظهر العلامات مع استمرار النقص أو ضعف الاستفادة."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/1.jpg",
+          "label": "نقص الكالسيوم - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/2.jpg",
+          "label": "نقص الكالسيوم - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/12.jpg",
+          "label": "نقص الكالسيوم - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/13.jpg",
+          "label": "نقص الكالسيوم - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/14.jpg",
+          "label": "نقص الكالسيوم - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/15.jpg",
+          "label": "نقص الكالسيوم - صورة 6"
+        }
+      ]
     },
     {
       "id": "osteoporosis_spine",
@@ -100,7 +175,28 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة؛ تتطور تدريجيا مع سوء التغذية أو الإجهاد الإنتاجي."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/osteoporosis/1.jpg",
+          "label": "هشاشة العظام - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/osteoporosis/2.jpg",
+          "label": "هشاشة العظام - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/osteoporosis/3.jpg",
+          "label": "هشاشة العظام - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/osteoporosis/4.jpg",
+          "label": "هشاشة العظام - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/osteoporosis/5.jpg",
+          "label": "هشاشة العظام - صورة 5"
+        }
+      ]
     },
     {
       "id": "botulism_spine",
@@ -123,7 +219,12 @@
         "contagious": false,
         "incubation_period": "غالبا ساعات إلى أيام حسب كمية السم المتناولة."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nervous/images/botulism/1.jpg",
+          "label": "التسمم السجقي مع شلل رخو - صورة 1"
+        }
+      ]
     }
   ]
 }

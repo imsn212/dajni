@@ -272,16 +272,16 @@ Isar isar(Ref ref) => throw UnimplementedError('Override in main()');
 
 ## Recommended Packages
 
-- `flutter_riverpod: ^3.0.0` — DI container + state management
-- `riverpod_annotation: ^3.0.0` — Code generation annotations
-- `mocktail: ^1.0.0` — Mocking library for tests
-- `get_it: ^8.0.0` — Alternative service locator (if not using Riverpod)
-- `injectable: ^2.0.0` — Code generation for GetIt
+- `flutter_riverpod: ^3.0.0` - DI container + state management
+- `riverpod_annotation: ^3.0.0` - Code generation annotations
+- `mocktail: ^1.0.5` - Mocking library for tests
+- `get_it: ^8.0.0` - Alternative service locator (if not using Riverpod)
+- `injectable: ^2.0.0` - Code generation for GetIt
 
 ---
 
 ## References
 
-- [Riverpod — Dependency Injection](https://riverpod.dev/docs/concepts/providers)
-- [Riverpod — Testing](https://riverpod.dev/docs/essentials/testing)
-- [Flutter Architecture — Data Layer](https://docs.flutter.dev/app-architecture/design-patterns/repository)
+- [Riverpod - Dependency Injection](https://riverpod.dev/docs/concepts/providers)
+- [Riverpod - Testing](https://riverpod.dev/docs/essentials/testing)
+- [Flutter Architecture - Data Layer](https://docs.flutter.dev/app-architecture/design-patterns/repository)

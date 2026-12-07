@@ -39,7 +39,7 @@ dev_dependencies:
   # Add generators as needed:
   freezed: ^2.4.1
   json_serializable: ^6.7.1
-  riverpod_generator: ^2.3.9
+  riverpod_generator: ^4.0.4
 ```
 
 ---

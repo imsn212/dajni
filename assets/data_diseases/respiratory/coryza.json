@@ -222,6 +222,11 @@
     {
       "path": "assets/data_diseases/respiratory/images/coryza/6.jpg",
       "label": "إفرازات أنفية كثيفة مع التهاب حاد في الأغشية المخاطية للجهاز التنفسي العلوي"
+    },
+    {
+      "id": "coryza_img_7",
+      "path": "assets/data_diseases/respiratory/images/coryza/7.jpg",
+      "label": "الكوريزا المعدي - تورم شديد في الوجه والجيوب تحت العين مع تنفس فموي"
     }
   ],
   "severity": "متوسط",

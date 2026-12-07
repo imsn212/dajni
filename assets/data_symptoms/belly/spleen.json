@@ -2,7 +2,13 @@
   "id": "spleen",
   "label": "الطحال",
   "description": "الطحال عضو مناعي ينقي الدم، وتضخمه أو تغير لونه قد يظهر مع أمراض جهازية أو مناعية أو بكتيرية.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "spleen",
+      "label": "الطحال",
+      "path": "assets/images/belly/spleen/normal_spleen.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "marek_spleen",
@@ -25,7 +31,32 @@
         "contagious": true,
         "incubation_period": "أسابيع إلى أشهر"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nervous/images/marek/1.jpg",
+          "label": "ماريك وتضخم الأعضاء المناعية - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/2.jpg",
+          "label": "ماريك وتضخم الأعضاء المناعية - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/3.jpg",
+          "label": "ماريك وتضخم الأعضاء المناعية - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/4.jpg",
+          "label": "ماريك وتضخم الأعضاء المناعية - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/5.jpg",
+          "label": "ماريك وتضخم الأعضاء المناعية - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/6.jpg",
+          "label": "ماريك وتضخم الأعضاء المناعية - صورة 6"
+        }
+      ]
     },
     {
       "id": "leukosis_spleen",
@@ -48,7 +79,32 @@
         "contagious": true,
         "incubation_period": "أسابيع إلى أشهر"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/immune/images/leukosis/1.jpg",
+          "label": "اللوكوزيس وتضخم الطحال - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/leukosis/2.jpg",
+          "label": "اللوكوزيس وتضخم الطحال - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/leukosis/3.jpg",
+          "label": "اللوكوزيس وتضخم الطحال - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/leukosis/4.jpg",
+          "label": "اللوكوزيس وتضخم الطحال - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/leukosis/5.jpg",
+          "label": "اللوكوزيس وتضخم الطحال - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/leukosis/6.jpg",
+          "label": "اللوكوزيس وتضخم الطحال - صورة 6"
+        }
+      ]
     },
     {
       "id": "salmonella_spleen",
@@ -71,7 +127,32 @@
         "contagious": true,
         "incubation_period": "1 - 3 أيام غالبا"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/1.jpg",
+          "label": "السالمونيلا وتضخم الطحال - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/2.jpg",
+          "label": "السالمونيلا وتضخم الطحال - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/3.jpg",
+          "label": "السالمونيلا وتضخم الطحال - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/4.jpg",
+          "label": "السالمونيلا وتضخم الطحال - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/5.jpg",
+          "label": "السالمونيلا وتضخم الطحال - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/6.jpg",
+          "label": "السالمونيلا وتضخم الطحال - صورة 6"
+        }
+      ]
     },
     {
       "id": "pasteurella_spleen",
@@ -94,7 +175,32 @@
         "contagious": true,
         "incubation_period": "1 - 3 أيام"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/respiratory/images/pasteurella/1.jpg",
+          "label": "كوليرا الدواجن وتغيرات الطحال - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/pasteurella/2.jpg",
+          "label": "كوليرا الدواجن وتغيرات الطحال - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/pasteurella/3.jpg",
+          "label": "كوليرا الدواجن وتغيرات الطحال - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/pasteurella/4.jpg",
+          "label": "كوليرا الدواجن وتغيرات الطحال - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/pasteurella/5.jpg",
+          "label": "كوليرا الدواجن وتغيرات الطحال - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/pasteurella/6.jpg",
+          "label": "كوليرا الدواجن وتغيرات الطحال - صورة 6"
+        }
+      ]
     },
     {
       "id": "chicken_anemia_spleen",
@@ -117,7 +223,32 @@
         "contagious": true,
         "incubation_period": "عدة أيام إلى أسبوعين"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/1.jpg",
+          "label": "أنيميا الدجاج وكبت المناعة - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/2.jpg",
+          "label": "أنيميا الدجاج وكبت المناعة - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/3.jpg",
+          "label": "أنيميا الدجاج وكبت المناعة - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/4.jpg",
+          "label": "أنيميا الدجاج وكبت المناعة - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/5.jpg",
+          "label": "أنيميا الدجاج وكبت المناعة - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/6.jpg",
+          "label": "أنيميا الدجاج وكبت المناعة - صورة 6"
+        }
+      ]
     }
   ]
 }

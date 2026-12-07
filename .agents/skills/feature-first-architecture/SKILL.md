@@ -1,269 +1,101 @@
 ---
 name: feature-first-architecture
 description: >
-  Organize Flutter code by business feature, not by file type. Each feature owns its data,
-  domain, and presentation layers independently. Use when structuring a new project, adding
-  a new feature, or migrating a type-first codebase to a scalable architecture.
+  Organize Flutter code by business feature instead of global file type. Use when adding
+  a major feature, refactoring scattered code, or creating a new module. In this repository,
+  apply feature-first through the existing lib/pages/<feature> structure unless the user
+  explicitly asks for a lib/features clean-architecture migration.
 ---
 
 # Feature-First Architecture
 
 ## Purpose
 
-Feature-First (also called Vertical Slice Architecture) organizes code by **what it does**
-rather than **what type of file it is**. Every feature is a self-contained module with its own
-data, domain, and presentation layers. This dramatically reduces cognitive load, improves team
-scalability, and makes features safe to add, modify, or delete without touching unrelated code.
+Feature-first means code lives near the business area it belongs to. It does not always mean
+`lib/features/<feature>/data/domain/presentation`. In this app, the current feature-first
+shape is `lib/pages/<feature>/...`.
 
-## When to Activate
+## Preferred Shape In This Repo
 
-- Designing the structure of a new Flutter project
-- Adding a new major feature to an existing app
-- Migrating from a type-first structure (`/models`, `/screens`, `/services`)
-- When multiple developers are working on different features simultaneously
-- When a feature needs to be extracted into a separate package
+Use the local convention first:
 
-## When NOT to Activate
-
-- Very small apps with 1–3 screens (flat structure is acceptable)
-- When you're only adding a small widget to an existing screen
-
----
-
-## The Mental Model
-
-```
-TYPE-FIRST (avoid)               FEATURE-FIRST (recommended)
-─────────────────               ──────────────────────────
-lib/                            lib/
-├── models/                     ├── features/
-│   ├── user.dart               │   ├── auth/
-│   ├── product.dart            │   │   ├── data/
-│   └── order.dart              │   │   ├── domain/
-├── screens/                    │   │   └── presentation/
-│   ├── login_screen.dart       │   ├── products/
-│   ├── home_screen.dart        │   │   ├── data/
-│   └── profile_screen.dart     │   │   ├── domain/
-├── services/                   │   │   └── presentation/
-│   ├── auth_service.dart       │   └── orders/
-│   └── api_service.dart        │       ├── data/
-└── widgets/                    │       ├── domain/
-    └── ...                     │       └── presentation/
-                                ├── core/
-                                └── shared/
+```text
+lib/pages/<feature>/
+  controllers/
+  models/
+  services/
+  ui/
+  widgets/
+  utils/
 ```
 
----
+Examples already present:
 
-## Layers Inside Each Feature
+- `lib/pages/ads/controllers/models/services/ui`
+- `lib/pages/borsa/borsa_alaf/controllers/models/services/ui`
+- `lib/pages/weather/models/services/utils/widgets`
+- `lib/pages/cycleshome/leave_management/data/logic/pdf/ui`
 
-### Domain Layer (innermost — no dependencies)
+When adding to an existing area, mirror that area's exact names. For example, if a feature
+uses `logic/` instead of `controllers/`, continue with `logic/`.
 
-Pure Dart. No Flutter. No JSON. No external packages.
+## Clean Feature Layers
 
-```
-auth/domain/
-├── entities/
-│   └── user.dart              # Core business object
-├── repositories/
-│   └── auth_repository.dart   # Abstract interface
-└── usecases/
-    ├── login_usecase.dart
-    ├── logout_usecase.dart
-    └── get_current_user_usecase.dart
-```
+Use full clean layers only when the surrounding project already uses them or the user asks
+for a migration:
 
-```dart
-// auth/domain/entities/user.dart
-// ✅ Pure Dart — no imports from Flutter or JSON packages
-class User {
-  const User({
-    required this.id,
-    required this.email,
-    required this.displayName,
-  });
-
-  final String id;
-  final String email;
-  final String displayName;
-}
+```text
+lib/features/auth/
+  data/
+    datasources/
+    models/
+    repositories/
+  domain/
+    entities/
+    repositories/
+    usecases/
+  presentation/
+    pages/
+    widgets/
+    providers/
 ```
 
-```dart
-// auth/domain/repositories/auth_repository.dart
-// ✅ Abstract interface — domain defines the contract
-abstract class AuthRepository {
-  Future<User> login({required String email, required String password});
-  Future<void> logout();
-  Stream<User?> get authStateChanges;
-}
-```
+Do not mix this structure into one small part of the current repo without a migration plan.
 
-### Data Layer (implements domain contracts)
+## Boundary Rules
 
-```
-auth/data/
-├── datasources/
-│   ├── auth_local_datasource.dart    # SharedPreferences, Isar, etc.
-│   └── auth_remote_datasource.dart   # Firebase Auth, REST API, etc.
-├── models/
-│   └── user_model.dart               # JSON-serializable version of User
-└── repositories/
-    └── auth_repository_impl.dart     # Implements AuthRepository
-```
+- Feature UI belongs inside that feature, not in a global widgets folder.
+- Feature models belong inside that feature unless they are persisted globally in Isar.
+- Feature services own API/local business operations for that feature.
+- Cross-feature shared code should move to `lib/utils/` or a clearly named shared area only
+  after two or more real features use it.
+- Avoid direct feature-to-feature imports for business logic. Pass data through routes,
+  controllers/providers, or shared services.
 
-```dart
-// auth/data/models/user_model.dart
-// ✅ Data model — handles JSON serialization
-class UserModel extends User {
-  const UserModel({
-    required super.id,
-    required super.email,
-    required super.displayName,
-    this.photoUrl,
-  });
+## Migration Guidance
 
-  final String? photoUrl;
+If the user asks to migrate architecture:
 
-  factory UserModel.fromJson(Map<String, dynamic> json) => UserModel(
-    id: json['id'] as String,
-    email: json['email'] as String,
-    displayName: json['displayName'] as String,
-    photoUrl: json['photoUrl'] as String?,
-  );
+1. Pick one feature, preferably isolated and low-risk.
+2. Move files inside that feature only.
+3. Keep public imports stable where possible.
+4. Run analyzer/tests.
+5. Repeat feature by feature.
 
-  Map<String, dynamic> toJson() => {
-    'id': id,
-    'email': email,
-    'displayName': displayName,
-    'photoUrl': photoUrl,
-  };
-}
-```
-
-### Presentation Layer (UI + state)
-
-```
-auth/presentation/
-├── pages/
-│   ├── login_page.dart
-│   └── register_page.dart
-├── widgets/
-│   ├── login_form.dart
-│   └── auth_error_banner.dart
-└── providers/               # or bloc/ for BLoC projects
-    ├── auth_provider.dart
-    └── login_form_provider.dart
-```
-
----
-
-## Dependency Rule (Critical)
-
-```
-Presentation ──depends on──► Domain ◄──depends on── Data
-                              ▲
-                              │
-                      (never the reverse)
-```
-
-```dart
-// ✅ Presentation imports domain (via use case or provider)
-import 'package:myapp/features/auth/domain/usecases/login_usecase.dart';
-
-// ❌ Domain must NEVER import presentation or data
-// In auth/domain/entities/user.dart:
-import 'package:myapp/features/auth/data/models/user_model.dart'; // FORBIDDEN
-```
-
----
-
-## Cross-Feature Communication
-
-Features should NOT directly import each other. Instead:
-
-**Option 1 — Shared domain entity via `shared/` or `core/`:**
-```dart
-// core/entities/user_summary.dart — minimal cross-feature user representation
-class UserSummary { final String id; final String name; }
-```
-
-**Option 2 — Event bus or global provider:**
-```dart
-// A global Riverpod provider that features can watch
-@riverpod
-User? currentUser(Ref ref) => ref.watch(authProvider).valueOrNull?.user;
-```
-
-**Option 3 — Route parameters via GoRouter:**
-```dart
-// Pass data through navigation — features stay decoupled
-context.go('/product/${product.id}');
-```
-
----
-
-## Feature Registration Pattern
-
-Each feature registers its providers and routes in one place:
-
-```dart
-// features/auth/auth_feature.dart — feature entry point
-class AuthFeature {
-  static List<RouteBase> get routes => [
-    GoRoute(path: '/login', builder: (_, __) => const LoginPage()),
-    GoRoute(path: '/register', builder: (_, __) => const RegisterPage()),
-  ];
-
-  // Override providers for testing
-  static List<Override> testOverrides(AuthRepository mockRepo) => [
-    authRepositoryProvider.overrideWithValue(mockRepo),
-  ];
-}
-```
-
----
-
-## Migration: Type-First → Feature-First
-
-**Step 1**: Create `features/` folder
-**Step 2**: Pick the largest/most complex feature and create its folder
-**Step 3**: Move related screens, models, and services into the feature's layers
-**Step 4**: Fix imports (create aliases if needed)
-**Step 5**: Repeat for next feature
-**Step 6**: Move genuinely shared code to `core/` or `shared/`
-
-Do this incrementally — never try to migrate the entire codebase at once.
-
----
+Never migrate the whole app in one sweep unless explicitly requested.
 
 ## Anti-Patterns
 
-❌ **`features/auth/auth_model.dart`** — models should be in `data/models/`, not feature root
-❌ **Domain importing Flutter** — breaks the dependency rule; domain is pure Dart
-❌ **Shared state between features via global variables** — use providers or route params
-❌ **One giant `features/common/` with everything** — defeats the purpose of feature-first
-❌ **Deep nesting beyond 4 levels** — if you go deeper, the feature needs to be split
+- Creating `lib/features/` while the app still mostly uses `lib/pages/`.
+- Splitting a simple feature into `data/domain/presentation` with no real domain logic.
+- Creating giant `common`, `helpers`, or `shared` folders with unrelated code.
+- Moving files only for aesthetics without improving ownership or maintainability.
+- Adding empty folders from a template.
 
----
+## Checklist For AI
 
-## Implementation Checklist
-
-- [ ] `features/` directory created at `lib/features/`
-- [ ] Each feature has `data/`, `domain/`, `presentation/` sub-folders
-- [ ] Domain layer contains zero Flutter or JSON package imports
-- [ ] Data layer implements domain repository interfaces
-- [ ] Presentation layer only imports domain (via use cases or providers)
-- [ ] No direct imports between feature directories
-- [ ] `core/` for cross-cutting concerns (theme, routing, network)
-- [ ] `shared/` for reusable UI widgets used by ≥2 features
-- [ ] Routes registered centrally in `core/router/`
-
----
-
-## References
-
-- [Flutter Official Architecture Guide](https://docs.flutter.dev/app-architecture)
-- [Flutter Compass App Sample (Feature-First)](https://github.com/flutter/samples/tree/main/compass_app)
-- [Very Good CLI Project Template](https://github.com/VeryGoodOpenSource/very_good_cli)
-- [Reso Coder Clean Architecture Flutter](https://resocoder.com/flutter-clean-architecture-tdd/)
+- [ ] Did you inspect the feature's existing folder names first?
+- [ ] Did you keep new code inside `lib/pages/<feature>/` for this repo?
+- [ ] Did you avoid clean-architecture migration unless requested?
+- [ ] Are shared files shared because at least two real features need them?
+- [ ] Are imports kept stable and easy to understand?

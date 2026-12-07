@@ -2,7 +2,13 @@
   "id": "trachea",
   "label": "القصبة الهوائية",
   "description": "القصبة الهوائية تمر في الرقبة وتنقل الهواء من الحنجرة إلى الرئتين، وأعراضها تظهر ككحة أو صفير أو مد الرقبة وفتح الفم للتنفس.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "trachea",
+      "label": "القصبة الهوائية",
+      "path": "assets/images/chest/trachea/normal_trachea.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "ilt_neck_trachea",
@@ -81,7 +87,32 @@
         "contagious": true,
         "incubation_period": "2 - 15 يوم"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/1.jpg",
+          "label": "النيوكاسل في القصبة الهوائية - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/3.jpg",
+          "label": "النيوكاسل في القصبة الهوائية - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/4.jpg",
+          "label": "النيوكاسل في القصبة الهوائية - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/5.jpg",
+          "label": "النيوكاسل في القصبة الهوائية - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/6.jpg",
+          "label": "النيوكاسل في القصبة الهوائية - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/7.jpg",
+          "label": "النيوكاسل في القصبة الهوائية - صورة 6"
+        }
+      ]
     },
     {
       "id": "mycoplasma_neck_trachea",
@@ -104,7 +135,32 @@
         "contagious": true,
         "incubation_period": "6 - 21 يوم"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/1.jpg",
+          "label": "الميكوبلازما في القصبة الهوائية - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/2.jpg",
+          "label": "الميكوبلازما في القصبة الهوائية - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/4.jpg",
+          "label": "الميكوبلازما في القصبة الهوائية - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/6.jpg",
+          "label": "الميكوبلازما في القصبة الهوائية - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/7.jpg",
+          "label": "الميكوبلازما في القصبة الهوائية - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/8.jpg",
+          "label": "الميكوبلازما في القصبة الهوائية - صورة 6"
+        }
+      ]
     }
   ]
 }

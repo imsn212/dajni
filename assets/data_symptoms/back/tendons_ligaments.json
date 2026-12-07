@@ -31,7 +31,32 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة؛ يظهر غالبا خلال أول أسبوعين إلى ثلاثة أسابيع مع النمو السريع أو نقص العناصر."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/perosis/1.jpg",
+          "label": "انزلاق الوتر - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/perosis/2.jpg",
+          "label": "انزلاق الوتر - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/perosis/3.jpg",
+          "label": "انزلاق الوتر - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/perosis/4.jpg",
+          "label": "انزلاق الوتر - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/perosis/5.jpg",
+          "label": "انزلاق الوتر - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/perosis/6.jpg",
+          "label": "انزلاق الوتر - صورة 6"
+        }
+      ]
     },
     {
       "id": "viral_arthritis_tendons_ligaments",
@@ -54,7 +79,32 @@
         "contagious": true,
         "incubation_period": "عدة أيام إلى أسابيع حسب العمر والمناعة ومصدر العدوى."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/1.jpg",
+          "label": "التهاب الأوتار والمفاصل الفيروسي - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/2.jpg",
+          "label": "التهاب الأوتار والمفاصل الفيروسي - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/3.jpg",
+          "label": "التهاب الأوتار والمفاصل الفيروسي - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/4.jpg",
+          "label": "التهاب الأوتار والمفاصل الفيروسي - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/5.jpg",
+          "label": "التهاب الأوتار والمفاصل الفيروسي - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/6.jpg",
+          "label": "التهاب الأوتار والمفاصل الفيروسي - صورة 6"
+        }
+      ]
     },
     {
       "id": "staphylococcosis_tendons_ligaments",
@@ -77,7 +127,32 @@
         "contagious": true,
         "incubation_period": "غالبا عدة أيام بعد الجروح أو دخول العدوى للدم."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/1.jpg",
+          "label": "التهاب أوتار بكتيري - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/2.jpg",
+          "label": "التهاب أوتار بكتيري - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/3.jpg",
+          "label": "التهاب أوتار بكتيري - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/4.jpg",
+          "label": "التهاب أوتار بكتيري - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/5.jpg",
+          "label": "التهاب أوتار بكتيري - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/6.jpg",
+          "label": "التهاب أوتار بكتيري - صورة 6"
+        }
+      ]
     },
     {
       "id": "mycoplasma_tendons_ligaments",
@@ -100,7 +175,32 @@
         "contagious": true,
         "incubation_period": "غالبا من عدة أيام إلى أسبوعين حسب شدة العدوى والإجهاد."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/1.jpg",
+          "label": "ميكوبلازما مع التهاب أوتار - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/2.jpg",
+          "label": "ميكوبلازما مع التهاب أوتار - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/4.jpg",
+          "label": "ميكوبلازما مع التهاب أوتار - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/6.jpg",
+          "label": "ميكوبلازما مع التهاب أوتار - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/7.jpg",
+          "label": "ميكوبلازما مع التهاب أوتار - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/mycoplasma/8.jpg",
+          "label": "ميكوبلازما مع التهاب أوتار - صورة 6"
+        }
+      ]
     }
   ]
 }

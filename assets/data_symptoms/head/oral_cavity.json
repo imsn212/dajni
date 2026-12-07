@@ -2,7 +2,13 @@
   "id": "oral_cavity",
   "label": "الفم / اللسان",
   "description": "الفم واللسان مسؤولان عن تناول الطعام والبلع في الدواجن",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "oral_cavity",
+      "label": "الفم / اللسان",
+      "path": "assets/images/head/mouth_and_tongue/normal_mouth_and_tongue.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "candidiasis_thrush",

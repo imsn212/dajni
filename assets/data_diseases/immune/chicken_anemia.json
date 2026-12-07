@@ -387,6 +387,16 @@
     {
       "path": "assets/data_diseases/immune/images/chicken_anemia/18.jpg",
       "label": "مجموعة من التغيرات المصاحبة للمرض، تشمل النزيفات تحت الجلد، والتهاب الأنسجة، وتغيرات نخاع العظم والكبد."
+    },
+    {
+      "id": "chicken_anemia_img_19",
+      "path": "assets/data_diseases/immune/images/chicken_anemia/5.webp",
+      "label": "مرض فقر الدم المعدي - صورة 19"
+    },
+    {
+      "id": "chicken_anemia_img_20",
+      "path": "assets/data_diseases/immune/images/chicken_anemia/6.webp",
+      "label": "مرض فقر الدم المعدي - صورة 20"
     }
   ],
   "severity": "متوسط إلى شديد، وتزداد الخطورة في الكتاكيت الصغيرة التي لا تمتلك أجسامًا مضادة أمية كافية. وقد يكون المرض شديدًا مع وجود أنيميا ونزيفات وتثبيط مناعي، بينما قد تحدث العدوى تحت الإكلينيكية في الأعمار الأكبر.",

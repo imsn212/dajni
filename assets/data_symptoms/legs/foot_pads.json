@@ -2,7 +2,13 @@
   "id": "foot_pads",
   "label": "وسائد القدم",
   "description": "خريطة سريعة للأمراض التي تظهر علاماتها على وسائد القدم وأسفل القدم في الدواجن، خصوصا في بداري التسمين مع الفرشة الرطبة أو الخشنة.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "foot_pads",
+      "label": "وسادة القدم",
+      "path": "assets/images/legs/foot_pads/normal_foot_pads.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "footpad_dermatitis_foot_pads",
@@ -25,7 +31,32 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة؛ تظهر العلامات تدريجيا مع استمرار البلل والاحتكاك."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skin_feathers/images/footpad_dermatitis_hock_burn/1.jpg",
+          "label": "التهاب وسادة القدم وحرق العرقوب - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/footpad_dermatitis_hock_burn/2.jpg",
+          "label": "التهاب وسادة القدم وحرق العرقوب - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/footpad_dermatitis_hock_burn/3.jpg",
+          "label": "التهاب وسادة القدم وحرق العرقوب - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/footpad_dermatitis_hock_burn/4.jpg",
+          "label": "التهاب وسادة القدم وحرق العرقوب - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/footpad_dermatitis_hock_burn/5.jpg",
+          "label": "التهاب وسادة القدم وحرق العرقوب - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/footpad_dermatitis_hock_burn/6.jpg",
+          "label": "التهاب وسادة القدم وحرق العرقوب - صورة 6"
+        }
+      ]
     },
     {
       "id": "staphylococcosis_foot_pads",
@@ -48,7 +79,32 @@
         "contagious": true,
         "incubation_period": "غالبا عدة أيام بعد حدوث الجروح أو تلوثها بالبكتيريا."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/1.jpg",
+          "label": "عدوى المكورات العنقودية في القدم - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/2.jpg",
+          "label": "عدوى المكورات العنقودية في القدم - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/3.jpg",
+          "label": "عدوى المكورات العنقودية في القدم - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/4.jpg",
+          "label": "عدوى المكورات العنقودية في القدم - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/5.jpg",
+          "label": "عدوى المكورات العنقودية في القدم - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/6.jpg",
+          "label": "عدوى المكورات العنقودية في القدم - صورة 6"
+        }
+      ]
     }
   ]
 }

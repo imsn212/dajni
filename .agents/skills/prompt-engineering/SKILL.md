@@ -1,34 +1,63 @@
 ---
 name: prompt-engineering
 description: >
-  Best practices for writing prompts and guiding AI agents in Antigravity IDE or Cursor. 
-  Covers the Agent Skills standard (SKILL.md), providing context, defining constraints, and stepwise execution.
+  Write effective prompts and maintain .agents/skills instructions for Codex, Cursor, or
+  other coding agents. Use when creating or updating SKILL.md files, defining agent rules,
+  converting repeated feedback into reusable guidance, or improving planning/execution prompts.
 ---
 
-# Prompt Engineering & Agent Skills
+# Prompt Engineering And Agent Skills
 
 ## Purpose
-Ensure the AI Agent operates predictably, strictly follows rules, and leverages `.agents/skills/` efficiently based on community standard AI interaction patterns.
 
-## 1. The SKILL.md Standard
-Any new rule or workflow must be codified into a `SKILL.md` file inside `.agents/skills/[skill-name]/`.
-- **YAML Frontmatter:** Must contain `name` and `description`. The description is the *trigger* for the AI.
-- **Length:** Keep under 500 lines. Use external files in the same folder if needed.
-- **Checklists:** End every skill with a "Checklist for AI" to enforce self-correction before writing code.
+Turn repeated preferences into durable instructions that are easy for an AI coding agent to
+apply. A good prompt or skill is specific enough to guide behavior, but short enough to stay
+usable.
 
-## 2. Stepwise Execution (No Yolo Coding)
-When asked to build a complex feature, the AI MUST:
-1. Stop and read the relevant `SKILL.md` files.
-2. Outline an `implementation_plan.md`.
-3. Ask the user for approval.
-4. Execute strictly according to the plan.
+## Skill Writing Rules
 
-## 3. Context Provision
-When generating code, the AI must explicitly link references:
-- Use `// See: ui-impeccable/SKILL.md` in comments if a weird UI design choice is made based on a skill.
-- Only apply skills that match the User's explicit intent.
+- Keep `SKILL.md` focused on actions and decisions, not long essays.
+- Put only `name` and a clear `description` in frontmatter unless extra metadata is required.
+- The description should say when the skill should trigger.
+- Prefer examples that match the current codebase.
+- End with a checklist the agent can actually verify.
+- Move long references into `references/` instead of bloating `SKILL.md`.
 
-## Checklist for AI
-- [ ] Are you writing a massive block of code without an approved plan? (❌ STOP)
-- [ ] Did you check if there is an existing `SKILL.md` for this feature before starting?
-- [ ] Did you use `search_web` to verify standard package usage if unsure?
+## Prompt Template For Coding Tasks
+
+```text
+Goal:
+[What should change?]
+
+Context:
+[Files, feature area, constraints, screenshots, data examples]
+
+Rules:
+[Architecture/style/testing requirements]
+
+Acceptance:
+[How we know it is done]
+```
+
+## Good Agent Instructions
+
+- Name the exact feature area or files when possible.
+- Say whether the agent should edit code, only review, or only plan.
+- Include the preferred project convention, such as `lib/pages/<feature>/controllers/models/services/ui`.
+- Mention testing expectations: analyze, unit tests, widget tests, or manual verification.
+- Keep "do not" rules rare and important.
+
+## Maintaining This Repo's Skills
+
+- Update skills when feedback repeats more than once.
+- Prefer repository-specific guidance over generic Flutter ideals.
+- Avoid telling agents to migrate architecture unless the user explicitly asks.
+- Keep encoding clean UTF-8; avoid mojibake such as broken checkmark/cross characters.
+
+## Checklist For AI
+
+- [ ] Is the prompt/skill clear about when it applies?
+- [ ] Does it match the current repository conventions?
+- [ ] Is it shorter than the problem it solves?
+- [ ] Does it include concrete acceptance criteria or a checklist?
+- [ ] Are examples current and free of stale tool names?

@@ -230,6 +230,11 @@
     {
       "path": "assets/data_diseases/nervous/images/avian_encephalomyelitis/10.jpg",
       "label": "التهاب الدماغ والنخاع الوبائي — نسيج المعدة الغدية: بؤر ارتشاح لمفاوي في الطبقة العضلية. قص من الشكل 2E. المصدر: Achhal Elkadmiri وآخرون، Frontiers in Veterinary Science (2026)، DOI: 10.3389/fvets.2026.1870787."
+    },
+    {
+      "id": "avian_encephalomyelitis_img_11",
+      "path": "assets/data_diseases/nervous/images/avian_encephalomyelitis/11.jpg",
+      "label": "التهاب الدماغ والنخاع الوبائي - صورة 11"
     }
   ],
   "severity": "متوسطة إلى شديدة في الكتاكيت الصغيرة، وقد تكون شديدة جدًا في الحالات التي تتطور إلى الشلل وعدم القدرة على التغذية والشرب. أما في الطيور البالغة فتكون الإصابة غالبًا دون أعراض عصبية واضحة، وقد تظهر في صورة انخفاض مؤقت في إنتاج البيض.",

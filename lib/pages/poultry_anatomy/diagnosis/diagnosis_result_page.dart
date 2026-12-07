@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 import 'controllers/diagnosis_controller.dart';
 import 'widgets/diagnosis_result_widget.dart';
 import 'utils/diagnosis_utils.dart';
+import '../widgets/veterinary_disclaimer_box.dart';
 
 class DiagnosisResultPage extends StatelessWidget {
   const DiagnosisResultPage({super.key});
@@ -126,6 +127,11 @@ class DiagnosisResultPage extends StatelessWidget {
               // Results
               Expanded(
                 child: DiagnosisResultWidget(results: controller.results),
+              ),
+
+              const Padding(
+                padding: EdgeInsets.fromLTRB(16, 8, 16, 8),
+                child: VeterinaryDisclaimerBox(),
               ),
 
               // Bottom action - Edit symptoms only

@@ -1,28 +1,36 @@
 ---
 name: linting
 description: >
-  Configure and enforce strict linting rules using very_good_analysis. Covers analysis_options.yaml 
-  setup, fixing warnings, and treating lints as errors. Use when initializing a project or during code review.
+  Configure and respect Dart/Flutter linting. Use when editing analysis_options.yaml,
+  fixing analyzer warnings, generating new code, or reviewing style. Prefer the project's
+  existing lint baseline before proposing stricter packages.
 ---
 
-# Strict Linting (Very Good Analysis)
+# Linting
 
 ## Purpose
-Enforce the highest standard of Dart/Flutter code quality. The community standard for pedantic linting is `very_good_analysis` by Very Good Ventures, which enables >85% of available lint rules.
 
-## 1. Setup & Configuration
-Always prefer `very_good_analysis` over the default `flutter_lints`.
+Keep code consistent and catch bugs early. Do not make linting a surprise migration: inspect
+the existing `analysis_options.yaml` before changing rules.
+
+## Workflow
+
+1. Read `analysis_options.yaml`.
+2. Detect whether the project uses `flutter_lints`, `very_good_analysis`, or custom rules.
+3. Generate code that already satisfies the current rules.
+4. Run `flutter analyze` when practical.
+5. Only tighten rules if the user asks or the change is small and clearly justified.
+
+## Code Generation Rules
+
+- Prefer `const` constructors and widgets when possible.
+- Prefer `final` for locals and fields that do not change.
+- Keep imports sorted and remove unused imports.
+- Avoid `print`; use the project's logging/debug pattern.
+- Do not commit changes to generated files manually unless they were regenerated.
+- Keep generated files excluded from analyzer where appropriate:
 
 ```yaml
-# pubspec.yaml
-dev_dependencies:
-  very_good_analysis: ^6.0.0 # Or latest version
-```
-
-```yaml
-# analysis_options.yaml
-include: package:very_good_analysis/analysis_options.yaml
-
 analyzer:
   exclude:
     - "**/*.g.dart"
@@ -30,24 +38,20 @@ analyzer:
     - "**/*.mocks.dart"
 ```
 
-## 2. Core Enforced Rules (AI Must Follow)
-When generating code, you MUST adhere to these strict rules:
-- **`prefer_const_constructors`**: Always use `const` for widgets and classes when possible.
-- **`prefer_final_fields` / `prefer_final_locals`**: Variables that don't change must be `final`.
-- **`public_member_api_docs`**: (If enabled) All public classes and methods must have dartdoc comments `///`.
-- **`sort_constructors_first`**: Constructors must be the first method in a class.
+## Handling Strict Lints
 
-## 3. Handling Exceptions
-If a rule absolutely must be violated for a specific technical reason, suppress it locally rather than globally.
+If a lint must be suppressed, suppress it locally and explain why in the smallest possible
+scope.
 
 ```dart
-// ignore: cascade_invocations
-final object = MyObject();
-object.doSomething();
+// ignore: avoid_dynamic_calls
+final value = dynamicPayload['value'];
 ```
 
-## Checklist for AI
-- [ ] Is the code `const` correct?
-- [ ] Are all variables `final` where applicable?
-- [ ] Are constructors placed at the top of the class?
-- [ ] Are generated files (`.g.dart`, `.freezed.dart`) excluded from analysis?
+## Checklist For AI
+
+- [ ] Did you inspect the current lint configuration first?
+- [ ] Does new code avoid analyzer warnings?
+- [ ] Are imports clean and unused code removed?
+- [ ] Are suppressions local and justified?
+- [ ] Did you avoid upgrading the lint package unless requested?

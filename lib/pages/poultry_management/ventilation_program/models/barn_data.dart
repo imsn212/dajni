@@ -57,6 +57,47 @@ enum InsulationLevel {
   weak,
 }
 
+/// مادة السقف (Roof Material) — القيمة الأولى legacy للتوافق مع السجلات القديمة
+enum RoofMaterial {
+  legacy,
+  metalNoInsulation,
+  metalWithFoil,
+  asbestosCement,
+  sandwich5cm,
+  sandwich10cm,
+  metalFiberglass10cm,
+  puSpray5cm,
+  concreteSlab,
+  woodReedStraw,
+}
+
+/// مادة الجدران (Wall Material) — القيمة الأولى legacy للتوافق مع السجلات القديمة
+enum WallMaterial {
+  legacy,
+  brick12,
+  brick25,
+  brickFoam5cm,
+  concreteBlock20,
+  sandwich5cm,
+  sandwich10cm,
+  metalSheet,
+  plasticCurtain,
+}
+
+/// موقع الشفاطات (Fan Placement)
+enum FanPlacement {
+  endWall,
+  sideWalls,
+  endAndSide,
+}
+
+/// نوع الهيتر (Heater Type)
+enum HeaterType {
+  directGas,
+  indirect,
+  electric,
+}
+
 
 // ════════════════════════════════════════════════════════════════════
 // نموذج بيانات العنبر الواحد — Isar Collection
@@ -80,6 +121,25 @@ class BarnData {
   /// درجة عزل العنبر — ممتاز / متوسط / ضعيف
   @enumerated
   InsulationLevel insulationLevel = InsulationLevel.average;
+
+  /// مادة السقف
+  @enumerated
+  RoofMaterial roofMaterial = RoofMaterial.legacy;
+
+  /// مادة الجدران
+  @enumerated
+  WallMaterial wallMaterial = WallMaterial.legacy;
+
+  /// موقع الشفاطات
+  @enumerated
+  FanPlacement fanPlacement = FanPlacement.endWall;
+
+  /// نوع الهيتر
+  @enumerated
+  HeaterType heaterType = HeaterType.directGas;
+
+  /// ارتفاع جلسة الشباك عن الأرض (متر) — قابل لأن يكون null للتوافق مع السجلات القديمة
+  double? windowSillHeight;
 
 
   // ════════════════════════════════════════════════════════════════════
@@ -251,6 +311,10 @@ class BarnData {
   /// مساحة أرضية العنبر (م²)
   @ignore
   double get floorArea => barnLength * barnWidth;
+
+  /// ارتفاع جلسة الشباك الفعلي (افتراضي 1.2 م)
+  @ignore
+  double get sillHeight => windowSillHeight ?? 1.2;
 
   /// حجم العنبر (م³)
   @ignore
@@ -452,6 +516,11 @@ class BarnData {
     required this.barnType,
     this.farmingType = FarmingType.floor,
     this.insulationLevel = InsulationLevel.average,
+    this.roofMaterial = RoofMaterial.legacy,
+    this.wallMaterial = WallMaterial.legacy,
+    this.fanPlacement = FanPlacement.endWall,
+    this.heaterType = HeaterType.directGas,
+    this.windowSillHeight,
     this.barnLength = 0,
     this.barnWidth = 0,
     this.barnHeight = 0,

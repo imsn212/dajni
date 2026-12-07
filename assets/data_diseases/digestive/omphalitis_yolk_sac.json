@@ -150,7 +150,23 @@
       "notes": "يفيد في تقليل تلوث المياه والخطوط، ولا يخلط عشوائيا مع الأدوية أو اللقاحات"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "id": "omphalitis_yolk_sac_img_1",
+      "path": "assets/data_diseases/digestive/images/omphalitis_yolk_sac/1.jpg",
+      "label": "التهاب السرة وكيس المح - صورة 1"
+    },
+    {
+      "id": "omphalitis_yolk_sac_img_2",
+      "path": "assets/data_diseases/digestive/images/omphalitis_yolk_sac/2.jpg",
+      "label": "التهاب السرة وكيس المح - عدم امتصاص كيس المح بالتشريح"
+    },
+    {
+      "id": "omphalitis_yolk_sac_img_3",
+      "path": "assets/data_diseases/digestive/images/omphalitis_yolk_sac/3.jpg",
+      "label": "التهاب السرة - سرة متورمة داكنة غير ملتئمة في الكتكوت"
+    }
+  ],
   "severity": "شديد في الكتاكيت حديثة الفقس",
   "contagious": false,
   "mortality_rate": "متغير؛ قد يكون مرتفعا في أول أسبوع إذا كان التلوث شديدا أو التحضين سيئا",

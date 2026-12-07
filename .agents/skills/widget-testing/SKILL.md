@@ -1,54 +1,77 @@
 ---
 name: widget-testing
 description: >
-  Write widget tests in Flutter to verify UI behavior. Covers WidgetTester, finders, 
-  simulating user interaction (taps, text input), and preventing flakiness.
+  Write Flutter widget tests for pages and reusable widgets. Covers WidgetTester, keys,
+  pumping MaterialApp/ProviderScope, Arabic/RTL text, navigation, form input, and avoiding
+  flaky waits.
 ---
 
 # Widget Testing Best Practices
 
 ## Purpose
-Ensure UI components render correctly and handle user interactions without launching a full emulator. Based on the Flutter team's "Reducing Test Flakiness" guidelines.
 
-## 1. Isolation
-Test widgets in isolation. Do not pump the entire `MyApp` unless writing an Integration Test. Pump the specific Widget wrapped in a `MaterialApp` or `ProviderScope`.
+Verify that UI renders and responds correctly without launching a full device. Keep tests
+small, deterministic, and close to the widget being tested.
+
+## Test Harness
+
+Pump the smallest useful widget. Wrap it with the dependencies it actually needs.
 
 ```dart
-testWidgets('Counter increments', (WidgetTester tester) async {
-  // Arrange
-  await tester.pumpWidget(
-    ProviderScope(
-      child: MaterialApp(
-        home: CounterScreen(),
-      ),
+await tester.pumpWidget(
+  const MaterialApp(
+    home: Directionality(
+      textDirection: TextDirection.rtl,
+      child: MyWidget(),
     ),
-  );
-
-  // Act
-  await tester.tap(find.byIcon(Icons.add));
-  await tester.pumpAndSettle(); // Wait for animations to finish
-
-  // Assert
-  expect(find.text('1'), findsOneWidget);
-});
+  ),
+);
 ```
 
-## 2. Reliable Finders (Keys)
-Do not rely exclusively on `find.text()` which breaks if translations change. Use `ValueKey` or `Key` for critical interactive elements.
+Use `ProviderScope` when Riverpod providers are involved, and override dependencies instead
+of touching real services/databases.
 
 ```dart
-// In UI: ElevatedButton(key: const Key('login_button'), ...)
-
-// In Test:
-await tester.tap(find.byKey(const Key('login_button')));
+await tester.pumpWidget(
+  ProviderScope(
+    overrides: [
+      adControllerProvider.overrideWithValue(fakeController),
+    ],
+    child: const MaterialApp(home: AdsPage()),
+  ),
+);
 ```
 
-## 3. Preventing Flakiness
-- **Never use `Future.delayed`** in widget tests to wait for things. Use `tester.pumpAndSettle()` or `tester.pump(const Duration(seconds: 1))`.
-- If an animation is infinite (like a `CircularProgressIndicator`), `pumpAndSettle()` will time out. In that case, use `tester.pump()` a few times manually.
+## Finders
 
-## Checklist for AI
-- [ ] Are interactive elements targeted using `find.byKey` where possible?
-- [ ] Is `tester.pumpAndSettle()` used after taps to allow animations to complete?
-- [ ] Is the widget tested in isolation (wrapped in `MaterialApp`) rather than booting the whole app?
-- [ ] Are infinite animations handled carefully without calling `pumpAndSettle()`?
+- Use `find.byKey` for critical buttons, fields, list items, and navigation targets.
+- Use `find.text` for user-visible copy that is part of the behavior being tested.
+- Avoid fragile finders based on widget tree depth.
+
+```dart
+await tester.tap(find.byKey(const Key('submit_ad_button')));
+await tester.pumpAndSettle();
+```
+
+## Arabic And RTL
+
+For Arabic-heavy screens, test at least one RTL render path:
+
+- Wrap with `Directionality(textDirection: TextDirection.rtl)`.
+- Verify rows do not overflow.
+- Prefer semantic labels/keys over English-only text finders.
+
+## Async And Animations
+
+- Use `pumpAndSettle()` after finite animations/navigation.
+- Do not use `pumpAndSettle()` while infinite loaders are visible.
+- Never use `Future.delayed` as a wait strategy in tests.
+- Use fake repositories/services instead of real network calls.
+
+## Checklist For AI
+
+- [ ] Is the test focused on one widget/page behavior?
+- [ ] Are external services mocked or faked?
+- [ ] Are important interactive elements keyed?
+- [ ] Is RTL covered for Arabic-facing UI when relevant?
+- [ ] Are waits deterministic and free of `Future.delayed`?

@@ -2,7 +2,13 @@
   "id": "leg_bones",
   "label": "عظام الساق",
   "description": "خريطة سريعة للأمراض التي تظهر علاماتها على عظام الساق في الدواجن، خصوصا عظام الفخذ والساق ومناطق النمو في بداري التسمين.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "leg_bones",
+      "label": "عظام الأرجل",
+      "path": "assets/images/legs/leg_bones/normal_leg_bones.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "rickets_leg_bones",
@@ -25,7 +31,32 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة لأنه اضطراب تغذوي؛ تظهر العلامات تدريجيا حسب شدة النقص وسرعة النمو."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/1.jpg",
+          "label": "لين العظام والكساح - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/2.jpg",
+          "label": "لين العظام والكساح - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/3.jpg",
+          "label": "لين العظام والكساح - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/4.jpg",
+          "label": "لين العظام والكساح - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/5.jpg",
+          "label": "لين العظام والكساح - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/rickets/6.jpg",
+          "label": "لين العظام والكساح - صورة 6"
+        }
+      ]
     },
     {
       "id": "calcium_deficiency_leg_bones",
@@ -48,7 +79,32 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة؛ العلامات ترتبط بمدة وشدة نقص الكالسيوم أو ضعف امتصاصه."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/1.jpg",
+          "label": "نقص الكالسيوم - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/2.jpg",
+          "label": "نقص الكالسيوم - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/12.jpg",
+          "label": "نقص الكالسيوم - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/13.jpg",
+          "label": "نقص الكالسيوم - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/14.jpg",
+          "label": "نقص الكالسيوم - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/15.jpg",
+          "label": "نقص الكالسيوم - صورة 6"
+        }
+      ]
     },
     {
       "id": "tibial_dyschondroplasia_leg_bones",
@@ -71,7 +127,32 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة؛ تظهر غالبا خلال مرحلة النمو السريع في بداري التسمين."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/tibial_dyschondroplasia/1.jpg",
+          "label": "خلل غضروف عظمة الساق - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/tibial_dyschondroplasia/2.jpg",
+          "label": "خلل غضروف عظمة الساق - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/tibial_dyschondroplasia/3.jpg",
+          "label": "خلل غضروف عظمة الساق - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/tibial_dyschondroplasia/4.jpg",
+          "label": "خلل غضروف عظمة الساق - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/tibial_dyschondroplasia/5.jpg",
+          "label": "خلل غضروف عظمة الساق - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/tibial_dyschondroplasia/6.jpg",
+          "label": "خلل غضروف عظمة الساق - صورة 6"
+        }
+      ]
     },
     {
       "id": "bco_leg_bones",
@@ -94,7 +175,32 @@
         "contagious": true,
         "incubation_period": "تظهر غالبا بعد عدة أيام إلى أسابيع من وصول البكتيريا للعظم، وتزيد في مرحلة النمو السريع."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/bacterial_chondronecrosis_osteomyelitis/1.jpg",
+          "label": "التهاب العظام البكتيري - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/bacterial_chondronecrosis_osteomyelitis/2.jpg",
+          "label": "التهاب العظام البكتيري - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/bacterial_chondronecrosis_osteomyelitis/3.jpg",
+          "label": "التهاب العظام البكتيري - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/bacterial_chondronecrosis_osteomyelitis/4.jpg",
+          "label": "التهاب العظام البكتيري - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/bacterial_chondronecrosis_osteomyelitis/5.jpg",
+          "label": "التهاب العظام البكتيري - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/bacterial_chondronecrosis_osteomyelitis/6.jpg",
+          "label": "التهاب العظام البكتيري - صورة 6"
+        }
+      ]
     },
     {
       "id": "osteoporosis_leg_bones",
@@ -117,7 +223,28 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة؛ الحالة تتكون تدريجيا مع سوء التغذية أو الإجهاد أو طول فترة الإنتاج."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/osteoporosis/1.jpg",
+          "label": "هشاشة العظام - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/osteoporosis/2.jpg",
+          "label": "هشاشة العظام - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/osteoporosis/3.jpg",
+          "label": "هشاشة العظام - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/osteoporosis/4.jpg",
+          "label": "هشاشة العظام - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/osteoporosis/5.jpg",
+          "label": "هشاشة العظام - صورة 5"
+        }
+      ]
     }
   ]
 }

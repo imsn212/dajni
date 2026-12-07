@@ -39,18 +39,23 @@ class ThermalMath {
     double airSpeedMs,
     int ageInDays,
   ) {
-    // ── تأثير الرطوبة ──
-    // كل 10% زيادة فوق 50% ← +1°C محسوسة
-    // كل 10% نقصان تحت 50% ← -1°C محسوسة
-    final rhEffect = (humidity - 50.0) / 10.0;
+    // ── تأثير الرطوبة: يرفع المحسوسة فقط في الأجواء الدافئة (T > 24°C) ──
+    double rhEffect = 0.0;
+    if (actualTemp > 24.0) {
+      final warmScale = ((actualTemp - 24.0) / 8.0).clamp(0.0, 1.0);
+      rhEffect = ((humidity - 50.0) / 10.0) * warmScale * 1.2;
+    } else if (humidity < 45.0 && ageInDays <= 7) {
+      // الجفاف الشديد في التحضين يبرد الكتكوت قليلاً عبر التبخر
+      rhEffect = -((45.0 - humidity) / 15.0) * 0.8;
+    }
 
-    // ── تأثير Wind Chill ──
-    // يبدأ من سرعة 0.3 م/ث (عتبة الشعور)
-    // المعامل يتغير حسب العمر (الصغار أكثر حساسية)
+    // ── تأثير Wind Chill المعتمد على العمر والحرارة (يفقد أثره فوق 38°C) ──
+    final vThreshold = ageInDays <= 7 ? 0.15 : (ageInDays <= 14 ? 0.20 : 0.30);
     double windChill = 0.0;
-    if (airSpeedMs > 0.3) {
+    if (actualTemp < 38.0 && airSpeedMs > vThreshold) {
       final factor = _windChillFactor(ageInDays);
-      windChill = (airSpeedMs - 0.3) * factor;
+      final tempScale = ((38.0 - actualTemp) / 12.0).clamp(0.25, 1.25);
+      windChill = (airSpeedMs - vThreshold) * factor * tempScale;
     }
 
     return actualTemp + rhEffect - windChill;

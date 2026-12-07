@@ -1,21 +1,23 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:dajn/pages/rates/breeds/breed_guide.dart';
-import '../services/ventilation_advisor.dart';
 import '../controllers/ventilation_controller.dart';
-import '../ventilation_simulation/widgets/viz_page.dart';
-import 'chick_distribution_page.dart';
+import '../ventilation_studio/studio_controller.dart';
+import '../ventilation_studio/widgets/studio_page.dart';
 import 'comprehensive_analysis_page.dart';
 
 class DayOptionsPage extends StatefulWidget {
   final int day;
   final double currentTemp;
+  final double? maxTemp;
+  final double? minTemp;
   final double currentHumidity;
 
   const DayOptionsPage({
     super.key,
     required this.day,
     required this.currentTemp,
+    this.maxTemp,
+    this.minTemp,
     required this.currentHumidity,
   });
 
@@ -119,32 +121,22 @@ class _DayOptionsPageState extends State<DayOptionsPage> with SingleTickerProvid
                     );
                     return;
                   }
-                  final birdCount = ctrl.activeCycle != null && ctrl.activeBarns.isNotEmpty
-                      ? ctrl.activeCycle!.birdCountForBarn(_selectedBarnIndex)
-                      : 0;
-                  final analysis = ctrl.analyzeSpecificDay(widget.day, barnIndex: _selectedBarnIndex);
-                  final recommendation = VentilationAdvisor.recommendDay(
-                    barn: barn,
-                    dayNumber: widget.day,
-                    maxOutsideTemp: widget.currentTemp,
-                    minOutsideTemp: widget.currentTemp,
-                    birdCount: birdCount,
-                    breed: ctrl.activeBreed ?? BreedType.ross308,
-                    humidity: widget.currentHumidity,
-                  );
-
-                  Navigator.push(context, MaterialPageRoute(builder: (_) => ChangeNotifierProvider<VentilationController>.value(
-                    value: ctrl,
-                    child: VizPage(
-                      barn: barn,
-                      dayNumber: widget.day,
-                      birdCount: birdCount,
-                      outsideTemp: widget.currentTemp,
-                      outsideHumidity: widget.currentHumidity,
-                      analysis: analysis,
-                      recommendation: recommendation,
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => ChangeNotifierProvider<VentilationController>.value(
+                        value: ctrl,
+                        child: VentilationStudioPage(
+                          barn: barn,
+                          cycle: ctrl.activeCycle,
+                          day: widget.day,
+                          barnIndex: _selectedBarnIndex,
+                          initialDayData: ctrl.getDayData(widget.day),
+                          parentController: ctrl,
+                        ),
+                      ),
                     ),
-                  )));
+                  );
                 },
               ),
               const SizedBox(height: 16),
@@ -156,11 +148,32 @@ class _DayOptionsPageState extends State<DayOptionsPage> with SingleTickerProvid
                 icon: Icons.pets_rounded,
                 color: Colors.orangeAccent,
                 onTap: () {
-                  Navigator.push(context, MaterialPageRoute(builder: (_) => ChickDistributionPage(
-                    day: widget.day,
-                    currentTemp: widget.currentTemp,
-                    currentHumidity: widget.currentHumidity,
-                  )));
+                  if (_selectedBarnIndex >= ctrl.activeBarns.length) _selectedBarnIndex = 0;
+                  final barn = ctrl.activeBarns.isNotEmpty ? ctrl.activeBarns[_selectedBarnIndex] : null;
+                  if (barn == null) {
+                    ScaffoldMessenger.of(context).showSnackBar(
+                      const SnackBar(content: Text('العنبر غير متوفر حالياً')),
+                    );
+                    return;
+                  }
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => ChangeNotifierProvider<VentilationController>.value(
+                        value: ctrl,
+                        child: VentilationStudioPage(
+                          barn: barn,
+                          cycle: ctrl.activeCycle,
+                          day: widget.day,
+                          barnIndex: _selectedBarnIndex,
+                          initialDayData: ctrl.getDayData(widget.day),
+                          parentController: ctrl,
+                          initialLayer: StudioLayer.effective,
+                          initialShowBirds: true,
+                        ),
+                      ),
+                    ),
+                  );
                 },
               ),
               const SizedBox(height: 16),

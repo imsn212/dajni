@@ -11,12 +11,22 @@
     {
       "id": "crop",
       "label": "الحوصلة",
-      "path": "assets/images/neck/normal_neck.jpg"
+      "path": "assets/images/neck/crop/normal_crop.jpg"
     },
     {
       "id": "trachea",
       "label": "القصبة الهوائية",
       "path": "assets/images/chest/trachea/normal_trachea.jpg"
+    },
+    {
+      "id": "parathyroid",
+      "label": "الغدة الجار درقية",
+      "path": "assets/images/neck/parathyroid/normal_parathyroid.jpg"
+    },
+    {
+      "id": "cervical_vertebrae",
+      "label": "الفقرات العنقية",
+      "path": "assets/images/neck/cervical_vertebrae/normal_cervical_vertebrae.jpg"
     }
   ],
   "sub_parts": [
@@ -31,10 +41,6 @@
     {
       "id": "trachea",
       "file": "assets/data_symptoms/neck/trachea.json"
-    },
-    {
-      "id": "thyroid",
-      "file": "assets/data_symptoms/neck/thyroid.json"
     },
     {
       "id": "parathyroid",

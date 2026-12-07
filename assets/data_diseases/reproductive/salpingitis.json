@@ -263,58 +263,57 @@
       "notes": "إجراء وقائي لبعض صور عدوى E. coli وليس علاجًا لالتهاب قناة البيض الموجود بالفعل، ولا يمنع جميع الحالات."
     }
   ],
-  "images":
-   [
-
-
-  {
-    "path": "assets/data_diseases/reproductive/images/salpingitis/1.jpg",
-    "label": "مقطع عرضي في قناة البيض يظهر تراكم طبقات سميكة من الإفرازات المتجبنة داخل التجويف، مع تضخم جدار القناة."
-  },
-  {
-    "path": "assets/data_diseases/reproductive/images/salpingitis/2.jpg",
-    "label": "تضخم والتهاب قناة البيض مع وجود كتل صفراء متجبنة ملتصقة بالأنسجة المحيطة."
-  },
-  {
-    "path": "assets/data_diseases/reproductive/images/salpingitis/3.jpg",
-    "label": "تضخم موضعي واضح في قناة البيض، مع تغير لونها وامتلائها بمحتويات غير طبيعية."
-  },
-  {
-    "path": "assets/data_diseases/reproductive/images/salpingitis/4.jpg",
-    "label": "التهاب قناة البيض مع تراكم إفرازات صديدية متجبنة وتكوين كتل تشبه البيض، تُعرف باسم Lash Eggs."
-  },
-  {
-    "path": "assets/data_diseases/reproductive/images/salpingitis/5.jpg",
-    "label": "وجود كتلة صفراء متجبنة داخل قناة البيض، مع تجمع إفرازات التهابية حولها."
-  },
-  {
-    "path": "assets/data_diseases/reproductive/images/salpingitis/6.jpg",
-    "label": "فتح قناة البيض وإظهار محتويات صفراء متجبنة ومتراكمة داخل التجويف."
-  },
-  {
-    "path": "assets/data_diseases/reproductive/images/salpingitis/7.jpg",
-    "label": "رسم تشريحي للجهاز التناسلي في الدجاجة يوضح المبيض وأجزاء قناة البيض من القمع حتى المهبل والمجمع."
-  },
-  {
-    "path": "assets/data_diseases/reproductive/images/salpingitis/8.jpg",
-    "label": "تضخم شديد في قناة البيض مع تمددها ووجود محتويات متراكمة داخلها، مع ظهور حويصلات المبيض في التجويف البطني."
-  },
-  {
-    "path": "assets/data_diseases/reproductive/images/salpingitis/9.jpg",
-    "label": "تغيرات تشريحية في الجهاز التناسلي مع تضخم واضح في قناة البيض ووجود محتويات صفراء غير طبيعية داخل التجويف البطني."
-  },
-  {
-    "path": "assets/data_diseases/reproductive/images/salpingitis/10.jpg",
-    "label": "تراكم مواد صفراء متجبنة حول قناة البيض والأعضاء التناسلية، مع وجود تغيرات التهابية داخل التجويف البطني."
-  },
-  {
-    "path": "assets/data_diseases/reproductive/images/salpingitis/11.jpg",
-    "label": "فتح قناة البيض يظهر زيادة سُمك الجدار ووجود ترسبات وكتل صفراء متجبنة على السطح الداخلي."
-  }
-
-
-   ]
-   ,
+  "images": [
+    {
+      "path": "assets/data_diseases/reproductive/images/salpingitis/1.jpg",
+      "label": "مقطع عرضي في قناة البيض يظهر تراكم طبقات سميكة من الإفرازات المتجبنة داخل التجويف، مع تضخم جدار القناة."
+    },
+    {
+      "path": "assets/data_diseases/reproductive/images/salpingitis/2.jpg",
+      "label": "تضخم والتهاب قناة البيض مع وجود كتل صفراء متجبنة ملتصقة بالأنسجة المحيطة."
+    },
+    {
+      "path": "assets/data_diseases/reproductive/images/salpingitis/3.jpg",
+      "label": "تضخم موضعي واضح في قناة البيض، مع تغير لونها وامتلائها بمحتويات غير طبيعية."
+    },
+    {
+      "path": "assets/data_diseases/reproductive/images/salpingitis/4.jpg",
+      "label": "التهاب قناة البيض مع تراكم إفرازات صديدية متجبنة وتكوين كتل تشبه البيض، تُعرف باسم Lash Eggs."
+    },
+    {
+      "path": "assets/data_diseases/reproductive/images/salpingitis/5.jpg",
+      "label": "وجود كتلة صفراء متجبنة داخل قناة البيض، مع تجمع إفرازات التهابية حولها."
+    },
+    {
+      "path": "assets/data_diseases/reproductive/images/salpingitis/6.jpg",
+      "label": "فتح قناة البيض وإظهار محتويات صفراء متجبنة ومتراكمة داخل التجويف."
+    },
+    {
+      "path": "assets/data_diseases/reproductive/images/salpingitis/7.jpg",
+      "label": "رسم تشريحي للجهاز التناسلي في الدجاجة يوضح المبيض وأجزاء قناة البيض من القمع حتى المهبل والمجمع."
+    },
+    {
+      "path": "assets/data_diseases/reproductive/images/salpingitis/8.jpg",
+      "label": "تضخم شديد في قناة البيض مع تمددها ووجود محتويات متراكمة داخلها، مع ظهور حويصلات المبيض في التجويف البطني."
+    },
+    {
+      "path": "assets/data_diseases/reproductive/images/salpingitis/9.jpg",
+      "label": "تغيرات تشريحية في الجهاز التناسلي مع تضخم واضح في قناة البيض ووجود محتويات صفراء غير طبيعية داخل التجويف البطني."
+    },
+    {
+      "path": "assets/data_diseases/reproductive/images/salpingitis/10.jpg",
+      "label": "تراكم مواد صفراء متجبنة حول قناة البيض والأعضاء التناسلية، مع وجود تغيرات التهابية داخل التجويف البطني."
+    },
+    {
+      "path": "assets/data_diseases/reproductive/images/salpingitis/11.jpg",
+      "label": "فتح قناة البيض يظهر زيادة سُمك الجدار ووجود ترسبات وكتل صفراء متجبنة على السطح الداخلي."
+    },
+    {
+      "id": "salpingitis_img_12",
+      "path": "assets/data_diseases/reproductive/images/salpingitis/1.png",
+      "label": "التهاب قناة البيض - صورة 12"
+    }
+  ],
   "severity": "متوسطة إلى شديدة حسب المسبب ومدة الالتهاب ومدى تأثر قناة البيض والتجويف البطني. قد تستجيب الحالات المبكرة للعلاج، بينما تؤدي الحالات المزمنة إلى انسداد القناة وتوقف الإنتاج والتهاب البريتون والتسمم الدموي.",
   "contagious": true,
   "mortality_rate": "لا توجد نسبة نفوق ثابتة. تتأثر بالمسبب وشدة العدوى ووجود التهاب بريتوني أو تسمم دموي. قد تكون الحالات محدودة، وقد ترتفع الخسائر عند انتشار العدوى الجهازية داخل القطيع.",

@@ -267,7 +267,7 @@ Future<void> submit() async {
 ## Recommended Packages
 
 - `flutter_lints: ^5.0.0` — official linting rules
-- `very_good_analysis: ^7.0.0` — strict linting (alternative)
+- `very_good_analysis: ^10.3.0` - strict linting (alternative; verify pub.dev before changing project dependencies)
 - `riverpod_lint: ^2.0.0` — Riverpod-specific lints
 
 ---

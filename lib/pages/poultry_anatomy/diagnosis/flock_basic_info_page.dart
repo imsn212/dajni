@@ -16,9 +16,9 @@ class _FlockBasicInfoPageState extends State<FlockBasicInfoPage> {
   final _formKey = GlobalKey<FormState>();
   final _initialCountController = TextEditingController();
   final _ageDaysController = TextEditingController();
-  final _mortalityTodayController = TextEditingController(text: '0');
-  final _mortalityYesterdayController = TextEditingController(text: '0');
-  final _mortalityBeforeYesterdayController = TextEditingController(text: '0');
+  final _mortalityTodayController = TextEditingController();
+  final _mortalityYesterdayController = TextEditingController();
+  final _mortalityBeforeYesterdayController = TextEditingController();
 
   @override
   void initState() {
@@ -101,10 +101,7 @@ class _FlockBasicInfoPageState extends State<FlockBasicInfoPage> {
       appBar: AppBar(
         title: const Text(
           'بيانات القطيع',
-          style: TextStyle(
-            fontWeight: FontWeight.bold,
-            fontSize: 22,
-          ),
+          style: TextStyle(fontWeight: FontWeight.bold, fontSize: 22),
         ),
         centerTitle: true,
         backgroundColor: Colors.white,
@@ -112,10 +109,7 @@ class _FlockBasicInfoPageState extends State<FlockBasicInfoPage> {
         foregroundColor: const Color(0xFF1E293B),
         bottom: PreferredSize(
           preferredSize: const Size.fromHeight(1),
-          child: Container(
-            color: Colors.grey.shade200,
-            height: 1,
-          ),
+          child: Container(color: Colors.grey.shade200, height: 1),
         ),
       ),
       body: SafeArea(
@@ -125,12 +119,15 @@ class _FlockBasicInfoPageState extends State<FlockBasicInfoPage> {
             physics: const BouncingScrollPhysics(),
             slivers: [
               SliverPadding(
-                padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 24),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 20,
+                  vertical: 24,
+                ),
                 sliver: SliverList(
                   delegate: SliverChildListDelegate([
                     _InfoHeader(theme: theme),
                     const SizedBox(height: 32),
-                    
+
                     Text(
                       'المعلومات الأساسية',
                       style: theme.textTheme.titleMedium?.copyWith(
@@ -140,20 +137,24 @@ class _FlockBasicInfoPageState extends State<FlockBasicInfoPage> {
                       ),
                     ),
                     const SizedBox(height: 16),
-                    
+
                     _NumberField(
                       controller: _initialCountController,
                       label: 'عدد الطيور في بداية الدورة',
                       hint: 'مثال: 5000',
                       icon: LucideIcons.users,
                       validator: (value) {
-                        final count = int.tryParse((value ?? '').replaceAll(',', ''));
-                        if (count == null || count <= 0) return 'يرجى إدخال عدد صحيح أكبر من صفر';
+                        final count = int.tryParse(
+                          (value ?? '').replaceAll(',', ''),
+                        );
+                        if (count == null || count <= 0) {
+                          return 'يرجى إدخال عدد صحيح أكبر من صفر';
+                        }
                         return null;
                       },
                     ),
                     const SizedBox(height: 16),
-                    
+
                     _NumberField(
                       controller: _ageDaysController,
                       label: 'عمر الطيور باليوم',
@@ -168,10 +169,14 @@ class _FlockBasicInfoPageState extends State<FlockBasicInfoPage> {
                       },
                     ),
                     const SizedBox(height: 32),
-                    
+
                     Row(
                       children: [
-                        const Icon(LucideIcons.activity, color: Color(0xFF334155), size: 20),
+                        const Icon(
+                          LucideIcons.activity,
+                          color: Color(0xFF334155),
+                          size: 20,
+                        ),
                         const SizedBox(width: 8),
                         Text(
                           'سجل النفوق (آخر 3 أيام)',
@@ -184,7 +189,7 @@ class _FlockBasicInfoPageState extends State<FlockBasicInfoPage> {
                       ],
                     ),
                     const SizedBox(height: 16),
-                    
+
                     Container(
                       padding: const EdgeInsets.all(20),
                       decoration: BoxDecoration(
@@ -204,9 +209,10 @@ class _FlockBasicInfoPageState extends State<FlockBasicInfoPage> {
                             children: [
                               Expanded(
                                 child: _NumberField(
-                                  controller: _mortalityBeforeYesterdayController,
-                                  label: 'أول أمس',
+                                  controller: _mortalityTodayController,
+                                  label: 'اليوم',
                                   compact: true,
+                                  highlight: true,
                                 ),
                               ),
                               const SizedBox(width: 12),
@@ -220,10 +226,10 @@ class _FlockBasicInfoPageState extends State<FlockBasicInfoPage> {
                               const SizedBox(width: 12),
                               Expanded(
                                 child: _NumberField(
-                                  controller: _mortalityTodayController,
-                                  label: 'اليوم',
+                                  controller:
+                                      _mortalityBeforeYesterdayController,
+                                  label: 'أول أمس',
                                   compact: true,
-                                  highlight: true,
                                 ),
                               ),
                             ],
@@ -239,9 +245,9 @@ class _FlockBasicInfoPageState extends State<FlockBasicInfoPage> {
                         ],
                       ),
                     ),
-                    
+
                     const SizedBox(height: 40),
-                    
+
                     FilledButton.icon(
                       onPressed: _continue,
                       icon: const Icon(LucideIcons.arrowLeft),
@@ -396,7 +402,8 @@ class _NumberField extends StatelessWidget {
             fontSize: 16,
             color: Color(0xFF1E293B),
           ),
-          validator: validator ??
+          validator:
+              validator ??
               (value) {
                 final number = int.tryParse((value ?? '').trim());
                 if (number == null || number < 0) return 'رقم غير صحيح';
@@ -425,14 +432,18 @@ class _NumberField extends StatelessWidget {
             border: OutlineInputBorder(
               borderRadius: BorderRadius.circular(16),
               borderSide: BorderSide(
-                color: highlight ? const Color(0xFFBFDBFE) : const Color(0xFFE2E8F0),
+                color: highlight
+                    ? const Color(0xFFBFDBFE)
+                    : const Color(0xFFE2E8F0),
                 width: highlight ? 1.5 : 1.0,
               ),
             ),
             enabledBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(16),
               borderSide: BorderSide(
-                color: highlight ? const Color(0xFFBFDBFE) : const Color(0xFFE2E8F0),
+                color: highlight
+                    ? const Color(0xFFBFDBFE)
+                    : const Color(0xFFE2E8F0),
                 width: highlight ? 1.5 : 1.0,
               ),
             ),
@@ -473,20 +484,20 @@ class _MortalitySummary extends StatelessWidget {
     final color = trend == 'متزايد'
         ? const Color(0xFFDC2626)
         : trend == 'متناقص'
-            ? const Color(0xFF10B981)
-            : const Color(0xFFF59E0B);
+        ? const Color(0xFF10B981)
+        : const Color(0xFFF59E0B);
 
     final icon = trend == 'متزايد'
         ? LucideIcons.trendingUp
         : trend == 'متناقص'
-            ? LucideIcons.trendingDown
-            : LucideIcons.minus;
+        ? LucideIcons.trendingDown
+        : LucideIcons.minus;
 
     final bgColor = trend == 'متزايد'
         ? const Color(0xFFFEF2F2)
         : trend == 'متناقص'
-            ? const Color(0xFFECFDF5)
-            : const Color(0xFFFFFBEB);
+        ? const Color(0xFFECFDF5)
+        : const Color(0xFFFFFBEB);
 
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),

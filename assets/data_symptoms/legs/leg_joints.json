@@ -2,7 +2,13 @@
   "id": "leg_joints",
   "label": "مفاصل الساق",
   "description": "مفاصل الساق تشمل العرقوب والركبة والورك، وأمراضها تظهر كعرج أو تورم مفصل أو صعوبة وقوف أو تمزق أوتار.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "leg_joints",
+      "label": "مفاصل الأرجل (العرقوب)",
+      "path": "assets/images/legs/leg_joints/normal_leg_joints.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "staphylococcosis_leg_joints",
@@ -25,7 +31,32 @@
         "contagious": false,
         "incubation_period": "عدة أيام بعد الجروح أو الإجهاد"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/1.jpg",
+          "label": "التهاب مفاصل بكتيري - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/2.jpg",
+          "label": "التهاب مفاصل بكتيري - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/3.jpg",
+          "label": "التهاب مفاصل بكتيري - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/4.jpg",
+          "label": "التهاب مفاصل بكتيري - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/5.jpg",
+          "label": "التهاب مفاصل بكتيري - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/6.jpg",
+          "label": "التهاب مفاصل بكتيري - صورة 6"
+        }
+      ]
     },
     {
       "id": "viral_arthritis_leg_joints",
@@ -48,7 +79,32 @@
         "contagious": true,
         "incubation_period": "عدة أيام إلى أسابيع"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/1.jpg",
+          "label": "التهاب المفاصل والأوتار الفيروسي - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/2.jpg",
+          "label": "التهاب المفاصل والأوتار الفيروسي - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/3.jpg",
+          "label": "التهاب المفاصل والأوتار الفيروسي - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/4.jpg",
+          "label": "التهاب المفاصل والأوتار الفيروسي - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/5.jpg",
+          "label": "التهاب المفاصل والأوتار الفيروسي - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/viral_arthritis_reovirus/6.jpg",
+          "label": "التهاب المفاصل والأوتار الفيروسي - صورة 6"
+        }
+      ]
     },
     {
       "id": "perosis_leg_joints",
@@ -71,7 +127,32 @@
         "contagious": false,
         "incubation_period": "يظهر غالبا خلال أول 2 - 3 أسابيع"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/perosis/1.jpg",
+          "label": "انزلاق الوتر حول العرقوب - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/perosis/2.jpg",
+          "label": "انزلاق الوتر حول العرقوب - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/perosis/3.jpg",
+          "label": "انزلاق الوتر حول العرقوب - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/perosis/4.jpg",
+          "label": "انزلاق الوتر حول العرقوب - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/perosis/5.jpg",
+          "label": "انزلاق الوتر حول العرقوب - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/perosis/6.jpg",
+          "label": "انزلاق الوتر حول العرقوب - صورة 6"
+        }
+      ]
     },
     {
       "id": "bco_leg_joints",
@@ -94,7 +175,32 @@
         "contagious": false,
         "incubation_period": "يتطور خلال أسابيع"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/bacterial_chondronecrosis_osteomyelitis/1.jpg",
+          "label": "نخر رأس الفخذ والتهاب العظم - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/bacterial_chondronecrosis_osteomyelitis/2.jpg",
+          "label": "نخر رأس الفخذ والتهاب العظم - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/bacterial_chondronecrosis_osteomyelitis/3.jpg",
+          "label": "نخر رأس الفخذ والتهاب العظم - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/bacterial_chondronecrosis_osteomyelitis/4.jpg",
+          "label": "نخر رأس الفخذ والتهاب العظم - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/bacterial_chondronecrosis_osteomyelitis/5.jpg",
+          "label": "نخر رأس الفخذ والتهاب العظم - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/bacterial_chondronecrosis_osteomyelitis/6.jpg",
+          "label": "نخر رأس الفخذ والتهاب العظم - صورة 6"
+        }
+      ]
     }
   ]
 }

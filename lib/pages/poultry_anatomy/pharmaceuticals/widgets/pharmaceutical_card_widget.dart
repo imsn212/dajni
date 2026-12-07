@@ -123,6 +123,59 @@ class PharmaceuticalCardWidget extends StatelessWidget {
                         ],
                       ),
                     ],
+                    if (pharmaceutical.withdrawalPeriod.isNotEmpty) ...[
+                      const SizedBox(height: 6),
+                      Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 8,
+                          vertical: 4,
+                        ),
+                        decoration: BoxDecoration(
+                          color: pharmaceutical.isProhibited
+                              ? Colors.red.shade50
+                              : Colors.amber.shade50,
+                          borderRadius: BorderRadius.circular(8),
+                          border: Border.all(
+                            color: pharmaceutical.isProhibited
+                                ? Colors.red.shade200
+                                : Colors.amber.shade300,
+                          ),
+                        ),
+                        child: Row(
+                          children: [
+                            Icon(
+                              pharmaceutical.isProhibited
+                                  ? Icons.block
+                                  : Icons.schedule,
+                              size: 15,
+                              color: pharmaceutical.isProhibited
+                                  ? Colors.red.shade700
+                                  : Colors.amber.shade900,
+                            ),
+                            const SizedBox(width: 6),
+                            Expanded(
+                              child: Text(
+                                pharmaceutical.isProhibited
+                                    ? pharmaceutical.withdrawalPeriod
+                                    : 'فترة السحب: ${pharmaceutical.withdrawalPeriod}',
+                                style: TextStyle(
+                                  fontFamily: 'Cairo',
+                                  fontSize: 12,
+                                  fontWeight: pharmaceutical.isProhibited
+                                      ? FontWeight.bold
+                                      : FontWeight.w600,
+                                  color: pharmaceutical.isProhibited
+                                      ? Colors.red.shade800
+                                      : Colors.amber.shade900,
+                                ),
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ],
                   ],
                 ),
               ),
@@ -396,6 +449,61 @@ class PharmaceuticalCardWidget extends StatelessWidget {
                                   fontFamily: 'Cairo',
                                   fontSize: 14,
                                   color: Colors.orange.shade800,
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                      const SizedBox(height: 20),
+                    ],
+
+                    // فترة السحب / المنع التام
+                    if (pharmaceutical.withdrawalPeriod.isNotEmpty) ...[
+                      _buildSectionTitle(
+                        pharmaceutical.isProhibited ? 'تنبيه المنع التام' : 'فترة السحب',
+                        pharmaceutical.isProhibited ? Icons.block : Icons.schedule,
+                      ),
+                      const SizedBox(height: 8),
+                      Container(
+                        padding: const EdgeInsets.all(12),
+                        decoration: BoxDecoration(
+                          color: pharmaceutical.isProhibited
+                              ? Colors.red.shade50
+                              : Colors.amber.shade50,
+                          borderRadius: BorderRadius.circular(8),
+                          border: Border.all(
+                            color: pharmaceutical.isProhibited
+                                ? Colors.red.shade300
+                                : Colors.amber.shade300,
+                            width: pharmaceutical.isProhibited ? 1.5 : 1,
+                          ),
+                        ),
+                        child: Row(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Icon(
+                              pharmaceutical.isProhibited
+                                  ? Icons.block
+                                  : Icons.hourglass_bottom,
+                              color: pharmaceutical.isProhibited
+                                  ? Colors.red.shade700
+                                  : Colors.amber.shade900,
+                              size: 20,
+                            ),
+                            const SizedBox(width: 8),
+                            Expanded(
+                              child: Text(
+                                pharmaceutical.withdrawalPeriod,
+                                style: TextStyle(
+                                  fontFamily: 'Cairo',
+                                  fontSize: 14,
+                                  fontWeight: pharmaceutical.isProhibited
+                                      ? FontWeight.bold
+                                      : FontWeight.w600,
+                                  color: pharmaceutical.isProhibited
+                                      ? Colors.red.shade900
+                                      : Colors.amber.shade900,
                                 ),
                               ),
                             ),

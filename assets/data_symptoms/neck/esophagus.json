@@ -118,7 +118,32 @@
         "contagious": true,
         "incubation_period": "4 - 10 أيام"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/1.jpg",
+          "label": "جدري الدواجن الرطب في الحلق والمريء - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/2.jpg",
+          "label": "جدري الدواجن الرطب في الحلق والمريء - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/3.jpg",
+          "label": "جدري الدواجن الرطب في الحلق والمريء - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/4.jpg",
+          "label": "جدري الدواجن الرطب في الحلق والمريء - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/5.jpg",
+          "label": "جدري الدواجن الرطب في الحلق والمريء - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/6.jpg",
+          "label": "جدري الدواجن الرطب في الحلق والمريء - صورة 6"
+        }
+      ]
     }
   ]
 }

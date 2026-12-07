@@ -478,10 +478,15 @@
     {
       "path": "assets/data_diseases/digestive/images/clostridia/36.jpg",
       "label": "نخر شديد في الأمعاء مع تكوّن طبقة غشائية سميكة وفقدان سلامة جدار الأمعاء."
+    },
+    {
+      "id": "clostridia_img_37",
+      "path": "assets/data_diseases/digestive/images/clostridia/37.jpg",
+      "label": "أمراض الكلوستريديا - صورة 37"
     }
   ],
   "severity": "شديد إلى شديد جداً حسب النوع وشدة الإصابة",
-  "contagious": false,
+  "contagious": true,
   "mortality_rate": "تتراوح من 5% إلى 50% وقد تصل إلى نسب أعلى في الحالات الحادة أو عند وجود عوامل مساعدة",
   "incubation_period": "قصيرة (من ساعات إلى 2-3 أيام)",
   "infection_age": "غالباً 2 - 6 أسابيع، وقد تصيب جميع الأعمار حسب الظروف",

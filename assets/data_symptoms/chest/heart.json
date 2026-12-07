@@ -157,7 +157,32 @@
         "contagious": false,
         "incubation_period": "أيام إلى أسابيع حسب التعرض"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/1.jpg",
+          "label": "السموم الفطرية وتأثيرها على القلب والدورة الدموية - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/2.jpg",
+          "label": "السموم الفطرية وتأثيرها على القلب والدورة الدموية - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/3.jpg",
+          "label": "السموم الفطرية وتأثيرها على القلب والدورة الدموية - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/4.jpg",
+          "label": "السموم الفطرية وتأثيرها على القلب والدورة الدموية - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/5.jpg",
+          "label": "السموم الفطرية وتأثيرها على القلب والدورة الدموية - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/6.jpg",
+          "label": "السموم الفطرية وتأثيرها على القلب والدورة الدموية - صورة 6"
+        }
+      ]
     }
   ]
 }

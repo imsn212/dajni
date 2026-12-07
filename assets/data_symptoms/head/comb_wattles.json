@@ -2,7 +2,13 @@
   "id": "comb_wattles",
   "label": "العُرف والدلايات",
   "description": "العُرف والدلايات مسؤولان عن تنظيم درجة حرارة الجسم وهما مؤشر على صحة الطائر",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "comb_wattles",
+      "label": "العُرف والدلايات",
+      "path": "assets/images/head/comb_wattles/normal_comb_wattles.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "fowl_cholera",
@@ -113,7 +119,32 @@
         "contagious": true,
         "incubation_period": "3 - 7 أيام غالبا"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/respiratory/images/avian_influenza/1.jpg",
+          "label": "إنفلونزا الطيور في العرف والدلايات - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/avian_influenza/2.jpg",
+          "label": "إنفلونزا الطيور في العرف والدلايات - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/avian_influenza/3.jpg",
+          "label": "إنفلونزا الطيور في العرف والدلايات - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/avian_influenza/4.jpg",
+          "label": "إنفلونزا الطيور في العرف والدلايات - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/avian_influenza/5.jpg",
+          "label": "إنفلونزا الطيور في العرف والدلايات - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/avian_influenza/6.jpg",
+          "label": "إنفلونزا الطيور في العرف والدلايات - صورة 6"
+        }
+      ]
     }
   ]
 }

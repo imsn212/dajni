@@ -473,6 +473,26 @@
     {
       "path": "assets/data_diseases/digestive/images/coccidiosis/43.jpg",
       "label": "جدار الأمعاء به نقاط بيضاء مميزة (كوكسيديا معوية)."
+    },
+    {
+      "id": "coccidiosis_img_44",
+      "path": "assets/data_diseases/digestive/images/coccidiosis/1.png",
+      "label": "الكوكسيديا - صورة 44"
+    },
+    {
+      "id": "coccidiosis_img_45",
+      "path": "assets/data_diseases/digestive/images/coccidiosis/2.png",
+      "label": "الكوكسيديا - صورة 45"
+    },
+    {
+      "id": "coccidiosis_img_46",
+      "path": "assets/data_diseases/digestive/images/coccidiosis/3.png",
+      "label": "الكوكسيديا - صورة 46"
+    },
+    {
+      "id": "coccidiosis_img_47",
+      "path": "assets/data_diseases/digestive/images/coccidiosis/4.png",
+      "label": "الكوكسيديا - صورة 47"
     }
   ],
   "severity": "متوسط إلى شديد جداً حسب النوع",

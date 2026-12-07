@@ -2,7 +2,13 @@
   "id": "feather_follicles",
   "label": "بصيلات الريش",
   "description": "خريطة سريعة للأمراض التي قد تظهر حول بصيلات الريش كالتهاب أو قشور أو تلف في نمو الريش.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "feather_follicles",
+      "label": "بصيلات الريش",
+      "path": "assets/images/skin_feathers/feather_follicles/normal_feather_follicles.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "feather_parasites_feather_follicles",
@@ -25,7 +31,32 @@
         "contagious": true,
         "incubation_period": "تزداد تدريجيا بعد دخول الطفيليات للعنبر، وقد تنتشر خلال أيام إلى أسابيع."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/1.jpg",
+          "label": "طفيليات حول قاعدة الريش - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/2.jpg",
+          "label": "طفيليات حول قاعدة الريش - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/3.jpg",
+          "label": "طفيليات حول قاعدة الريش - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/4.jpg",
+          "label": "طفيليات حول قاعدة الريش - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/5.jpg",
+          "label": "طفيليات حول قاعدة الريش - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/6.jpg",
+          "label": "طفيليات حول قاعدة الريش - صورة 6"
+        }
+      ]
     },
     {
       "id": "fowl_pox_feather_follicles",
@@ -48,7 +79,32 @@
         "contagious": true,
         "incubation_period": "غالبا من أربعة إلى عشرة أيام حسب طريقة العدوى وحالة المناعة."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/1.jpg",
+          "label": "جدري الطيور قرب منابت الريش - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/2.jpg",
+          "label": "جدري الطيور قرب منابت الريش - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/3.jpg",
+          "label": "جدري الطيور قرب منابت الريش - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/4.jpg",
+          "label": "جدري الطيور قرب منابت الريش - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/5.jpg",
+          "label": "جدري الطيور قرب منابت الريش - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/6.jpg",
+          "label": "جدري الطيور قرب منابت الريش - صورة 6"
+        }
+      ]
     }
   ]
 }

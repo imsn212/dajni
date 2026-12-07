@@ -2,7 +2,13 @@
   "id": "parathyroid",
   "label": "الغدة جنب الدرقية",
   "description": "الغدة جنب الدرقية تشارك في توازن الكالسيوم والفوسفور، لذلك تظهر أهميتها عند مشاكل الكالسيوم والعظام والقشرة.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "parathyroid",
+      "label": "الغدة الجار درقية",
+      "path": "assets/images/neck/parathyroid/normal_parathyroid.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "calcium_deficiency_parathyroid",
@@ -25,7 +31,32 @@
         "contagious": false,
         "incubation_period": "تدريجي حسب شدة النقص"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/1.jpg",
+          "label": "نقص الكالسيوم وتوازن الغدة جنب الدرقية - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/2.jpg",
+          "label": "نقص الكالسيوم وتوازن الغدة جنب الدرقية - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/12.jpg",
+          "label": "نقص الكالسيوم وتوازن الغدة جنب الدرقية - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/13.jpg",
+          "label": "نقص الكالسيوم وتوازن الغدة جنب الدرقية - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/14.jpg",
+          "label": "نقص الكالسيوم وتوازن الغدة جنب الدرقية - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/calcium_deficiency/15.jpg",
+          "label": "نقص الكالسيوم وتوازن الغدة جنب الدرقية - صورة 6"
+        }
+      ]
     }
   ]
 }

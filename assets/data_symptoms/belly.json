@@ -2,7 +2,58 @@
   "id": "belly",
   "label": "البطن",
   "description": "يحتوي بطن الدجاجة على الأعضاء الداخلية الحيوية",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "liver",
+      "label": "الكبد",
+      "path": "assets/images/belly/liver/normal_liver.jpg"
+    },
+    {
+      "id": "kidney",
+      "label": "الكلى",
+      "path": "assets/images/belly/kidney/normal_kidney.jpg"
+    },
+    {
+      "id": "intestine",
+      "label": "الأمعاء",
+      "path": "assets/images/belly/intestine/normal_intestine.jpg"
+    },
+    {
+      "id": "proventriculus",
+      "label": "المعدة الغدية",
+      "path": "assets/images/belly/proventriculus/normal_proventriculus.jpg"
+    },
+    {
+      "id": "gizzard",
+      "label": "القانصة",
+      "path": "assets/images/belly/gizzard/normal_gizzard.jpg"
+    },
+    {
+      "id": "spleen",
+      "label": "الطحال",
+      "path": "assets/images/belly/spleen/normal_spleen.jpg"
+    },
+    {
+      "id": "bursa",
+      "label": "غدة فابريشيوس",
+      "path": "assets/images/belly/bursa/normal_bursa.jpg"
+    },
+    {
+      "id": "ovary",
+      "label": "المبيض",
+      "path": "assets/images/belly/ovary/normal_ovary.jpg"
+    },
+    {
+      "id": "cloaca",
+      "label": "المجمع",
+      "path": "assets/images/belly/cloaca/normal_cloaca.jpg"
+    },
+    {
+      "id": "reproductive_system",
+      "label": "الجهاز التناسلي",
+      "path": "assets/images/belly/reproductive_system/normal_reproductive_system.jpg"
+    }
+  ],
   "diseases": [],
   "sub_parts": [
     {

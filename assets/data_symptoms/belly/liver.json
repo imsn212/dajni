@@ -2,7 +2,13 @@
   "id": "liver",
   "label": "الكبد",
   "description": "الكبد عضو مهم لإزالة السموم والتمثيل الغذائي، وتغيراته التشريحية مثل الشحوب أو التضخم أو النزف أو الترسبات تساعد في توجيه التشخيص.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "liver",
+      "label": "الكبد",
+      "path": "assets/images/belly/liver/normal_liver.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "fatty_liver_liver",
@@ -25,7 +31,32 @@
         "contagious": false,
         "incubation_period": "يتطور خلال أسابيع"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/digestive/images/fatty_liver/1.jpg",
+          "label": "الكبد الدهني - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/fatty_liver/2.jpg",
+          "label": "الكبد الدهني - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/fatty_liver/3.jpg",
+          "label": "الكبد الدهني - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/fatty_liver/4.jpg",
+          "label": "الكبد الدهني - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/fatty_liver/5.jpg",
+          "label": "الكبد الدهني - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/fatty_liver/6.jpg",
+          "label": "الكبد الدهني - صورة 6"
+        }
+      ]
     },
     {
       "id": "mycotoxicosis_liver",
@@ -48,7 +79,32 @@
         "contagious": false,
         "incubation_period": "أيام إلى أسابيع حسب التعرض"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/1.jpg",
+          "label": "السموم الفطرية وتأثيرها على الكبد - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/2.jpg",
+          "label": "السموم الفطرية وتأثيرها على الكبد - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/3.jpg",
+          "label": "السموم الفطرية وتأثيرها على الكبد - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/4.jpg",
+          "label": "السموم الفطرية وتأثيرها على الكبد - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/5.jpg",
+          "label": "السموم الفطرية وتأثيرها على الكبد - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/6.jpg",
+          "label": "السموم الفطرية وتأثيرها على الكبد - صورة 6"
+        }
+      ]
     },
     {
       "id": "e_coli_liver",
@@ -71,7 +127,32 @@
         "contagious": true,
         "incubation_period": "1 - 3 أيام غالبا"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/digestive/images/e_coli/1.jpg",
+          "label": "الإي كولاي حول الكبد - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/e_coli/2.jpg",
+          "label": "الإي كولاي حول الكبد - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/e_coli/3.jpg",
+          "label": "الإي كولاي حول الكبد - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/e_coli/4.jpg",
+          "label": "الإي كولاي حول الكبد - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/e_coli/5.jpg",
+          "label": "الإي كولاي حول الكبد - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/e_coli/6.jpg",
+          "label": "الإي كولاي حول الكبد - صورة 6"
+        }
+      ]
     },
     {
       "id": "pasteurella_liver",
@@ -94,7 +175,32 @@
         "contagious": true,
         "incubation_period": "1 - 3 أيام"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/respiratory/images/pasteurella/1.jpg",
+          "label": "كوليرا الدواجن في الكبد - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/pasteurella/2.jpg",
+          "label": "كوليرا الدواجن في الكبد - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/pasteurella/3.jpg",
+          "label": "كوليرا الدواجن في الكبد - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/pasteurella/4.jpg",
+          "label": "كوليرا الدواجن في الكبد - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/pasteurella/5.jpg",
+          "label": "كوليرا الدواجن في الكبد - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/pasteurella/6.jpg",
+          "label": "كوليرا الدواجن في الكبد - صورة 6"
+        }
+      ]
     },
     {
       "id": "salmonella_liver",
@@ -117,7 +223,32 @@
         "contagious": true,
         "incubation_period": "1 - 3 أيام غالبا"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/1.jpg",
+          "label": "السالمونيلا وتأثيرها على الكبد - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/2.jpg",
+          "label": "السالمونيلا وتأثيرها على الكبد - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/3.jpg",
+          "label": "السالمونيلا وتأثيرها على الكبد - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/4.jpg",
+          "label": "السالمونيلا وتأثيرها على الكبد - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/5.jpg",
+          "label": "السالمونيلا وتأثيرها على الكبد - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/6.jpg",
+          "label": "السالمونيلا وتأثيرها على الكبد - صورة 6"
+        }
+      ]
     }
   ]
 }

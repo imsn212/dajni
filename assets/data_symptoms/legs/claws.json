@@ -2,7 +2,13 @@
   "id": "claws",
   "label": "الأظافر",
   "description": "خريطة سريعة للحالات المرضية التي قد تظهر حول الأظافر أو قاعدة الأصابع في الدواجن. لا يتم اعتبار طول الظفر أو كسره مرضا مرجعيا إلا إذا كان مرتبطا بعدوى أو التهاب واضح.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "claws",
+      "label": "المخالب والأصابع",
+      "path": "assets/images/legs/claws/normal_claws.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "staphylococcosis_claws",
@@ -25,7 +31,32 @@
         "contagious": true,
         "incubation_period": "غالبا عدة أيام بعد حدوث الجرح وتلوثه بالبكتيريا."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/1.jpg",
+          "label": "عدوى حول قاعدة الظفر - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/2.jpg",
+          "label": "عدوى حول قاعدة الظفر - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/3.jpg",
+          "label": "عدوى حول قاعدة الظفر - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/4.jpg",
+          "label": "عدوى حول قاعدة الظفر - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/5.jpg",
+          "label": "عدوى حول قاعدة الظفر - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skeletal/images/staphylococcosis/6.jpg",
+          "label": "عدوى حول قاعدة الظفر - صورة 6"
+        }
+      ]
     },
     {
       "id": "fowl_pox_claws",
@@ -48,7 +79,32 @@
         "contagious": true,
         "incubation_period": "غالبا من أربعة إلى عشرة أيام حسب طريقة انتقال العدوى وحالة المناعة."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/1.jpg",
+          "label": "جدري الطيور على جلد الأصابع - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/2.jpg",
+          "label": "جدري الطيور على جلد الأصابع - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/3.jpg",
+          "label": "جدري الطيور على جلد الأصابع - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/4.jpg",
+          "label": "جدري الطيور على جلد الأصابع - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/5.jpg",
+          "label": "جدري الطيور على جلد الأصابع - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/fowl_pox/6.jpg",
+          "label": "جدري الطيور على جلد الأصابع - صورة 6"
+        }
+      ]
     }
   ]
 }

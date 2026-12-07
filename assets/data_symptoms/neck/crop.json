@@ -2,7 +2,13 @@
   "id": "crop",
   "label": "الحوصلة",
   "description": "الحوصلة كيس في الرقبة يخزن ويرطب العلف قبل مروره للمعدة، ومشاكلها تظهر كتورم في الرقبة أو امتلاء لا يفرغ أو رائحة فم كريهة.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "crop",
+      "label": "الحوصلة",
+      "path": "assets/images/neck/crop/normal_crop.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "crop_impaction_crop",
@@ -81,7 +87,16 @@
         "contagious": true,
         "incubation_period": "4 - 18 يوم تقريبا"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/digestive/images/trichomoniasis_canker/1.jpg",
+          "label": "داء المشعرات - لويحات صفراء داخل الفم"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/trichomoniasis_canker/2.jpg",
+          "label": "داء المشعرات - آفات متجبنة في المريء والحوصلة"
+        }
+      ]
     }
   ]
 }

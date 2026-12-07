@@ -232,6 +232,11 @@
     {
       "path": "assets/data_diseases/digestive/images/necrotic_enteritis/10.jpg",
       "label": "بؤر نخرية بالكبد قد تصاحب الحالات الشديدة"
+    },
+    {
+      "id": "necrotic_enteritis_img_11",
+      "path": "assets/data_diseases/digestive/images/necrotic_enteritis/11.jpg",
+      "label": "التهاب الأمعاء النخري - صورة 11"
     }
   ],
   "severity": "شديد وقد يصبح مفاجئا وسريعا",

@@ -2,6 +2,12 @@
   "id": "thyroid",
   "label": "الغدة الدرقية",
   "description": "الغدة الدرقية تنظم الأيض والنمو، وأمراضها المتخصصة لا تظهر غالبا كعلامات تشخيصية سهلة للمربي في بداري التسمين.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "thyroid",
+      "label": "الغدة الدرقية",
+      "path": "assets/images/neck/thyroid/normal_thyroid.jpg"
+    }
+  ],
   "diseases": []
 }

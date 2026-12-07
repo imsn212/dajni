@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'models/disease_model.dart';
 import 'disease_gallery_page.dart';
 import 'widgets/full_screen_image_viewer.dart';
+import 'widgets/veterinary_disclaimer_box.dart';
 
 /// صفحة تفاصيل المرض الكاملة - تعرض جميع البيانات من ملفات data_diseases
 /// تُفتح عند الضغط على "معلومات إضافية" من صفحة العرض السريع
@@ -106,6 +107,10 @@ class DiseaseFullDetailsPage extends StatelessWidget {
 
                 // معلومات إضافية (التأثير الاقتصادي، تكلفة العلاج، إلخ)
                 _buildEconomicSection(),
+
+                const VeterinaryDisclaimerBox(
+                  margin: EdgeInsets.only(top: 4),
+                ),
 
                 const SizedBox(height: 32),
               ]),

@@ -31,7 +31,32 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة؛ تظهر العلامات حسب مدة النقص وشدة الإجهاد التأكسدي."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_e_deficiency/1.jpg",
+          "label": "نقص فيتامين هـ والسيلينيوم - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_e_deficiency/2.jpg",
+          "label": "نقص فيتامين هـ والسيلينيوم - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_e_deficiency/3.jpg",
+          "label": "نقص فيتامين هـ والسيلينيوم - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_e_deficiency/4.jpg",
+          "label": "نقص فيتامين هـ والسيلينيوم - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_e_deficiency/5.jpg",
+          "label": "نقص فيتامين هـ والسيلينيوم - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_e_deficiency/6.jpg",
+          "label": "نقص فيتامين هـ والسيلينيوم - صورة 6"
+        }
+      ]
     },
     {
       "id": "chicken_anemia_back_muscles",
@@ -54,7 +79,32 @@
         "contagious": true,
         "incubation_period": "غالبا من أسبوع إلى أسبوعين حسب العمر والمناعة."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/1.jpg",
+          "label": "فقر الدم المعدي - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/2.jpg",
+          "label": "فقر الدم المعدي - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/3.jpg",
+          "label": "فقر الدم المعدي - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/4.jpg",
+          "label": "فقر الدم المعدي - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/5.jpg",
+          "label": "فقر الدم المعدي - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/6.jpg",
+          "label": "فقر الدم المعدي - صورة 6"
+        }
+      ]
     },
     {
       "id": "gumboro_back_muscles",
@@ -77,7 +127,32 @@
         "contagious": true,
         "incubation_period": "غالبا يومان إلى ثلاثة أيام."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/1.jpg",
+          "label": "جمبورو مع نزيف عضلي - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/2.jpg",
+          "label": "جمبورو مع نزيف عضلي - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/3.jpg",
+          "label": "جمبورو مع نزيف عضلي - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/4.jpg",
+          "label": "جمبورو مع نزيف عضلي - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/5.jpg",
+          "label": "جمبورو مع نزيف عضلي - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/6.jpg",
+          "label": "جمبورو مع نزيف عضلي - صورة 6"
+        }
+      ]
     },
     {
       "id": "mycotoxicosis_back_muscles",
@@ -100,7 +175,32 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة؛ الأعراض تظهر حسب جرعة السموم ومدة التعرض."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/1.jpg",
+          "label": "السموم الفطرية وتأثر العضلات - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/2.jpg",
+          "label": "السموم الفطرية وتأثر العضلات - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/3.jpg",
+          "label": "السموم الفطرية وتأثر العضلات - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/4.jpg",
+          "label": "السموم الفطرية وتأثر العضلات - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/5.jpg",
+          "label": "السموم الفطرية وتأثر العضلات - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/6.jpg",
+          "label": "السموم الفطرية وتأثر العضلات - صورة 6"
+        }
+      ]
     }
   ]
 }

@@ -1,55 +1,84 @@
 ---
 name: offline-first
 description: >
-  Implement offline-first architecture in Flutter using Isar. Covers caching strategies, local databases as a single source of truth, 
-  network connectivity checks, and syncing state. Use when building apps that must function seamlessly without an internet connection.
+  Implement offline-first Flutter features using Isar or existing local database helpers.
+  Covers local source of truth, optimistic writes, sync queues, conflict handling, and
+  reactive UI. Use when a feature must keep working without internet.
 ---
 
-# Offline-First Architecture (Isar & Repository Pattern)
+# Offline-First Architecture
 
 ## Purpose
-Ensure the application functions perfectly offline, using a local database (Isar) as the "Single Source of Truth." The UI should never interact with the remote API directly.
 
-## 1. The Single Source of Truth Pattern
-All reads by the UI must come from the Local Database.
-- **UI** calls `Repository.fetchData()`
-- **Repository** checks if it should fetch from network.
-  - If Online: Fetch from API -> Save to Isar -> Return Isar Data.
-  - If Offline: Return Isar Data immediately.
+The app should keep core poultry/farm workflows usable when the network is slow or absent.
+The local database is the source of truth; network sync is an enhancement, not a requirement
+for rendering existing data.
 
-## 2. Local-First Write Flow
-All writes must prioritize the local database first to ensure immediate UI feedback (Optimistic UI).
-1. UI triggers a write action (e.g., `addChicken()`).
-2. Repository saves the `Chicken` to Isar immediately.
-3. Repository pushes the change to the API.
-4. If the API push fails (offline), add the action to a **Sync Queue** (a separate Isar collection).
+## Read Flow
 
-## 3. The Sync Queue
-Create an Isar collection to hold pending actions.
+1. UI watches controller/provider state.
+2. Controller/provider reads from repository or database helper.
+3. Repository/database reads local data first.
+4. Network refresh updates local data.
+5. UI updates from local watchers or refreshed controller state.
+
+The UI must not call remote APIs directly.
+
+## Write Flow
+
+Use optimistic local writes for user-entered data:
+
+1. Validate input.
+2. Save locally immediately.
+3. Mark the record as `pendingSync` when remote sync is required.
+4. Try remote sync.
+5. On success, clear sync metadata.
+6. On failure, keep the local record and queue a retry.
+
+## Sync Queue Shape
+
 ```dart
 @collection
 class SyncQueueItem {
   Id id = Isar.autoIncrement;
-  late String actionType; // e.g., 'CREATE_CHICKEN'
-  late String payloadJson; // Data to send
+  late String actionType;
+  late String entityType;
+  late String entityId;
+  late String payloadJson;
   late DateTime createdAt;
+  int retryCount = 0;
+  String? lastError;
 }
 ```
-Use a background worker (like `workmanager`) or listen to `connectivity_plus` to process the queue when the internet returns.
 
-## 4. Reactive UI with Isar Watchers
-Instead of manually updating state after a database write, bind the UI to Isar's reactive streams.
+Process the queue when connectivity returns, when the app starts, or through a background task
+if the platform allows it.
+
+## Conflict Rules
+
+Pick and document one rule per entity:
+
+- `lastWriteWins`: acceptable for low-risk notes/settings.
+- `serverWins`: acceptable for authoritative remote data such as prices.
+- `manualReview`: use for business-critical records where data loss matters.
+
+Never hide conflicts by overwriting silently if both local and remote data changed.
+
+## Isar Watchers
+
+Prefer reactive local streams for lists and dashboards.
 
 ```dart
-// Riverpod StreamProvider watching Isar
-final chickensProvider = StreamProvider<List<Chicken>>((ref) {
+final cycleRecordsProvider = StreamProvider<List<DailyRecord>>((ref) {
   final isar = ref.watch(isarProvider);
-  // Watch the collection. UI updates automatically when data changes (local or network sync).
-  return isar.chickens.where().watch(fireImmediately: true);
+  return isar.dailyRecords.where().watch(fireImmediately: true);
 });
 ```
 
-## Checklist for AI
-- [ ] Does the UI interact with the API directly? (❌ FAIL - Must go through Repository -> Isar).
-- [ ] Is `isar.watch()` or a Stream used to keep the UI perfectly synced with local data?
-- [ ] Is there a mechanism (Sync Queue or Fallback) for writes that occur while offline?
+## Checklist For AI
+
+- [ ] Does every UI read go through local state/repository instead of a remote API call?
+- [ ] Are writes saved locally before remote sync?
+- [ ] Is there a retry queue or explicit offline fallback?
+- [ ] Are conflicts handled with a documented rule?
+- [ ] Does the UI expose pending/synced/error states where users need to trust the data?

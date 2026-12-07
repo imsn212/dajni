@@ -308,7 +308,7 @@ extension ProductMapper on Product {
 - `fpdart: ^1.1.0` — `Either<Failure, T>` type
 - `dio: ^5.0.0` — HTTP client for remote data source
 - `isar: ^3.1.0` — Local database for local data source
-- `mocktail: ^1.0.0` — Mock data sources in tests
+- `mocktail: ^1.0.5` - Mock data sources in tests
 
 ---
 

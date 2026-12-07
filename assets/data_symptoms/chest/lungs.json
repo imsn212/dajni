@@ -243,7 +243,32 @@
         "contagious": true,
         "incubation_period": "عدة أيام حسب ضغط العدوى"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/respiratory/images/ort/1.jpg",
+          "label": "أورنيثوباكتيريوم في الجهاز التنفسي - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/ort/2.jpg",
+          "label": "أورنيثوباكتيريوم في الجهاز التنفسي - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/ort/3.jpg",
+          "label": "أورنيثوباكتيريوم في الجهاز التنفسي - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/ort/4.jpg",
+          "label": "أورنيثوباكتيريوم في الجهاز التنفسي - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/ort/5.jpg",
+          "label": "أورنيثوباكتيريوم في الجهاز التنفسي - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/ort/6.jpg",
+          "label": "أورنيثوباكتيريوم في الجهاز التنفسي - صورة 6"
+        }
+      ]
     }
   ]
 }

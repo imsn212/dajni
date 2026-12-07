@@ -2,7 +2,13 @@
   "id": "proventriculus",
   "label": "المعدة الغدية",
   "description": "المعدة الغدية تفرز أحماض وإنزيمات الهضم، وتغيراتها قد تظهر مع السموم أو التهابات الجهاز الهضمي أو مشاكل الأغشية المخاطية.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "proventriculus",
+      "label": "المعدة الغدية",
+      "path": "assets/images/belly/proventriculus/normal_proventriculus.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "mycotoxicosis_proventriculus",
@@ -25,7 +31,32 @@
         "contagious": false,
         "incubation_period": "أيام إلى أسابيع"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/1.jpg",
+          "label": "السموم الفطرية وتأثيرها على المعدة الغدية - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/2.jpg",
+          "label": "السموم الفطرية وتأثيرها على المعدة الغدية - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/3.jpg",
+          "label": "السموم الفطرية وتأثيرها على المعدة الغدية - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/4.jpg",
+          "label": "السموم الفطرية وتأثيرها على المعدة الغدية - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/5.jpg",
+          "label": "السموم الفطرية وتأثيرها على المعدة الغدية - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/6.jpg",
+          "label": "السموم الفطرية وتأثيرها على المعدة الغدية - صورة 6"
+        }
+      ]
     },
     {
       "id": "vitamin_a_deficiency_proventriculus",
@@ -48,7 +79,28 @@
         "contagious": false,
         "incubation_period": "تدريجي خلال أسابيع"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/1.jpg",
+          "label": "نقص فيتامين أ والأغشية المخاطية - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/2.jpg",
+          "label": "نقص فيتامين أ والأغشية المخاطية - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/3.jpg",
+          "label": "نقص فيتامين أ والأغشية المخاطية - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/1.png",
+          "label": "نقص فيتامين أ والأغشية المخاطية - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/vitamin_a_deficiency/2.png",
+          "label": "نقص فيتامين أ والأغشية المخاطية - صورة 5"
+        }
+      ]
     }
   ]
 }

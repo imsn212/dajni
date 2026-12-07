@@ -2058,6 +2058,900 @@
           ]
         }
       ]
+    },
+    {
+      "disease_id": "ascites",
+      "disease_name": "الاستسقاء (تجمع السوائل بالبطن)",
+      "priority": 2,
+      "intro_text": "لتأكيد الاستسقاء (فشل القلب/نقص الأكسجين) افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "asc_fluid_belly",
+          "type": "visible",
+          "question": "هل بطن الطائر منتفخ ومترهل وبه سائل واضح عند اللمس؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "egg_peritonitis",
+            "hydropericardium"
+          ]
+        },
+        {
+          "id": "asc_yellow_fluid_pm",
+          "type": "postmortem",
+          "question": "عند التشريح، هل يخرج سائل أصفر مائي صافٍ من البطن مع تضخم القلب؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "hydropericardium",
+            "fatty_liver"
+          ]
+        },
+        {
+          "id": "asc_cold_ventilation",
+          "type": "history",
+          "question": "هل حدث برد أو ضعف تهوية/تكدس في القطيع سريع النمو؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "heat_stress"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "avian_encephalomyelitis",
+      "disease_name": "التهاب الدماغ والنخاع الطيري",
+      "priority": 2,
+      "intro_text": "لتأكيد التهاب الدماغ والنخاع في الكتاكيت الصغيرة افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "ae_young_chicks",
+          "type": "flock",
+          "question": "هل العمر بين أسبوع و3 أسابيع مع رعشة واضحة في الرأس والرقبة؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "marek",
+            "newcastle"
+          ]
+        },
+        {
+          "id": "ae_sit_hocks",
+          "type": "visible",
+          "question": "هل تجلس الكتاكيت على العرقوب غير قادرة على المشي لكنها تحاول الأكل عند تقريب العلف؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "vitamin_e_deficiency",
+            "botulism"
+          ]
+        },
+        {
+          "id": "ae_no_respiratory",
+          "type": "visible",
+          "question": "هل الأعراض عصبية فقط بدون خنفرة أو إسهال أخضر؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.1,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "newcastle"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "bacterial_chondronecrosis_osteomyelitis",
+      "disease_name": "التهاب العظم والغضروف البكتيري (BCO)",
+      "priority": 2,
+      "intro_text": "لتأكيد BCO (عرج التسمين البكتيري) افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "bco_femur_head",
+          "type": "postmortem",
+          "question": "عند فك مفصل الفخذ، هل ينفصل غضروف رأس عظمة الفخذ أو يظهر به تآكل ونخر؟",
+          "yes_boost": 0.4,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "tibial_dyschondroplasia",
+            "rickets",
+            "viral_arthritis_reovirus"
+          ]
+        },
+        {
+          "id": "bco_heavy_broilers",
+          "type": "flock",
+          "question": "هل العرج يظهر في الطيور الأثقل وزناً بعد عمر 3 أسابيع مع استخدام الأجنحة كعكاز؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "rickets"
+          ]
+        },
+        {
+          "id": "bco_no_soft_beak",
+          "type": "visible",
+          "question": "هل المنقار وعظام الساق صلبة وليست لينة كالمطاط؟",
+          "yes_boost": 0.15,
+          "no_penalty": -0.1,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "rickets",
+            "calcium_deficiency"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "calcium_deficiency",
+      "disease_name": "نقص الكالسيوم",
+      "priority": 2,
+      "intro_text": "لتأكيد نقص الكالسيوم افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "ca_soft_bones",
+          "type": "visible",
+          "question": "هل العظام أو المنقار لينة وسهلة الانثناء أو الكسر؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "viral_arthritis_reovirus",
+            "staphylococcosis"
+          ]
+        },
+        {
+          "id": "ca_thin_shells",
+          "type": "visible",
+          "question": "في البياض، هل القشرة رقيقة/هشة وتتحسن سريعاً بإضافة كالسيوم وفيتامين D3؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "egg_drop_syndrome",
+            "infectious_bronchitis"
+          ]
+        },
+        {
+          "id": "ca_beaded_ribs",
+          "type": "postmortem",
+          "question": "عند التشريح، هل توجد انتفاخات (مسبحة) على مفاصل الأضلاع؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "tibial_dyschondroplasia"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "candidiasis_thrush",
+      "disease_name": "الكانديدا (القلاع الفطري)",
+      "priority": 2,
+      "intro_text": "لتأكيد الكانديدا (فطر الحوصلة) افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "cand_towel_crop",
+          "type": "postmortem",
+          "question": "عند فتح الحوصلة، هل بطانتها سميكة ومغطاة بطبقة بيضاء تشبه المنشفة التركية؟",
+          "yes_boost": 0.4,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "trichomoniasis_canker",
+            "crop_impaction"
+          ]
+        },
+        {
+          "id": "cand_sour_smell",
+          "type": "visible",
+          "question": "هل الحوصلة منتفخة ورخوة وتخرج منها رائحة حمضية متخمرة؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "crop_impaction"
+          ]
+        },
+        {
+          "id": "cand_antibiotics",
+          "type": "history",
+          "question": "هل تم استخدام مضادات حيوية لفترة طويلة أو كانت المياه غير نظيفة مؤخراً؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "vitamin_a_deficiency"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "clostridia",
+      "disease_name": "الكلوستريديا",
+      "priority": 1,
+      "intro_text": "لتأكيد الكلوستريديا افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "clost_dark_foamy",
+          "type": "visible",
+          "question": "هل يوجد إسهال بني غامق أو رغوي أو برتقالي كريه الرائحة مع علف غير مهضوم؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.1,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "coccidiosis",
+            "salmonella"
+          ]
+        },
+        {
+          "id": "clost_gas_intestine",
+          "type": "postmortem",
+          "question": "عند التشريح، هل الأمعاء منتفخة بالغازات وجدارها هش وبطانتها متقرحة؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "coccidiosis",
+            "e_coli"
+          ]
+        },
+        {
+          "id": "clost_post_cocci",
+          "type": "history",
+          "question": "هل سبق الحالة إصابة كوكسيديا أو تغيير مفاجئ في العلف؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "salmonella"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "crop_impaction",
+      "disease_name": "انسداد وتخمة الحوصلة",
+      "priority": 2,
+      "intro_text": "لتأكيد انسداد الحوصلة افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "crop_hard_morning",
+          "type": "visible",
+          "question": "هل تظل الحوصلة ممتلئة وصلبة في الصباح الباكر قبل تقديم العلف؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "candidiasis_thrush"
+          ]
+        },
+        {
+          "id": "crop_fibers_pm",
+          "type": "postmortem",
+          "question": "هل تحتوي الحوصلة على كتلة متشابكة من النشارة أو القش أو العلف المتكتل؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "candidiasis_thrush",
+            "marek"
+          ]
+        },
+        {
+          "id": "crop_starvation",
+          "type": "history",
+          "question": "هل تعرض القطيع لتجويع أو نقص علافات قبل المشكلة؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "trichomoniasis_canker"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "egg_binding_prolapse",
+      "disease_name": "احتباس البيض وانقلاب المجمع",
+      "priority": 2,
+      "intro_text": "لتأكيد احتباس البيض أو انقلاب المجمع افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "ebp_visible_prolapse",
+          "type": "visible",
+          "question": "هل يوجد بروز نسيج أحمر من المجمع أو يمكن تحسس بيضة صلبة عالقة؟",
+          "yes_boost": 0.4,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "egg_peritonitis",
+            "salpingitis"
+          ]
+        },
+        {
+          "id": "ebp_straining",
+          "type": "visible",
+          "question": "هل الطائر يحزق بشكل متكرر ويقف بوقفة البطريق؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "egg_drop_syndrome"
+          ]
+        },
+        {
+          "id": "ebp_early_lay",
+          "type": "history",
+          "question": "هل القطيع في بداية الإنتاج (البشائر) أو يعاني من زيادة وزن أو بيض مزدوج الصفار؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "salpingitis"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "egg_drop_syndrome",
+      "disease_name": "متلازمة انخفاض البيض (EDS)",
+      "priority": 2,
+      "intro_text": "لتأكيد متلازمة انخفاض البيض افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "eds_soft_pale",
+          "type": "visible",
+          "question": "هل يظهر بيض برشت (بدون قشرة) وقشرة رقيقة وباهتة اللون فجأة؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "infectious_bronchitis",
+            "mycoplasma"
+          ]
+        },
+        {
+          "id": "eds_no_resp",
+          "type": "visible",
+          "question": "هل الطيور تبدو بصحة عامة جيدة وشهية طبيعية بدون خنفرة أو نفوق؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.15,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "infectious_bronchitis",
+            "newcastle"
+          ]
+        },
+        {
+          "id": "eds_no_vax",
+          "type": "history",
+          "question": "هل القطيع لم يحصن ضد EDS قبل الإنتاج؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.1,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "calcium_deficiency"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "egg_peritonitis",
+      "disease_name": "التهاب البريتون المحي",
+      "priority": 2,
+      "intro_text": "لتأكيد التهاب البريتون المحي افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "ep_yolk_abdomen",
+          "type": "postmortem",
+          "question": "عند فتح البطن، هل يوجد صفار بيض حر أو كتل صفراء متجبنة منتشرة حول الأمعاء؟",
+          "yes_boost": 0.4,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "ascites",
+            "fatty_liver"
+          ]
+        },
+        {
+          "id": "ep_swollen_belly",
+          "type": "visible",
+          "question": "هل البطن منتفخ ومتدلي مع توقف عن البيض وخمول؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "egg_drop_syndrome"
+          ]
+        },
+        {
+          "id": "ep_foul_odor",
+          "type": "postmortem",
+          "question": "هل توجد رائحة التهابية بكتيرية مع التصاقات حول الأحشاء؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "ascites"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "fatty_liver",
+      "disease_name": "متلازمة الكبد الدهني النزفي",
+      "priority": 2,
+      "intro_text": "لتأكيد متلازمة الكبد الدهني افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "fl_yellow_hemorrhage",
+          "type": "postmortem",
+          "question": "عند التشريح، هل الكبد أصفر دهني هش جداً ومعه جلطة دموية كبيرة داخل البطن؟",
+          "yes_boost": 0.4,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "hydropericardium",
+            "mycotoxicosis"
+          ]
+        },
+        {
+          "id": "fl_obese_pale",
+          "type": "visible",
+          "question": "هل الطيور النافقة سمينة وذات عرف شاحب وماتت فجأة؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "egg_peritonitis"
+          ]
+        },
+        {
+          "id": "fl_high_energy",
+          "type": "history",
+          "question": "هل العلف عالي الطاقة (ذرة عالية) مع قلة حركة (أقفاص) أو حرارة مرتفعة؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "mycotoxicosis"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "feather_parasites",
+      "disease_name": "طفيليات الريش والجلد (القمل والفاش)",
+      "priority": 2,
+      "intro_text": "لتأكيد طفيليات الريش والجلد افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "fp_visible_bugs",
+          "type": "visible",
+          "question": "عند تفريق الريش حول المجمع وتحت الجناح، هل ترى حشرات صغيرة تتحرك أو كتل بيض ملتصقة بأصل الريش؟",
+          "yes_boost": 0.4,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "fowl_pox",
+            "gangrenous_dermatitis"
+          ]
+        },
+        {
+          "id": "fp_restless_pale",
+          "type": "visible",
+          "question": "هل الطيور تحك جسمها باستمرار ويبدو العرف شاحباً (أنيميا) مع نقص إنتاج؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "chicken_anemia"
+          ]
+        },
+        {
+          "id": "fp_night_mites",
+          "type": "history",
+          "question": "هل تلاحظ بقعاً حمراء دقيقة أو فاشاً أحمر في شقوق العنبر والأقفاص ليلاً؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "fowl_pox"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "hydropericardium",
+      "disease_name": "متلازمة التهاب التامور المائي (مرض أنجارا)",
+      "priority": 1,
+      "intro_text": "لتأكيد متلازمة التهاب التامور المائي افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "hp_pericardial_fluid",
+          "type": "postmortem",
+          "question": "عند التشريح، هل كيس القلب (التامور) منتفخ وممتلئ بسائل أصفر رائق أو جيلاتيني؟",
+          "yes_boost": 0.45,
+          "no_penalty": -0.2,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "ascites",
+            "fatty_liver",
+            "e_coli"
+          ]
+        },
+        {
+          "id": "hp_age_sudden",
+          "type": "flock",
+          "question": "هل العمر بين 3 و6 أسابيع مع نفوق مفاجئ مرتفع لطيور تبدو سليمة؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "ascites"
+          ]
+        },
+        {
+          "id": "hp_liver_kidney",
+          "type": "postmortem",
+          "question": "هل الكبد متضخم وباهت مع بقع نزفية والكلى متورمة؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "gumboro"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "leukosis",
+      "disease_name": "الليكوزيس (الأورام اللمفاوية)",
+      "priority": 2,
+      "intro_text": "لتأكيد الليكوزيس والتفريق بينه وبين الماريك افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "leuk_age_older",
+          "type": "flock",
+          "question": "هل عمر الطيور أكبر من 16 أسبوعاً مع هزال تدريجي وانتفاخ بطن؟",
+          "yes_boost": 0.3,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "marek"
+          ]
+        },
+        {
+          "id": "leuk_bursa_tumors",
+          "type": "postmortem",
+          "question": "عند التشريح، هل توجد أورام واضحة في غدة فابريشيوس مع تضخم هائل في الكبد والطحال؟",
+          "yes_boost": 0.4,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "marek",
+            "fatty_liver"
+          ]
+        },
+        {
+          "id": "leuk_no_paralysis",
+          "type": "visible",
+          "question": "هل تغيب أعراض الشلل وتورم الأعصاب وتغير لون العين (عين رمادية)؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.1,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "marek"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "ort",
+      "disease_name": "عدوى الـ ORT (الأورنيثوباكتيريوم)",
+      "priority": 2,
+      "intro_text": "لتأكيد عدوى ORT التنفسية افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "ort_foamy_airsacs",
+          "type": "postmortem",
+          "question": "عند التشريح، هل يوجد إفراز رغوي أبيض يشبه الزبادي في الأكياس الهوائية مع التهاب رئوي صلب؟",
+          "yes_boost": 0.4,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "mycoplasma",
+            "e_coli",
+            "infectious_bronchitis"
+          ]
+        },
+        {
+          "id": "ort_age_3_6w",
+          "type": "flock",
+          "question": "هل ظهرت الأعراض التنفسية فجأة في عمر 3 إلى 6 أسابيع مع تراجع حاد في الأوزان؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "coryza"
+          ]
+        },
+        {
+          "id": "ort_weak_response",
+          "type": "history",
+          "question": "هل كانت الاستجابة ضعيفة لمضادات الميكوبلازما المعتادة؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "mycoplasma"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "osteoporosis",
+      "disease_name": "هشاشة العظام (إجهاد الأقفاص)",
+      "priority": 2,
+      "intro_text": "لتأكيد هشاشة العظام في البياض افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "ost_cage_layers",
+          "type": "flock",
+          "question": "هل الطيور بياض في أقفاص وعالية الإنتاج وتظهر عليها عدم قدرة على الوقوف أو كسور سهلة؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "marek",
+            "botulism"
+          ]
+        },
+        {
+          "id": "ost_brittle_bones",
+          "type": "postmortem",
+          "question": "عند التشريح، هل عظام الصدر والأرجل رقيقة وهشة وتنكسر بسهولة (وليست مطاطية)؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "rickets"
+          ]
+        },
+        {
+          "id": "ost_alert_bird",
+          "type": "visible",
+          "question": "هل الطائر المصاب واعٍ ويأكل إذا قُدم له العلف والماء على الأرض؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "botulism"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "salpingitis",
+      "disease_name": "التهاب قناة البيض",
+      "priority": 2,
+      "intro_text": "لتأكيد التهاب قناة البيض افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "salp_cheesy_oviduct",
+          "type": "postmortem",
+          "question": "عند التشريح، هل قناة البيض متضخمة وممتلئة بكتل متجبنة متراصة كريهة الرائحة؟",
+          "yes_boost": 0.4,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "egg_peritonitis",
+            "egg_drop_syndrome"
+          ]
+        },
+        {
+          "id": "salp_vent_discharge",
+          "type": "visible",
+          "question": "هل توجد إفرازات قيحية بيضاء/صفراء متسخة حول ريش المجمع؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "egg_binding_prolapse"
+          ]
+        },
+        {
+          "id": "salp_stop_laying",
+          "type": "flock",
+          "question": "هل الدجاجات المصابة متوقفة عن البيض مع انتفاخ أسفل البطن؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "egg_drop_syndrome"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "tibial_dyschondroplasia",
+      "disease_name": "خلل التنسج الغضروفي للظنبوب (TD)",
+      "priority": 2,
+      "intro_text": "لتأكيد خلل التنسج الغضروفي (TD) افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "td_cartilage_plug",
+          "type": "postmortem",
+          "question": "عند شق أعلى عظمة الساق (الظنبوب) طولياً، هل توجد سدادة غضروفية بيضاء صلبة غير متكلسة؟",
+          "yes_boost": 0.45,
+          "no_penalty": -0.2,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "rickets",
+            "bacterial_chondronecrosis_osteomyelitis"
+          ]
+        },
+        {
+          "id": "td_fast_broiler",
+          "type": "flock",
+          "question": "هل العرج وانحناء الأرجل في تسمين سريع النمو بعمر 3 إلى 6 أسابيع؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "perosis"
+          ]
+        },
+        {
+          "id": "td_normal_beak",
+          "type": "visible",
+          "question": "هل المنقار سليم وصلب بدون ليونة عامة؟",
+          "yes_boost": 0.15,
+          "no_penalty": -0.05,
+          "importance": "مساعد",
+          "supports_differentiation_against": [
+            "rickets"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "trichomoniasis_canker",
+      "disease_name": "التريكوموناس (الكنكر)",
+      "priority": 2,
+      "intro_text": "لتأكيد التريكوموناس (الكنكر) افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "trich_yellow_masses",
+          "type": "visible",
+          "question": "هل توجد كتل صفراء متجبنة صلبة داخل الفم والحلق تعيق البلع والتنفس؟",
+          "yes_boost": 0.4,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "candidiasis_thrush",
+            "vitamin_a_deficiency"
+          ]
+        },
+        {
+          "id": "trich_foul_saliva",
+          "type": "visible",
+          "question": "هل توجد رائحة فم كريهة جداً مع لعاب لزج وهزال سريع؟",
+          "yes_boost": 0.25,
+          "no_penalty": -0.1,
+          "importance": "مهم جدا",
+          "supports_differentiation_against": [
+            "fowl_pox"
+          ]
+        },
+        {
+          "id": "trich_water_birds",
+          "type": "history",
+          "question": "هل المياه مكشوفة أو تخالط الطيور حماماً أو طيوراً برية؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "candidiasis_thrush"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "vitamin_a_deficiency",
+      "disease_name": "نقص فيتامين أ",
+      "priority": 2,
+      "intro_text": "لتأكيد نقص فيتامين أ افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "vita_cheesy_eye",
+          "type": "visible",
+          "question": "هل تتجمع مادة بيضاء متجبنة تحت الجفون دون رائحة كريهة (عكس الكوريزا)؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "coryza",
+            "mycoplasma"
+          ]
+        },
+        {
+          "id": "vita_esophagus_pustules",
+          "type": "postmortem",
+          "question": "عند التشريح، هل توجد بثور بيضاء صغيرة منتظمة على بطانة المريء والبلعوم؟",
+          "yes_boost": 0.4,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "trichomoniasis_canker",
+            "candidiasis_thrush",
+            "fowl_pox"
+          ]
+        },
+        {
+          "id": "vita_old_feed",
+          "type": "history",
+          "question": "هل العلف مخزن لفترة طويلة أو منخفض البريمكس والفيتامينات؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "coryza"
+          ]
+        }
+      ]
+    },
+    {
+      "disease_id": "vitamin_e_deficiency",
+      "disease_name": "نقص فيتامين هـ والسيلينيوم (الكتكوت المجنون)",
+      "priority": 2,
+      "intro_text": "لتأكيد نقص فيتامين هـ والسيلينيوم افحص العلامات التالية:",
+      "checks": [
+        {
+          "id": "vite_crazy_chick",
+          "type": "visible",
+          "question": "هل يميل الكتكوت برأسه للخلف أو بين رجليه ويدور حول نفسه أو يرتجف في عمر 2-4 أسابيع؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.15,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "newcastle",
+            "avian_encephalomyelitis"
+          ]
+        },
+        {
+          "id": "vite_exudative_skin",
+          "type": "visible",
+          "question": "هل يوجد تجمع سائل مخضر/مزرق تحت جلد البطن والصدر (أوديما تحت الجلد)؟",
+          "yes_boost": 0.35,
+          "no_penalty": -0.1,
+          "importance": "مميز جدا",
+          "supports_differentiation_against": [
+            "gangrenous_dermatitis",
+            "newcastle"
+          ]
+        },
+        {
+          "id": "vite_rancid_feed",
+          "type": "history",
+          "question": "هل العلف يحتوي دهوناً متزنخة أو لم يُعطَ هـ سيلينيوم وتتحسن الحالات المبكرة به؟",
+          "yes_boost": 0.2,
+          "no_penalty": -0.05,
+          "importance": "مهم",
+          "supports_differentiation_against": [
+            "avian_encephalomyelitis"
+          ]
+        }
+      ]
     }
   ],
   "check_types": [

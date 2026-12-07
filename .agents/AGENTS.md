@@ -50,6 +50,14 @@
 - Keep README.md updated
 - Document architectural decisions in `docs/adr/`
 
+## Poultry Disease Image Content
+- Choose images based on scientific accuracy and relevance to the specific disease.
+- Images must depict poultry and poultry disease cases; do not use pigeon or other non-poultry bird cases as substitutes.
+- Prefer chicken/broiler images when available, and identify the species accurately in Arabic captions when using other poultry.
+- Add as many verified, disease-relevant poultry images as can be found; there is no fixed maximum per disease.
+- Give each image an accurate Arabic description, and include its scientific source or DOI when available.
+- Never add unrelated or uncertain images just to increase a gallery's image count.
+
 ## Navigation & Routing
 - Keep navigation code local: Use `Navigator.push(context, MaterialPageRoute(builder: (_) => TargetPage()))` directly within the calling widget for feature-specific sub-pages.
 - Avoid defining every single transition in a centralized `app_routes.dart` to ensure navigation logic stays close to the UI components that trigger it.

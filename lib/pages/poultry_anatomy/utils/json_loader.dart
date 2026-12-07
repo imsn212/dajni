@@ -358,8 +358,9 @@ class JsonLoader {
         'leg_movement.json',
         'mortality.json',
         'nervous.json',
+        'reproductive.json',
         'respiratory.json',
-        'skin_feathers.json'
+        'skin_feathers.json',
       ];
       
       List<SymptomWeightModel> allSymptoms = [];

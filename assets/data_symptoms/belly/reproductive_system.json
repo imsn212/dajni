@@ -2,7 +2,13 @@
   "id": "reproductive_system",
   "label": "الجهاز التناسلي",
   "description": "الجهاز التناسلي يشمل المبيض وقناة البيض، وأمراضه تظهر كانخفاض إنتاج أو بيض مشوه أو صفار داخل البطن أو هبوط قناة البيض.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "reproductive_system",
+      "label": "الجهاز التناسلي",
+      "path": "assets/images/belly/reproductive_system/normal_reproductive_system.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "egg_peritonitis_reproductive_system",
@@ -25,7 +31,32 @@
         "contagious": false,
         "incubation_period": "أيام بعد حدوث البيض الداخلي"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/reproductive/images/egg_peritonitis/1.jpg",
+          "label": "صفار داخل البطن والتهاب بريتوني - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/egg_peritonitis/2.jpg",
+          "label": "صفار داخل البطن والتهاب بريتوني - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/egg_peritonitis/3.jpg",
+          "label": "صفار داخل البطن والتهاب بريتوني - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/egg_peritonitis/4.jpg",
+          "label": "صفار داخل البطن والتهاب بريتوني - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/egg_peritonitis/5.jpg",
+          "label": "صفار داخل البطن والتهاب بريتوني - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/egg_peritonitis/6.jpg",
+          "label": "صفار داخل البطن والتهاب بريتوني - صورة 6"
+        }
+      ]
     },
     {
       "id": "salpingitis_reproductive_system",
@@ -48,7 +79,32 @@
         "contagious": false,
         "incubation_period": "أيام إلى أسابيع"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/reproductive/images/salpingitis/1.jpg",
+          "label": "التهاب قناة البيض - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/salpingitis/2.jpg",
+          "label": "التهاب قناة البيض - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/salpingitis/3.jpg",
+          "label": "التهاب قناة البيض - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/salpingitis/4.jpg",
+          "label": "التهاب قناة البيض - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/salpingitis/5.jpg",
+          "label": "التهاب قناة البيض - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/salpingitis/6.jpg",
+          "label": "التهاب قناة البيض - صورة 6"
+        }
+      ]
     },
     {
       "id": "egg_binding_prolapse_reproductive_system",
@@ -71,7 +127,28 @@
         "contagious": false,
         "incubation_period": "ساعات إلى أيام"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/reproductive/images/egg_binding_prolapse/1.jpg",
+          "label": "احتباس البيض وهبوط قناة البيض - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/egg_binding_prolapse/2.jpg",
+          "label": "احتباس البيض وهبوط قناة البيض - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/egg_binding_prolapse/3.jpg",
+          "label": "احتباس البيض وهبوط قناة البيض - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/egg_binding_prolapse/4.jpg",
+          "label": "احتباس البيض وهبوط قناة البيض - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/egg_binding_prolapse/5.jpg",
+          "label": "احتباس البيض وهبوط قناة البيض - صورة 5"
+        }
+      ]
     },
     {
       "id": "egg_drop_syndrome_reproductive_system",
@@ -94,7 +171,32 @@
         "contagious": true,
         "incubation_period": "7 - 14 يوم"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/reproductive/images/egg_drop_syndrome/1.jpg",
+          "label": "متلازمة انخفاض البيض - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/egg_drop_syndrome/2.jpg",
+          "label": "متلازمة انخفاض البيض - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/egg_drop_syndrome/3.jpg",
+          "label": "متلازمة انخفاض البيض - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/egg_drop_syndrome/4.jpg",
+          "label": "متلازمة انخفاض البيض - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/egg_drop_syndrome/5.jpg",
+          "label": "متلازمة انخفاض البيض - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/reproductive/images/egg_drop_syndrome/6.jpg",
+          "label": "متلازمة انخفاض البيض - صورة 6"
+        }
+      ]
     }
   ]
 }

@@ -34,7 +34,7 @@ We use `mocktail` instead of `mockito` because it does not require code generati
 
 ```yaml
 dev_dependencies:
-  mocktail: ^1.0.0
+  mocktail: ^1.0.5
 ```
 
 ---

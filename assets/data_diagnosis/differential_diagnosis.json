@@ -905,6 +905,211 @@
           "weight": 0.25
         }
       ]
+    },
+    {
+      "id": "reproductive_egg_disorders",
+      "title": "أمراض البيض والجهاز التناسلي (البياض والأمهات)",
+      "diseases": [
+        "egg_drop_syndrome",
+        "egg_peritonitis",
+        "salpingitis",
+        "egg_binding_prolapse",
+        "infectious_bronchitis",
+        "calcium_deficiency"
+      ],
+      "main_confusion": "انخفاض الإنتاج وانتفاخ البطن ومشاكل القشرة تتداخل بين العدوى الفيروسية والبكتيرية ونقص التغذية.",
+      "differentiators": [
+        {
+          "if_present": "بيض برشت وقشرة باهتة بدون أي أعراض تنفسية أو نفوق",
+          "prefer": "egg_drop_syndrome",
+          "against": [
+            "infectious_bronchitis",
+            "calcium_deficiency"
+          ],
+          "weight": 0.35
+        },
+        {
+          "if_present": "صفار بيض حر أو مواد صفراء متجبنة منتشرة داخل تجويف البطن وحول الأمعاء",
+          "prefer": "egg_peritonitis",
+          "against": [
+            "salpingitis",
+            "egg_binding_prolapse"
+          ],
+          "weight": 0.35
+        },
+        {
+          "if_present": "كتل متجبنة متراصة داخل قناة البيض المتضخمة نفسها مع إفرازات قيحية من المجمع",
+          "prefer": "salpingitis",
+          "against": [
+            "egg_peritonitis",
+            "egg_drop_syndrome"
+          ],
+          "weight": 0.35
+        },
+        {
+          "if_present": "بروز نسيج أحمر من المجمع أو تحسس بيضة صلبة عالقة مع حزق متكرر",
+          "prefer": "egg_binding_prolapse",
+          "against": [
+            "egg_peritonitis",
+            "salpingitis"
+          ],
+          "weight": 0.35
+        }
+      ]
+    },
+    {
+      "id": "upper_gi_mouth_crop_lesions",
+      "title": "آفات الفم والحلق والحوصلة",
+      "diseases": [
+        "candidiasis_thrush",
+        "trichomoniasis_canker",
+        "crop_impaction",
+        "vitamin_a_deficiency",
+        "fowl_pox"
+      ],
+      "main_confusion": "صعوبة البلع وانتفاخ الحوصلة والبقع البيضاء أو الصفراء في الفم تتشابه بين الفطريات والأوليات والجدري ونقص فيتامين أ.",
+      "differentiators": [
+        {
+          "if_present": "طبقة بيضاء سميكة تشبه المنشفة التركية ببطانة الحوصلة مع رائحة حمضية بعد مضادات حيوية",
+          "prefer": "candidiasis_thrush",
+          "against": [
+            "trichomoniasis_canker",
+            "crop_impaction",
+            "vitamin_a_deficiency"
+          ],
+          "weight": 0.35
+        },
+        {
+          "if_present": "كتل صفراء متجبنة صلبة وعميقة في الفم والحلق برائحة كريهة تعيق البلع",
+          "prefer": "trichomoniasis_canker",
+          "against": [
+            "candidiasis_thrush",
+            "vitamin_a_deficiency",
+            "fowl_pox"
+          ],
+          "weight": 0.35
+        },
+        {
+          "if_present": "حوصلة صلبة متضخمة لا تفرغ صباحاً وممتلئة بكتلة ألياف أو نشارة متشابكة",
+          "prefer": "crop_impaction",
+          "against": [
+            "candidiasis_thrush",
+            "trichomoniasis_canker"
+          ],
+          "weight": 0.35
+        },
+        {
+          "if_present": "بثور بيضاء صغيرة منتظمة ببطانة المريء مع مادة بيضاء متجبنة بالعين بدون رائحة",
+          "prefer": "vitamin_a_deficiency",
+          "against": [
+            "trichomoniasis_canker",
+            "candidiasis_thrush"
+          ],
+          "weight": 0.3
+        }
+      ]
+    },
+    {
+      "id": "metabolic_cardiac_liver_sudden_death",
+      "title": "النفوق المفاجئ وتغيرات القلب والكبد والسوائل",
+      "diseases": [
+        "hydropericardium",
+        "fatty_liver",
+        "ascites",
+        "mycotoxicosis"
+      ],
+      "main_confusion": "تجمع السوائل وتضخم الكبد والنفوق المفاجئ للطيور الجيدة الوزن قد يختلط بين مرض أنجارا والكبد الدهني والاستسقاء والسموم.",
+      "differentiators": [
+        {
+          "if_present": "كيس القلب (التامور) منتفخ وممتلئ بسائل أصفر رائق/جيلاتيني في التسمين عمر 3-6 أسابيع",
+          "prefer": "hydropericardium",
+          "against": [
+            "ascites",
+            "fatty_liver",
+            "mycotoxicosis"
+          ],
+          "weight": 0.4
+        },
+        {
+          "if_present": "كبد أصفر دهني هش جداً مع جلطة دموية نازفة في بطن طائر سمين",
+          "prefer": "fatty_liver",
+          "against": [
+            "hydropericardium",
+            "ascites",
+            "mycotoxicosis"
+          ],
+          "weight": 0.4
+        },
+        {
+          "if_present": "سائل أصفر مائي غزير في تجويف البطن مع تضخم البطين الأيمن للقلب",
+          "prefer": "ascites",
+          "against": [
+            "hydropericardium",
+            "fatty_liver"
+          ],
+          "weight": 0.35
+        }
+      ]
+    },
+    {
+      "id": "bone_tumors_parasites_diff",
+      "title": "أمراض العظام والأورام والطفيليات الخارجية",
+      "diseases": [
+        "osteoporosis",
+        "tibial_dyschondroplasia",
+        "bacterial_chondronecrosis_osteomyelitis",
+        "rickets",
+        "leukosis",
+        "marek",
+        "feather_parasites"
+      ],
+      "main_confusion": "الكسور والعرج والهزال قد تتداخل بين نقص المعادن والأورام والعدوى البكتيرية.",
+      "differentiators": [
+        {
+          "if_present": "كسور سهلة وعظام رقيقة هشة في دجاج بياض بالأقفاص دون ليونة مطاطية",
+          "prefer": "osteoporosis",
+          "against": [
+            "rickets",
+            "marek"
+          ],
+          "weight": 0.35
+        },
+        {
+          "if_present": "سدادة غضروفية بيضاء غير متكلسة في أعلى عظمة الساق عند شقها طولياً",
+          "prefer": "tibial_dyschondroplasia",
+          "against": [
+            "rickets",
+            "bacterial_chondronecrosis_osteomyelitis"
+          ],
+          "weight": 0.4
+        },
+        {
+          "if_present": "تآكل وانفصال غضروف رأس عظمة الفخذ في التسمين الثقيل",
+          "prefer": "bacterial_chondronecrosis_osteomyelitis",
+          "against": [
+            "tibial_dyschondroplasia",
+            "rickets"
+          ],
+          "weight": 0.4
+        },
+        {
+          "if_present": "أورام في غدة فابريشيوس وتضخم كبد هائل في عمر أكبر من 16 أسبوعاً بدون شلل أعصاب",
+          "prefer": "leukosis",
+          "against": [
+            "marek"
+          ],
+          "weight": 0.35
+        },
+        {
+          "if_present": "رؤية قمل أو فاش أو كتل بيض ملتصقة بأصل الريش حول المجمع وتحت الجناح",
+          "prefer": "feather_parasites",
+          "against": [
+            "marek",
+            "leukosis"
+          ],
+          "weight": 0.4
+        }
+      ]
     }
   ],
   "output_guidance": {

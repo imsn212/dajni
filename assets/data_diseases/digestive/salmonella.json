@@ -506,6 +506,26 @@
     {
       "path": "assets/data_diseases/digestive/images/salmonella/26.jpg",
       "label": "نقاط بيضاء صغيرة منتشرة على الكبد."
+    },
+    {
+      "id": "salmonella_img_27",
+      "path": "assets/data_diseases/digestive/images/salmonella/27.jpg",
+      "label": "السالمونيلا - التايفويد - صورة 27"
+    },
+    {
+      "id": "salmonella_img_28",
+      "path": "assets/data_diseases/digestive/images/salmonella/28.jpg",
+      "label": "السالمونيلا - التايفويد - صورة 28"
+    },
+    {
+      "id": "salmonella_img_29",
+      "path": "assets/data_diseases/digestive/images/salmonella/5.webp",
+      "label": "السالمونيلا - التايفويد - صورة 29"
+    },
+    {
+      "id": "salmonella_img_30",
+      "path": "assets/data_diseases/digestive/images/salmonella/6.webp",
+      "label": "السالمونيلا - التايفويد - صورة 30"
     }
   ],
   "severity": "شديد إلى شديد جداً خاصة في الكتاكيت",

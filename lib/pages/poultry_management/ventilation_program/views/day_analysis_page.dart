@@ -7,7 +7,7 @@ import '../models/barn_data.dart';
 import 'package:dajn/pages/rates/breeds/breed_guide.dart';
 import '../ventilation_solutions/ventilation_solutions_db.dart';
 import 'solutions_page.dart';
-import '../ventilation_simulation/widgets/viz_page.dart';
+import '../ventilation_studio/widgets/studio_page.dart';
 
 class DayAnalysisPage extends StatefulWidget {
   final int day;
@@ -549,18 +549,18 @@ class _DayAnalysisPageState extends State<DayAnalysisPage> with SingleTickerProv
     final cycle = ctrl.activeCycle;
     return _box(GestureDetector(
       onTap: () {
-        final existing = ctrl.cycleTemps.where((t) => t.dayNumber == widget.day).firstOrNull;
-        final maxT = existing != null ? existing.maxOutsideTemp : (double.tryParse(_maxTempCtrl.text) ?? 30.0);
-        final hum = existing != null ? existing.humidity : (double.tryParse(_humidCtrl.text) ?? 55.0);
-        Navigator.push(context, MaterialPageRoute(builder: (_) => VizPage(
-          barn: barn,
-          dayNumber: widget.day,
-          birdCount: cycle?.totalBirdCount ?? 5000,
-          outsideTemp: maxT,
-          outsideHumidity: hum,
-          recommendation: _recommendation,
-          analysis: _analyses.isNotEmpty ? _analyses.first : null,
-        )));
+        Navigator.push(
+          context,
+          MaterialPageRoute(
+            builder: (_) => VentilationStudioPage(
+              barn: barn,
+              cycle: cycle,
+              day: widget.day,
+              initialDayData: ctrl.getDayData(widget.day),
+              parentController: ctrl,
+            ),
+          ),
+        );
       },
       child: Container(
         padding: const EdgeInsets.symmetric(vertical: 14),

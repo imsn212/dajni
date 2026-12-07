@@ -133,6 +133,16 @@
     {
       "path": "assets/data_diseases/nervous/images/botulism/1.jpg",
       "label": "عرض ظاهري عصبي: ارتخاء الرقبة والأطراف في التسمم السجقي"
+    },
+    {
+      "id": "botulism_img_2",
+      "path": "assets/data_diseases/nervous/images/botulism/2.jpg",
+      "label": "التسمم السجقي (البوتيوليزم) - شلل رخو في الرقبة والأجنحة والأرجل"
+    },
+    {
+      "id": "botulism_img_3",
+      "path": "assets/data_diseases/nervous/images/botulism/3.jpg",
+      "label": "التسمم السجقي - ارتخاء كامل لعضلات الرقبة (Limberneck)"
     }
   ],
   "severity": "شديد",

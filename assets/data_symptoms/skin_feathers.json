@@ -12,8 +12,12 @@
       "id": "feathers",
       "label": "الريش",
       "path": "assets/images/skin_feathers/feathers/normal_feathers.jpg"
+    },
+    {
+      "id": "feather_follicles",
+      "label": "بصيلات الريش",
+      "path": "assets/images/skin_feathers/feather_follicles/normal_feather_follicles.jpg"
     }
-    
   ],
   "sub_parts": [
     {

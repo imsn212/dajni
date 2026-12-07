@@ -2,7 +2,13 @@
   "id": "intestine",
   "label": "الأمعاء",
   "description": "الأمعاء مسؤولة عن الهضم والامتصاص، وأمراضها تظهر كإسهال أو نزف أو فرشة مبتلة أو ضعف نمو أو تغيرات واضحة عند التشريح.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "intestine",
+      "label": "الأمعاء",
+      "path": "assets/images/belly/intestine/normal_intestine.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "coccidiosis_intestine",
@@ -25,7 +31,32 @@
         "contagious": true,
         "incubation_period": "4 - 7 أيام غالبا"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/digestive/images/coccidiosis/1.jpg",
+          "label": "الكوكسيديا في الأمعاء - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/coccidiosis/2.jpg",
+          "label": "الكوكسيديا في الأمعاء - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/coccidiosis/3.jpg",
+          "label": "الكوكسيديا في الأمعاء - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/coccidiosis/4.jpg",
+          "label": "الكوكسيديا في الأمعاء - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/coccidiosis/5.jpg",
+          "label": "الكوكسيديا في الأمعاء - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/coccidiosis/6.jpg",
+          "label": "الكوكسيديا في الأمعاء - صورة 6"
+        }
+      ]
     },
     {
       "id": "necrotic_enteritis_intestine",
@@ -48,7 +79,32 @@
         "contagious": true,
         "incubation_period": "قصير؛ قد يظهر خلال يوم إلى أيام"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/digestive/images/necrotic_enteritis/1.jpg",
+          "label": "التهاب الأمعاء النخري - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/necrotic_enteritis/2.jpg",
+          "label": "التهاب الأمعاء النخري - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/necrotic_enteritis/3.jpg",
+          "label": "التهاب الأمعاء النخري - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/necrotic_enteritis/4.jpg",
+          "label": "التهاب الأمعاء النخري - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/necrotic_enteritis/5.jpg",
+          "label": "التهاب الأمعاء النخري - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/necrotic_enteritis/6.jpg",
+          "label": "التهاب الأمعاء النخري - صورة 6"
+        }
+      ]
     },
     {
       "id": "clostridia_intestine",
@@ -71,7 +127,32 @@
         "contagious": true,
         "incubation_period": "متغير حسب العوامل المهيئة"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/digestive/images/clostridia/1.jpg",
+          "label": "الكلوستريديا في الأمعاء - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/clostridia/2.jpg",
+          "label": "الكلوستريديا في الأمعاء - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/clostridia/3.jpg",
+          "label": "الكلوستريديا في الأمعاء - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/clostridia/4.jpg",
+          "label": "الكلوستريديا في الأمعاء - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/clostridia/5.jpg",
+          "label": "الكلوستريديا في الأمعاء - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/clostridia/6.jpg",
+          "label": "الكلوستريديا في الأمعاء - صورة 6"
+        }
+      ]
     },
     {
       "id": "salmonella_intestine",
@@ -94,7 +175,32 @@
         "contagious": true,
         "incubation_period": "1 - 3 أيام غالبا في الكتاكيت"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/1.jpg",
+          "label": "السالمونيلا في الأمعاء - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/2.jpg",
+          "label": "السالمونيلا في الأمعاء - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/3.jpg",
+          "label": "السالمونيلا في الأمعاء - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/4.jpg",
+          "label": "السالمونيلا في الأمعاء - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/5.jpg",
+          "label": "السالمونيلا في الأمعاء - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/salmonella/6.jpg",
+          "label": "السالمونيلا في الأمعاء - صورة 6"
+        }
+      ]
     },
     {
       "id": "e_coli_intestine",
@@ -117,7 +223,32 @@
         "contagious": true,
         "incubation_period": "1 - 3 أيام غالبا"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/digestive/images/e_coli/1.jpg",
+          "label": "الإي كولاي واضطرابات الأمعاء - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/e_coli/2.jpg",
+          "label": "الإي كولاي واضطرابات الأمعاء - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/e_coli/3.jpg",
+          "label": "الإي كولاي واضطرابات الأمعاء - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/e_coli/4.jpg",
+          "label": "الإي كولاي واضطرابات الأمعاء - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/e_coli/5.jpg",
+          "label": "الإي كولاي واضطرابات الأمعاء - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/digestive/images/e_coli/6.jpg",
+          "label": "الإي كولاي واضطرابات الأمعاء - صورة 6"
+        }
+      ]
     },
     {
       "id": "mycotoxicosis_intestine",
@@ -140,7 +271,32 @@
         "contagious": false,
         "incubation_period": "أيام إلى أسابيع حسب التعرض"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/1.jpg",
+          "label": "السموم الفطرية وتأثيرها على الأمعاء - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/2.jpg",
+          "label": "السموم الفطرية وتأثيرها على الأمعاء - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/3.jpg",
+          "label": "السموم الفطرية وتأثيرها على الأمعاء - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/4.jpg",
+          "label": "السموم الفطرية وتأثيرها على الأمعاء - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/5.jpg",
+          "label": "السموم الفطرية وتأثيرها على الأمعاء - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/6.jpg",
+          "label": "السموم الفطرية وتأثيرها على الأمعاء - صورة 6"
+        }
+      ]
     }
   ]
 }

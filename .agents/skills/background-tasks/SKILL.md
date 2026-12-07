@@ -1,172 +1,112 @@
 ---
 name: background-tasks
 description: >
-  Run code in the background using Workmanager. Covers executing tasks when the app is
-  terminated, handling OS restrictions, scheduling periodic syncing, and best practices
-  for battery life.
+  Run Flutter code in the background using Workmanager or platform-approved scheduling.
+  Covers isolate setup, OS restrictions, sync queues, constraints, and battery-safe periodic
+  work. Use for offline sync, cleanup, uploads, and maintenance jobs.
 ---
 
 # Background Tasks
 
 ## Purpose
 
-iOS and Android aggressively kill apps in the background to save battery. If you need to
-sync data, download large files, or perform maintenance while the app is closed or in the
-background, you must use OS-approved scheduling mechanisms. The `workmanager` package
-wraps Android's WorkManager and iOS's BackgroundTasks framework to do this securely.
+Android and iOS limit background execution to protect battery. Use background tasks for work
+that can run eventually, not at an exact second.
 
-## When to Activate
+Good use cases:
 
-- Periodic background syncing (e.g., fetching new messages every 15 minutes)
-- Sending analytics or logs when the app is closed
-- Completing a large upload/download if the user minimizes the app
-- Processing local database cleanup tasks
+- Offline sync queue processing.
+- Periodic data refresh.
+- Cleanup of local cache/database records.
+- Completing uploads when the app is backgrounded.
 
-## When NOT to Activate
+Bad use cases:
 
-- Exact-time alarms (e.g., a morning alarm clock). Workmanager executes *around* the scheduled time, not precisely on the second. Use `android_alarm_manager` or local notifications for exact timing.
-- Continuous audio playback or GPS tracking. Those require Foreground Services, not background tasks.
+- Exact alarms.
+- Continuous GPS tracking.
+- Continuous audio.
+- UI work or showing dialogs.
 
----
+## Package
 
-## 1. Setup
+At the time this skill was updated, pub.dev listed:
 
 ```yaml
 dependencies:
-  workmanager: ^0.5.2
+  workmanager: ^0.9.0+3
 ```
 
-**OS Limitations:**
-- **Android:** Tasks run reliably, even if the app is killed (unless swiped away by user on some custom ROMs like Xiaomi/Huawei).
-- **iOS:** Extremely restrictive. Minimum interval is 15 minutes, but iOS decides *when* to run it based on battery level and user habits. It will NOT run if the user force-quits (swipes up) the app.
+Verify pub.dev before changing a real project dependency.
 
----
+## Callback Rules
 
-## 2. Defining the Top-Level Callback
+Background work runs in a separate Dart isolate.
 
-Background tasks run in a separate Dart Isolate. They **do not** have access to the UI or your current Riverpod/BLoC state. You must initialize any required services (like Firebase or Isar) inside the callback.
-
-**CRITICAL: The callback must be a top-level function or a static method.**
+- The callback must be top-level or static.
+- Add `@pragma('vm:entry-point')`.
+- Initialize Firebase, Isar, preferences, and services inside the callback.
+- Do not access `BuildContext`, widgets, active providers, or UI state.
+- Pass primitive `inputData`; load complex objects from local storage by ID.
 
 ```dart
-// lib/core/services/background_service.dart
-import 'package:workmanager/workmanager.dart';
-import 'package:firebase_core/firebase_core.dart';
+const syncQueueTask = 'syncQueueTask';
 
-// 1. Define task names
-const String taskSyncData = "syncDataTask";
-
-// 2. Top-level function
-@pragma('vm:entry-point') // Mandatory if using AOT compilation (release mode)
+@pragma('vm:entry-point')
 void callbackDispatcher() {
   Workmanager().executeTask((taskName, inputData) async {
     try {
-      // 3. Initialize necessary services (runs in a new isolate!)
-      await Firebase.initializeApp();
-      
       switch (taskName) {
-        case taskSyncData:
-          // Do heavy work here (e.g., API calls, DB writes)
-          print("Background task running: Syncing data...");
-          await _performSync();
-          break;
+        case syncQueueTask:
+          await processSyncQueue();
+          return true;
       }
-      
-      // 4. Return success
-      return Future.value(true);
-    } catch (err) {
-      print("Background task failed: $err");
-      return Future.value(false); // Tells OS to retry later
+
+      return true;
+    } catch (_) {
+      return false;
     }
   });
 }
 ```
 
----
-
-## 3. Initialization & Scheduling (In UI/Main)
-
-Initialize Workmanager in `main.dart` and schedule tasks.
+## Initialization
 
 ```dart
-// main.dart
-void main() async {
-  WidgetsFlutterBinding.ensureInitialized();
-  
-  // 1. Initialize Workmanager
-  Workmanager().initialize(
-    callbackDispatcher, // The top level function
-    isInDebugMode: true, // Set to true to see logs in console. Remove in prod!
+Future<void> initializeBackgroundTasks() async {
+  await Workmanager().initialize(
+    callbackDispatcher,
+    isInDebugMode: false,
   );
-
-  runApp(const MyApp());
 }
 ```
 
-### Scheduling a Periodic Task
-Runs repeatedly (minimum 15 minutes).
+Keep initialization near app startup, but keep feature-specific scheduling in the relevant
+service/controller.
+
+## Scheduling
+
 ```dart
-void schedulePeriodicSync() {
-  Workmanager().registerPeriodicTask(
-    "unique-sync-id", // A unique name for this specific task
-    taskSyncData,     // The task name defined in callbackDispatcher
-    frequency: const Duration(hours: 1), // How often it should run
+Future<void> scheduleSyncQueue() {
+  return Workmanager().registerPeriodicTask(
+    'sync-queue',
+    syncQueueTask,
+    frequency: const Duration(hours: 1),
     constraints: Constraints(
-      networkType: NetworkType.connected, // Only run if online
-      requiresBatteryNotLow: true,        // Don't kill the user's battery
+      networkType: NetworkType.connected,
+      requiresBatteryNotLow: true,
     ),
   );
 }
 ```
 
-### Scheduling a One-Off Task
-Runs exactly once.
-```dart
-void scheduleOneOffUpload(String fileId) {
-  Workmanager().registerOneOffTask(
-    "upload-$fileId",
-    "uploadTask",
-    inputData: {'fileId': fileId}, // Pass simple primitive data
-    initialDelay: const Duration(seconds: 10),
-  );
-}
-```
+iOS may delay or skip tasks based on battery, usage patterns, and whether the user force-quit
+the app. Design sync so it also runs when the app opens.
 
----
+## Checklist For AI
 
-## 4. Canceling Tasks
-
-```dart
-// Cancel a specific task
-Workmanager().cancelByUniqueName("unique-sync-id");
-
-// Cancel ALL tasks for the app
-Workmanager().cancelAll();
-```
-
----
-
-## Anti-Patterns
-
-❌ **Accessing UI or Providers in the callback** — The background isolate has zero knowledge of your UI, context, or active StateManagement providers. You must instantiate fresh Repositories/Services inside the callback.
-❌ **Passing complex objects in `inputData`** — `inputData` only accepts primitives (String, int, bool, double). Pass an ID, and fetch the complex object from the database inside the callback.
-❌ **Expecting exact timing** — "I set it for 15 minutes, but it ran after 40 minutes!" This is expected. Android/iOS batch background tasks to save battery.
-❌ **Forgetting `@pragma('vm:entry-point')`** — The task will work in debug mode but instantly crash in release mode because the Dart compiler will strip the function out, thinking it's unused.
-
----
-
-## Implementation Checklist
-
-- [ ] Callback dispatcher is a top-level function or static method.
-- [ ] `@pragma('vm:entry-point')` is applied to the callback dispatcher.
-- [ ] Heavy dependencies (Firebase, Local DB) are initialized *inside* the callback dispatcher.
-- [ ] Tasks use `Constraints` (like `networkType.connected`) to avoid wasting resources.
-- [ ] Return `Future.value(true)` on success and `false` on failure to allow OS retries.
-
----
-
-## References
-
-- [Workmanager Package](https://pub.dev/packages/workmanager)
-- [Android Background Tasks Guidelines](https://developer.android.com/guide/background)
-- [iOS Background Execution](https://developer.apple.com/documentation/backgroundtasks)
+- [ ] Is this eventual work rather than exact-time work?
+- [ ] Is the callback top-level/static with `@pragma('vm:entry-point')`?
+- [ ] Are dependencies initialized inside the background isolate?
+- [ ] Are constraints used to protect battery and network?
+- [ ] Does the app also recover/sync on foreground startup?
+- [ ] Was the current package version verified before dependency edits?

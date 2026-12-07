@@ -1,198 +1,308 @@
 // lib/pages/rates/breeds/breed_guide.dart
-// دليل أداء السلالات — بيانات قياسية من أدلة السلالات الرسمية
-// الوزن بالجرام / التغذية اليومية بالجرام للطائر الواحد (خلط ذكور+إناث)
+// دليل أداء السلالات — بيانات قياسية من أدلة السلالات الرسمية (يوم 0 حتى يوم 42)
+// الوزن بالجرام / التغذية اليومية بالجرام للطائر الواحد (خلط ذكور+إناث As-Hatched)
 
-/// أنواع السلالات المتاحة
-enum BreedType { ross308, cobb500, hubbardClassic, arborAcres, avian48 }
+import 'dart:math' as math;
+
+/// أنواع السلالات المتاحة (إضافة indianRiver في النهاية للحفاظ على توافق فهارس Isar)
+enum BreedType { ross308, cobb500, hubbardClassic, arborAcres, avian48, indianRiver }
 
 extension BreedTypeExt on BreedType {
   String get displayName {
     switch (this) {
-      case BreedType.ross308:    return 'روص';
-      case BreedType.cobb500:    return 'كب';
-      case BreedType.hubbardClassic:    return 'هابرد';
-      case BreedType.arborAcres: return 'أربو';
-      case BreedType.avian48:    return 'إيفيان';
+      case BreedType.ross308:
+        return 'روص 308';
+      case BreedType.cobb500:
+        return 'كب 500';
+      case BreedType.hubbardClassic:
+        return 'هابرد';
+      case BreedType.arborAcres:
+        return 'أربو إيكرز';
+      case BreedType.avian48:
+        return 'إيفيان 48';
+      case BreedType.indianRiver:
+        return 'إنديان ريفر (IR)';
     }
   }
 
   String get imagePath {
     switch (this) {
-      case BreedType.ross308:    return 'assets/poultry_management/images/ross.png';
-      case BreedType.cobb500:    return 'assets/poultry_management/images/cobb.png';
-      case BreedType.hubbardClassic:    return 'assets/poultry_management/images/hubbard.png';
-      case BreedType.arborAcres: return 'assets/poultry_management/images/arboracres.png';
-      case BreedType.avian48:    return 'assets/poultry_management/images/evian.png';
+      case BreedType.ross308:
+        return 'assets/poultry_management/images/ross.png';
+      case BreedType.cobb500:
+        return 'assets/poultry_management/images/cobb.png';
+      case BreedType.hubbardClassic:
+        return 'assets/poultry_management/images/hubbard.png';
+      case BreedType.arborAcres:
+        return 'assets/poultry_management/images/arboracres.png';
+      case BreedType.avian48:
+        return 'assets/poultry_management/images/evian.png';
+      case BreedType.indianRiver:
+        return 'assets/poultry_management/images/ir.png';
     }
   }
 
   String get emoji => switch (this) {
-    BreedType.ross308        => '🔵',
-    BreedType.cobb500        => '🟢',
-    BreedType.hubbardClassic => '🟡',
-    BreedType.arborAcres     => '🟠',
-    BreedType.avian48        => '🔴',
-  };
+        BreedType.ross308 => '🔵',
+        BreedType.cobb500 => '🟢',
+        BreedType.hubbardClassic => '🟡',
+        BreedType.arborAcres => '🟠',
+        BreedType.avian48 => '🔴',
+        BreedType.indianRiver => '🟣',
+      };
 }
 
 /// سجل أداء يوم واحد
 class DayRecord {
   final int day;
-  final double bodyWeightG;   // الوزن التراكمي (جرام)
-  final double dailyFeedG;    // التغذية اليومية (جرام / طائر)
-  const DayRecord(this.day, this.bodyWeightG, this.dailyFeedG);
+  final double bodyWeightG; // الوزن التراكمي (جرام)
+  final double dailyFeedG; // التغذية اليومية (جرام / طائر)
+  final double? cumulativeFeedG;
+  final double? fcrTarget;
+
+  const DayRecord(
+    this.day,
+    this.bodyWeightG,
+    this.dailyFeedG, {
+    this.cumulativeFeedG,
+    this.fcrTarget,
+  });
 }
 
-/// دليل أداء سلالة كاملة
+/// دليل أداء سلالة كاملة (يوم 0 حتى يوم 42)
 class BreedGuide {
   final BreedType type;
-  final List<DayRecord> _days; // 35 سجل (يوم 1 → 35)
+  final List<DayRecord> _days; // 43 سجل (يوم 0 → 42)
   final Map<int, double> _tempPoints;
   final Map<int, double> _humidPoints;
 
-  const BreedGuide._(this.type, this._days, this._tempPoints, this._humidPoints);
+  const BreedGuide._(
+    this.type,
+    this._days,
+    this._tempPoints,
+    this._humidPoints,
+  );
 
-  double _interpolate(int day, Map<int, double> points) {
+  static double _interpolate(int day, Map<int, double> points) {
     if (points.isEmpty) return 0.0;
     final keys = points.keys.toList()..sort();
     if (day <= keys.first) return points[keys.first]!;
     if (day >= keys.last) return points[keys.last]!;
-    
+
     final lowerDay = keys.lastWhere((k) => k <= day);
     final upperDay = keys.firstWhere((k) => k >= day);
-    
+
     if (lowerDay == upperDay) return points[lowerDay]!;
-    
+
     final lowerVal = points[lowerDay]!;
     final upperVal = points[upperDay]!;
-    
+
     return lowerVal + ((day - lowerDay) / (upperDay - lowerDay)) * (upperVal - lowerVal);
   }
 
-  /// درجة الحرارة المطلوبة بالدرجة المئوية
-  double temperatureAt(int day) => _interpolate(day.clamp(1, 35), _tempPoints);
+  static List<DayRecord> _buildDaysFromAnchors({
+    required Map<int, double> weightAnchors,
+    required Map<int, double> dailyFeedAnchors,
+    required Map<int, double> cumFeedAnchors,
+  }) {
+    return List<DayRecord>.generate(43, (day) {
+      final w = _interpolate(day, weightAnchors);
+      final df = day == 0 ? 0.0 : _interpolate(day, dailyFeedAnchors);
+      final cf = day == 0 ? 0.0 : _interpolate(day, cumFeedAnchors);
+      final fcr = (day > 0 && w > 0) ? cf / w : 0.0;
+      return DayRecord(day, w, df, cumulativeFeedG: cf, fcrTarget: fcr);
+    });
+  }
 
-  /// الرطوبة النسبية المطلوبة
-  double humidityAt(int day) => _interpolate(day.clamp(1, 35), _humidPoints);
+  /// درجة الحرارة المطلوبة (°C) عند عمر معين (0–42)
+  double temperatureAt(int day) => _interpolate(day.clamp(0, 42), _tempPoints);
 
-  /// الوزن القياسي بالجرام في يوم معين (1–35)
-  double bodyWeightAt(int day) => _days[(day - 1).clamp(0, 34)].bodyWeightG;
+  /// الرطوبة النسبية المطلوبة (%) عند عمر معين (0–42)
+  double humidityAt(int day) => _interpolate(day.clamp(0, 42), _humidPoints);
 
-  /// التغذية اليومية القياسية (جرام/طائر) في يوم معين
-  double dailyFeedAt(int day) => _days[(day - 1).clamp(0, 34)].dailyFeedG;
+  /// الوزن القياسي بالجرام في يوم معين (0–42)
+  double bodyWeightAt(int day) => _days[day.clamp(0, 42)].bodyWeightG;
+
+  /// التغذية اليومية القياسية (جرام/طائر) في يوم معين (0–42)
+  double dailyFeedAt(int day) => _days[day.clamp(0, 42)].dailyFeedG;
 
   /// التغذية التراكمية حتى يوم معين (جرام/طائر)
   double cumulativeFeedAt(int day) {
-    double sum = 0;
-    for (int d = 1; d <= day.clamp(1, 35); d++) {
-      sum += dailyFeedAt(d);
-    }
-    return sum;
+    final d = day.clamp(0, 42);
+    return _days[d].cumulativeFeedG ?? 0.0;
+  }
+
+  /// معامل التحويل الغذائي المستهدف (FCR)
+  double fcrTarget(int day) {
+    final d = day.clamp(0, 42);
+    if (d == 0) return 0.0;
+    final w = bodyWeightAt(d);
+    if (w <= 0) return 0.0;
+    return cumulativeFeedAt(d) / w;
+  }
+
+  double targetTempC(int day) => temperatureAt(day);
+  double targetRhPct(int day) => humidityAt(day);
+
+  /// التهوية الدنيا شتاءً (م³/ساعة/طائر) حسب جدول العمر (§5.2)
+  double winterMinVentCmhPerBird(int day) {
+    const anchors = <int, double>{
+      0: 0.08,
+      3: 0.14,
+      7: 0.26,
+      14: 0.55,
+      21: 0.88,
+      28: 1.30,
+      35: 1.65,
+      42: 2.05,
+    };
+    return _interpolate(day.clamp(0, 42), anchors);
+  }
+
+  /// التهوية القصوى صيفاً (م³/ساعة/طائر) حسب جدول العمر (§5.2)
+  double summerMaxVentCmhPerBird(int day) {
+    const anchors = <int, double>{
+      0: 0.25,
+      3: 0.45,
+      7: 1.00,
+      14: 2.60,
+      21: 5.20,
+      28: 8.20,
+      35: 11.00,
+      42: 13.50,
+    };
+    return _interpolate(day.clamp(0, 42), anchors);
+  }
+
+  /// سرعة الهواء المثالية (م/ث) عند مستوى الطائر (§5.2)
+  double idealAirSpeedMs(int day) {
+    const anchors = <int, double>{
+      0: 0.10,
+      7: 0.15,
+      14: 0.35,
+      21: 1.00,
+      28: 2.00,
+      35: 2.54,
+      42: 3.00,
+    };
+    return _interpolate(day.clamp(0, 42), anchors);
+  }
+
+  /// استهلاك الماء القياسي (مل/طائر/يوم) مع زيادة 6% لكل +1°C فوق 21°C
+  double waterMlPerBird(int day, {double ambientTempC = 21.0}) {
+    const anchors = <int, double>{
+      0: 25.0,
+      3: 40.0,
+      7: 75.0,
+      14: 145.0,
+      21: 230.0,
+      28: 320.0,
+      35: 410.0,
+      42: 490.0,
+    };
+    final base = _interpolate(day.clamp(0, 42), anchors);
+    final heatFactor = 1.0 + 0.06 * math.max(0.0, ambientTempC - 21.0);
+    return base * heatFactor;
+  }
+
+  /// مرحلة العلف المقترحة حسب العمر
+  String feedPhaseAt(int day) {
+    if (day <= 10) return 'بادي 23% بروتين';
+    if (day <= 24) return 'نامي 21% بروتين';
+    return 'ناهي 19% بروتين';
   }
 
   /// الحصول على الدليل حسب نوع السلالة
   static BreedGuide of(BreedType t) => switch (t) {
-    BreedType.ross308        => _ross308,
-    BreedType.cobb500        => _cobb500,
-    BreedType.hubbardClassic => _hubbard,
-    BreedType.arborAcres     => _arbor,
-    BreedType.avian48        => _avian48,
-  };
+        BreedType.ross308 => _ross308,
+        BreedType.cobb500 => _cobb500,
+        BreedType.hubbardClassic => _hubbard,
+        BreedType.arborAcres => _arbor,
+        BreedType.avian48 => _avian48,
+        BreedType.indianRiver => _indianRiver,
+      };
 
   static const List<BreedType> allBreeds = BreedType.values;
 
-  // ══════════════════════════════════════════════════════════════════
-  // بيانات Ross 308 — مصدر: Ross 308 Broiler Performance Objectives 2019
-  // ══════════════════════════════════════════════════════════════════
-  static final _ross308 = BreedGuide._(BreedType.ross308, const [
-    DayRecord( 1,   42,  12), DayRecord( 2,   56,  14), DayRecord( 3,   74,  17),
-    DayRecord( 4,   96,  20), DayRecord( 5,  123,  25), DayRecord( 6,  157,  29),
-    DayRecord( 7,  204,  35), DayRecord( 8,  242,  39), DayRecord( 9,  284,  44),
-    DayRecord(10,  330,  49), DayRecord(11,  379,  55), DayRecord(12,  432,  60),
-    DayRecord(13,  488,  66), DayRecord(14,  535,  73), DayRecord(15,  610,  79),
-    DayRecord(16,  676,  86), DayRecord(17,  746,  93), DayRecord(18,  818, 101),
-    DayRecord(19,  893, 109), DayRecord(20,  970, 117), DayRecord(21, 1042, 126),
-    DayRecord(22, 1133, 134), DayRecord(23, 1219, 142), DayRecord(24, 1308, 150),
-    DayRecord(25, 1400, 158), DayRecord(26, 1494, 166), DayRecord(27, 1590, 172),
-    DayRecord(28, 1709, 178), DayRecord(29, 1790, 185), DayRecord(30, 1891, 192),
-    DayRecord(31, 1993, 199), DayRecord(32, 2097, 206), DayRecord(33, 2203, 211),
-    DayRecord(34, 2309, 216), DayRecord(35, 2470, 221),
-  ], {
-    1: 33.0, 7: 30.0, 14: 27.0, 21: 24.0, 28: 21.0, 35: 19.0
-  }, {
-    1: 65.0, 7: 60.0, 14: 55.0, 21: 55.0, 35: 50.0
-  });
+  static const Map<int, double> _baseHumidPoints = {
+    0: 65.0,
+    7: 62.0,
+    14: 60.0,
+    21: 57.0,
+    28: 55.0,
+    35: 55.0,
+    42: 52.0,
+  };
 
-  // ══════════════════════════════════════════════════════════════════
-  // بيانات Cobb 500 — مصدر: Cobb 500 Commercial Performance 2019
-  // ══════════════════════════════════════════════════════════════════
-  static final _cobb500 = BreedGuide._(BreedType.cobb500, const [
-    DayRecord( 1,   42,  12), DayRecord( 2,   56,  13), DayRecord( 3,   74,  16),
-    DayRecord( 4,   96,  20), DayRecord( 5,  123,  24), DayRecord( 6,  157,  29),
-    DayRecord( 7,  200,  34), DayRecord( 8,  238,  39), DayRecord( 9,  278,  44),
-    DayRecord(10,  321,  48), DayRecord(11,  368,  53), DayRecord(12,  416,  59),
-    DayRecord(13,  466,  64), DayRecord(14,  520,  70), DayRecord(15,  590,  77),
-    DayRecord(16,  656,  84), DayRecord(17,  726,  91), DayRecord(18,  798,  98),
-    DayRecord(19,  872, 105), DayRecord(20,  948, 112), DayRecord(21, 1005, 120),
-    DayRecord(22, 1095, 128), DayRecord(23, 1180, 136), DayRecord(24, 1270, 144),
-    DayRecord(25, 1365, 151), DayRecord(26, 1463, 158), DayRecord(27, 1565, 164),
-    DayRecord(28, 1630, 170), DayRecord(29, 1720, 177), DayRecord(30, 1815, 183),
-    DayRecord(31, 1913, 189), DayRecord(32, 2014, 195), DayRecord(33, 2117, 201),
-    DayRecord(34, 2223, 207), DayRecord(35, 2370, 215),
-  ], {
-    1: 33.0, 7: 31.0, 14: 28.0, 21: 25.0, 28: 22.0, 35: 20.0
-  }, {
-    1: 65.0, 7: 65.0, 14: 60.0, 21: 55.0, 35: 55.0
-  });
+  // Ross 308 AP (Aviagen 2022)
+  static final _ross308 = BreedGuide._(
+    BreedType.ross308,
+    _buildDaysFromAnchors(
+      weightAnchors: const {0: 44, 7: 214, 14: 540, 21: 1033, 28: 1657, 35: 2360, 42: 3086},
+      dailyFeedAnchors: const {0: 0, 1: 12, 7: 35, 14: 68, 21: 107, 28: 148, 35: 184, 42: 212},
+      cumFeedAnchors: const {0: 0, 7: 165, 14: 537, 21: 1167, 28: 2083, 35: 3268, 42: 4674},
+    ),
+    const {0: 33.0, 3: 32.0, 7: 30.0, 14: 27.0, 21: 24.0, 28: 20.5, 35: 19.5, 42: 18.5},
+    _baseHumidPoints,
+  );
 
-  // ══════════════════════════════════════════════════════════════════
-  // بيانات Hubbard Classic — مصدر: Hubbard Classic Field Performance
-  // ══════════════════════════════════════════════════════════════════
-  static final _hubbard = BreedGuide._(BreedType.hubbardClassic, const [
-    DayRecord( 1,   49,  12), DayRecord( 2,   70,  15), DayRecord( 3,   98,  19), DayRecord( 4,  128,  22), DayRecord( 5,  156,  26),
-    DayRecord( 6,  177,  29), DayRecord( 7,  185,  30), DayRecord( 8,  201,  31), DayRecord( 9,  244,  36), DayRecord(10,  303,  43),
-    DayRecord(11,  366,  51), DayRecord(12,  425,  58), DayRecord(13,  468,  63), DayRecord(14,  485,  65), DayRecord(15,  511,  67),
-    DayRecord(16,  579,  74), DayRecord(17,  671,  84), DayRecord(18,  773,  95), DayRecord(19,  865, 105), DayRecord(20,  933, 112),
-    DayRecord(21,  960, 115), DayRecord(22,  994, 117), DayRecord(23, 1082, 123), DayRecord(24, 1204, 132), DayRecord(25, 1335, 142),
-    DayRecord(26, 1457, 151), DayRecord(27, 1545, 157), DayRecord(28, 1580, 160), DayRecord(29, 1622, 162), DayRecord(30, 1732, 168),
-    DayRecord(31, 1883, 177), DayRecord(32, 2046, 187), DayRecord(33, 2197, 196), DayRecord(34, 2307, 202), DayRecord(35, 2350, 205),
-  ], {
-    1: 33.0, 7: 30.0, 14: 27.5, 21: 24.5, 28: 21.5, 35: 19.5
-  }, {
-    1: 60.0, 7: 60.0, 14: 55.0, 21: 55.0, 35: 50.0
-  });
+  // Cobb 500 (Cobb 2022)
+  static final _cobb500 = BreedGuide._(
+    BreedType.cobb500,
+    _buildDaysFromAnchors(
+      weightAnchors: const {0: 42, 7: 202, 14: 570, 21: 1116, 28: 1783, 35: 2521, 42: 3278},
+      dailyFeedAnchors: const {0: 0, 1: 12, 7: 34, 14: 80, 21: 125, 28: 165, 35: 194, 42: 220},
+      cumFeedAnchors: const {0: 0, 7: 180, 14: 588, 21: 1320, 28: 2359, 35: 3635, 42: 5100},
+    ),
+    const {0: 33.5, 3: 32.5, 7: 30.5, 14: 27.5, 21: 24.5, 28: 21.5, 35: 19.5, 42: 18.5},
+    _baseHumidPoints,
+  );
 
-  // ══════════════════════════════════════════════════════════════════
-  // بيانات Arbor Acres Plus — مصدر: Arbor Acres Field Performance
-  // ══════════════════════════════════════════════════════════════════
-  static final _arbor = BreedGuide._(BreedType.arborAcres, const [
-    DayRecord( 1,   50,  13), DayRecord( 2,   72,  16), DayRecord( 3,  102,  20), DayRecord( 4,  134,  24), DayRecord( 5,  164,  28),
-    DayRecord( 6,  186,  31), DayRecord( 7,  195,  33), DayRecord( 8,  211,  34), DayRecord( 9,  255,  39), DayRecord(10,  315,  46),
-    DayRecord(11,  379,  54), DayRecord(12,  439,  61), DayRecord(13,  483,  66), DayRecord(14,  500,  68), DayRecord(15,  527,  70),
-    DayRecord(16,  599,  78), DayRecord(17,  696,  88), DayRecord(18,  803,  99), DayRecord(19,  900, 109), DayRecord(20,  972, 117),
-    DayRecord(21, 1000, 120), DayRecord(22, 1035, 122), DayRecord(23, 1126, 128), DayRecord(24, 1251, 137), DayRecord(25, 1388, 147),
-    DayRecord(26, 1513, 156), DayRecord(27, 1604, 162), DayRecord(28, 1640, 165), DayRecord(29, 1683, 167), DayRecord(30, 1794, 173),
-    DayRecord(31, 1946, 182), DayRecord(32, 2113, 192), DayRecord(33, 2265, 201), DayRecord(34, 2376, 207), DayRecord(35, 2420, 210),
-  ], {
-    1: 33.5, 7: 31.0, 14: 28.0, 21: 25.0, 28: 22.0, 35: 19.0
-  }, {
-    1: 65.0, 7: 60.0, 14: 60.0, 21: 55.0, 35: 50.0
-  });
+  // Arbor Acres Plus (Aviagen 2022)
+  static final _arbor = BreedGuide._(
+    BreedType.arborAcres,
+    _buildDaysFromAnchors(
+      weightAnchors: const {0: 44, 7: 209, 14: 527, 21: 1006, 28: 1611, 35: 2287, 42: 2981},
+      dailyFeedAnchors: const {0: 0, 1: 13, 7: 35, 14: 67, 21: 106, 28: 146, 35: 181, 42: 206},
+      cumFeedAnchors: const {0: 0, 7: 168, 14: 538, 21: 1163, 28: 2069, 35: 3237, 42: 4612},
+    ),
+    const {0: 33.5, 3: 32.5, 7: 30.5, 14: 27.0, 21: 24.0, 28: 21.0, 35: 19.5, 42: 18.5},
+    _baseHumidPoints,
+  );
 
-  // ══════════════════════════════════════════════════════════════════
-  // بيانات Avian 48 — مصدر: Avian Farms Field Performance
-  // ══════════════════════════════════════════════════════════════════
-  static final _avian48 = BreedGuide._(BreedType.avian48, const [
-    DayRecord( 1,   49,  12), DayRecord( 2,   69,  15), DayRecord( 3,   96,  18), DayRecord( 4,  125,  22), DayRecord( 5,  152,  25),
-    DayRecord( 6,  172,  28), DayRecord( 7,  180,  29), DayRecord( 8,  196,  30), DayRecord( 9,  237,  35), DayRecord(10,  294,  41),
-    DayRecord(11,  355,  49), DayRecord(12,  412,  55), DayRecord(13,  453,  60), DayRecord(14,  470,  62), DayRecord(15,  495,  64),
-    DayRecord(16,  561,  71), DayRecord(17,  651,  81), DayRecord(18,  748,  92), DayRecord(19,  838, 102), DayRecord(20,  904, 109),
-    DayRecord(21,  930, 112), DayRecord(22,  962, 114), DayRecord(23, 1046, 120), DayRecord(24, 1162, 128), DayRecord(25, 1287, 138),
-    DayRecord(26, 1403, 146), DayRecord(27, 1487, 152), DayRecord(28, 1520, 155), DayRecord(29, 1562, 157), DayRecord(30, 1670, 162),
-    DayRecord(31, 1819, 170), DayRecord(32, 1980, 179), DayRecord(33, 2129, 187), DayRecord(34, 2237, 192), DayRecord(35, 2280, 195),
-  ], {
-    1: 32.5, 7: 30.5, 14: 27.5, 21: 24.5, 28: 21.5, 35: 18.5
-  }, {
-    1: 60.0, 7: 60.0, 14: 55.0, 21: 50.0, 35: 50.0
-  });
+  // Indian River / IR (Aviagen 2022)
+  static final _indianRiver = BreedGuide._(
+    BreedType.indianRiver,
+    _buildDaysFromAnchors(
+      weightAnchors: const {0: 44, 7: 211, 14: 531, 21: 1010, 28: 1616, 35: 2295, 42: 2995},
+      dailyFeedAnchors: const {0: 0, 1: 12, 7: 35, 14: 67, 21: 106, 28: 147, 35: 183, 42: 211},
+      cumFeedAnchors: const {0: 0, 7: 167, 14: 532, 21: 1153, 28: 2060, 35: 3238, 42: 4636},
+    ),
+    const {0: 33.0, 3: 32.0, 7: 30.0, 14: 27.0, 21: 24.0, 28: 20.5, 35: 19.5, 42: 18.5},
+    _baseHumidPoints,
+  );
+
+  // Hubbard Classic / Efficiency Plus
+  static final _hubbard = BreedGuide._(
+    BreedType.hubbardClassic,
+    _buildDaysFromAnchors(
+      weightAnchors: const {0: 43, 7: 195, 14: 505, 21: 980, 28: 1595, 35: 2320, 42: 3010},
+      dailyFeedAnchors: const {0: 0, 1: 12, 7: 32, 14: 66, 21: 112, 28: 155, 35: 192, 42: 214},
+      cumFeedAnchors: const {0: 0, 7: 160, 14: 515, 21: 1140, 28: 2050, 35: 3280, 42: 4690},
+    ),
+    const {0: 33.0, 3: 32.0, 7: 30.0, 14: 27.0, 21: 24.0, 28: 21.0, 35: 19.5, 42: 18.5},
+    _baseHumidPoints,
+  );
+
+  // Avian 48
+  static final _avian48 = BreedGuide._(
+    BreedType.avian48,
+    _buildDaysFromAnchors(
+      weightAnchors: const {0: 42, 7: 185, 14: 480, 21: 945, 28: 1535, 35: 2245, 42: 2920},
+      dailyFeedAnchors: const {0: 0, 1: 12, 7: 30, 14: 63, 21: 109, 28: 150, 35: 186, 42: 208},
+      cumFeedAnchors: const {0: 0, 7: 152, 14: 490, 21: 1105, 28: 1980, 35: 3180, 42: 4560},
+    ),
+    const {0: 33.0, 3: 32.0, 7: 30.0, 14: 27.0, 21: 24.0, 28: 21.0, 35: 19.5, 42: 18.5},
+    _baseHumidPoints,
+  );
 }

@@ -2,7 +2,13 @@
   "id": "wing_feathers",
   "label": "ريش الجناح",
   "description": "خريطة سريعة للأمراض التي تظهر على ريش الجناح أو الجلد أسفله، مثل تلف الريش والحكة والتهابات الجلد.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "wing_feathers",
+      "label": "ريش الجناح",
+      "path": "assets/images/wings/wing_feathers/normal_wing_feathers.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "feather_parasites_wing_feathers",
@@ -25,7 +31,32 @@
         "contagious": true,
         "incubation_period": "تزداد تدريجيا بعد دخول الطفيليات للعنبر، وقد تنتشر خلال أيام إلى أسابيع."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/1.jpg",
+          "label": "طفيليات الريش والجلد - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/2.jpg",
+          "label": "طفيليات الريش والجلد - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/3.jpg",
+          "label": "طفيليات الريش والجلد - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/4.jpg",
+          "label": "طفيليات الريش والجلد - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/5.jpg",
+          "label": "طفيليات الريش والجلد - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/feather_parasites/6.jpg",
+          "label": "طفيليات الريش والجلد - صورة 6"
+        }
+      ]
     },
     {
       "id": "gangrenous_dermatitis_wing_feathers",
@@ -48,7 +79,32 @@
         "contagious": true,
         "incubation_period": "قد تتطور خلال يومين إلى عدة أيام حسب الجروح والمناعة والعدوى الثانوية."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/skin_feathers/images/gangrenous_dermatitis/1.jpg",
+          "label": "التهاب الجلد الغنغريني - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/gangrenous_dermatitis/2.jpg",
+          "label": "التهاب الجلد الغنغريني - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/gangrenous_dermatitis/3.jpg",
+          "label": "التهاب الجلد الغنغريني - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/gangrenous_dermatitis/4.jpg",
+          "label": "التهاب الجلد الغنغريني - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/gangrenous_dermatitis/5.jpg",
+          "label": "التهاب الجلد الغنغريني - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/skin_feathers/images/gangrenous_dermatitis/6.jpg",
+          "label": "التهاب الجلد الغنغريني - صورة 6"
+        }
+      ]
     },
     {
       "id": "mycotoxicosis_wing_feathers",
@@ -71,7 +127,32 @@
         "contagious": false,
         "incubation_period": "لا توجد فترة حضانة؛ الأعراض تظهر حسب جرعة السموم ومدة التعرض."
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/1.jpg",
+          "label": "السموم الفطرية وتأثر الريش - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/2.jpg",
+          "label": "السموم الفطرية وتأثر الريش - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/3.jpg",
+          "label": "السموم الفطرية وتأثر الريش - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/4.jpg",
+          "label": "السموم الفطرية وتأثر الريش - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/5.jpg",
+          "label": "السموم الفطرية وتأثر الريش - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nutritional_metabolic/images/mycotoxicosis/6.jpg",
+          "label": "السموم الفطرية وتأثر الريش - صورة 6"
+        }
+      ]
     }
   ]
 }

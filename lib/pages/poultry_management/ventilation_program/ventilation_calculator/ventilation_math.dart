@@ -18,36 +18,62 @@ class VentilationMath {
 
   // ────────────────────────────────────────────────────────────────────
   // 1. التهوية الدنيا (Minimum Ventilation)
-  //    م³/ساعة لكل كجم وزن حي — جدول Aviagen مع Interpolation خطي
+  //    م³/ساعة لكل طائر — جدول Aviagen (2018) الرسمي مع Interpolation خطي
   // ────────────────────────────────────────────────────────────────────
 
-  static const List<MapEntry<double, double>> _minVentTable = [
-    MapEntry(0.05, 1.30),   // كتاكيت حديثة الفقس
-    MapEntry(0.10, 1.22),
-    MapEntry(0.25, 1.18),
-    MapEntry(0.50, 1.15),
-    MapEntry(1.00, 1.00),
-    MapEntry(1.50, 0.95),
-    MapEntry(2.00, 0.90),
-    MapEntry(2.50, 0.85),
-    MapEntry(3.00, 0.80),
-    MapEntry(3.50, 0.70),
-    MapEntry(4.00, 0.60),
-    MapEntry(5.00, 0.55),
+  static const List<MapEntry<double, double>> _minVentPerBirdTable = [
+    MapEntry(0.05, 0.080),
+    MapEntry(0.10, 0.141),
+    MapEntry(0.15, 0.208),
+    MapEntry(0.20, 0.258),
+    MapEntry(0.25, 0.305),
+    MapEntry(0.30, 0.350),
+    MapEntry(0.40, 0.435),
+    MapEntry(0.50, 0.514),
+    MapEntry(0.60, 0.589),
+    MapEntry(0.70, 0.661),
+    MapEntry(0.80, 0.731),
+    MapEntry(0.90, 0.798),
+    MapEntry(1.00, 0.864),
+    MapEntry(1.20, 0.991),
+    MapEntry(1.40, 1.112),
+    MapEntry(1.60, 1.229),
+    MapEntry(1.80, 1.343),
+    MapEntry(1.90, 1.398),
+    MapEntry(2.00, 1.453),
+    MapEntry(2.20, 1.561),
+    MapEntry(2.40, 1.666),
+    MapEntry(2.60, 1.769),
+    MapEntry(2.80, 1.870),
+    MapEntry(3.00, 1.969),
+    MapEntry(3.50, 2.211),
+    MapEntry(4.00, 2.444),
+    MapEntry(4.40, 2.625),
   ];
 
-  static double getMinVentPerKg(double avgWeightKg) {
-    if (avgWeightKg <= _minVentTable.first.key) return _minVentTable.first.value;
-    if (avgWeightKg >= _minVentTable.last.key) return _minVentTable.last.value;
-    for (int i = 0; i < _minVentTable.length - 1; i++) {
-      final p1 = _minVentTable[i];
-      final p2 = _minVentTable[i + 1];
+  /// التهوية الدنيا للطائر الواحد (م³/ساعة/طائر) حسب جدول Aviagen 2018
+  static double getMinVentPerBird(double avgWeightKg) {
+    if (avgWeightKg <= _minVentPerBirdTable.first.key) {
+      return _minVentPerBirdTable.first.value;
+    }
+    if (avgWeightKg >= _minVentPerBirdTable.last.key) {
+      return _minVentPerBirdTable.last.value;
+    }
+    for (int i = 0; i < _minVentPerBirdTable.length - 1; i++) {
+      final p1 = _minVentPerBirdTable[i];
+      final p2 = _minVentPerBirdTable[i + 1];
       if (avgWeightKg >= p1.key && avgWeightKg <= p2.key) {
         final ratio = (avgWeightKg - p1.key) / (p2.key - p1.key);
         return p1.value + ratio * (p2.value - p1.value);
       }
     }
-    return _minVentTable.last.value;
+    return _minVentPerBirdTable.last.value;
+  }
+
+  /// التهوية الدنيا لكل كجم وزن حي (م³/ساعة/كجم) مشتقة من جدول Aviagen 2018
+  static double getMinVentPerKg(double avgWeightKg) {
+    final w = math.max(0.04, avgWeightKg);
+    return getMinVentPerBird(w) / w;
   }
 
   // ────────────────────────────────────────────────────────────────────
@@ -116,16 +142,13 @@ class VentilationMath {
   // ────────────────────────────────────────────────────────────────────
 
   static const List<MapEntry<int, double>> _airSpeedTable = [
-    MapEntry(1,  0.10),   // كتاكيت — أدنى سرعة ممكنة
+    MapEntry(0,  0.10),   // كتاكيت — أدنى سرعة ممكنة
     MapEntry(7,  0.15),
-    MapEntry(10, 0.30),
-    MapEntry(14, 0.50),
-    MapEntry(18, 0.80),
+    MapEntry(14, 0.35),
     MapEntry(21, 1.00),
-    MapEntry(25, 1.50),
     MapEntry(28, 2.00),
-    MapEntry(32, 2.50),
-    MapEntry(35, 3.00),
+    MapEntry(35, 2.54),
+    MapEntry(42, 3.00),
   ];
 
   static double getIdealAirSpeed(int ageInDays) {

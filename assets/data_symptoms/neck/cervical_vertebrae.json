@@ -2,7 +2,13 @@
   "id": "cervical_vertebrae",
   "label": "الفقرات العنقية",
   "description": "الفقرات العنقية تمنح الرقبة مرونتها، وأعراض الرقبة مثل الالتواء أو الارتخاء غالبا تكون مرتبطة بأمراض عصبية أو تسممات أكثر من كونها مرضا عظميا موضعيا.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "cervical_vertebrae",
+      "label": "الفقرات العنقية",
+      "path": "assets/images/neck/cervical_vertebrae/normal_cervical_vertebrae.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "newcastle_neck_twist",
@@ -25,7 +31,32 @@
         "contagious": true,
         "incubation_period": "2 - 15 يوم"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/1.jpg",
+          "label": "النيوكاسل والتواء الرقبة - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/3.jpg",
+          "label": "النيوكاسل والتواء الرقبة - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/4.jpg",
+          "label": "النيوكاسل والتواء الرقبة - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/5.jpg",
+          "label": "النيوكاسل والتواء الرقبة - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/6.jpg",
+          "label": "النيوكاسل والتواء الرقبة - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/respiratory/images/newcastle/7.jpg",
+          "label": "النيوكاسل والتواء الرقبة - صورة 6"
+        }
+      ]
     },
     {
       "id": "vitamin_e_deficiency_neck",
@@ -76,7 +107,12 @@
         "contagious": false,
         "incubation_period": "ساعات إلى أيام"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nervous/images/botulism/1.jpg",
+          "label": "التسمم السجقي وارتخاء الرقبة - صورة 1"
+        }
+      ]
     },
     {
       "id": "marek_neck_paralysis",
@@ -99,7 +135,32 @@
         "contagious": true,
         "incubation_period": "أسابيع إلى أشهر"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/nervous/images/marek/1.jpg",
+          "label": "ماريك والشلل العصبي - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/2.jpg",
+          "label": "ماريك والشلل العصبي - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/3.jpg",
+          "label": "ماريك والشلل العصبي - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/4.jpg",
+          "label": "ماريك والشلل العصبي - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/5.jpg",
+          "label": "ماريك والشلل العصبي - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/nervous/images/marek/6.jpg",
+          "label": "ماريك والشلل العصبي - صورة 6"
+        }
+      ]
     }
   ]
 }

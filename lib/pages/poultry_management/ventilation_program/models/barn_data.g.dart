@@ -129,136 +129,165 @@ const BarnDataSchema = CollectionSchema(
       name: r'exhaustFanEfficiency',
       type: IsarType.double,
     ),
-    r'farmingType': PropertySchema(
+    r'fanPlacement': PropertySchema(
       id: 22,
+      name: r'fanPlacement',
+      type: IsarType.byte,
+      enumMap: _BarnDatafanPlacementEnumValueMap,
+    ),
+    r'farmingType': PropertySchema(
+      id: 23,
       name: r'farmingType',
       type: IsarType.byte,
       enumMap: _BarnDatafarmingTypeEnumValueMap,
     ),
     r'hasAirSpeedSensor': PropertySchema(
-      id: 23,
+      id: 24,
       name: r'hasAirSpeedSensor',
       type: IsarType.bool,
     ),
     r'hasAmmoniaSensor': PropertySchema(
-      id: 24,
+      id: 25,
       name: r'hasAmmoniaSensor',
       type: IsarType.bool,
     ),
     r'hasCO2Sensor': PropertySchema(
-      id: 25,
+      id: 26,
       name: r'hasCO2Sensor',
       type: IsarType.bool,
     ),
     r'hasCoolingPad': PropertySchema(
-      id: 26,
+      id: 27,
       name: r'hasCoolingPad',
       type: IsarType.bool,
     ),
     r'hasHumiditySensor': PropertySchema(
-      id: 27,
+      id: 28,
       name: r'hasHumiditySensor',
       type: IsarType.bool,
     ),
     r'hasPressureSensor': PropertySchema(
-      id: 28,
+      id: 29,
       name: r'hasPressureSensor',
       type: IsarType.bool,
     ),
     r'hasTempSensor': PropertySchema(
-      id: 29,
+      id: 30,
       name: r'hasTempSensor',
       type: IsarType.bool,
     ),
     r'hasVariableExhaustCapacity': PropertySchema(
-      id: 30,
+      id: 31,
       name: r'hasVariableExhaustCapacity',
       type: IsarType.bool,
     ),
     r'heaterCapacityBTU': PropertySchema(
-      id: 31,
+      id: 32,
       name: r'heaterCapacityBTU',
       type: IsarType.double,
     ),
     r'heaterCount': PropertySchema(
-      id: 32,
+      id: 33,
       name: r'heaterCount',
       type: IsarType.long,
     ),
     r'heaterPositions': PropertySchema(
-      id: 33,
+      id: 34,
       name: r'heaterPositions',
       type: IsarType.string,
     ),
+    r'heaterType': PropertySchema(
+      id: 35,
+      name: r'heaterType',
+      type: IsarType.byte,
+      enumMap: _BarnDataheaterTypeEnumValueMap,
+    ),
     r'humiditySensorCount': PropertySchema(
-      id: 34,
+      id: 36,
       name: r'humiditySensorCount',
       type: IsarType.long,
     ),
     r'humiditySensorPositions': PropertySchema(
-      id: 35,
+      id: 37,
       name: r'humiditySensorPositions',
       type: IsarType.string,
     ),
     r'insulationLevel': PropertySchema(
-      id: 36,
+      id: 38,
       name: r'insulationLevel',
       type: IsarType.byte,
       enumMap: _BarnDatainsulationLevelEnumValueMap,
     ),
     r'name': PropertySchema(
-      id: 37,
+      id: 39,
       name: r'name',
       type: IsarType.string,
     ),
     r'notes': PropertySchema(
-      id: 38,
+      id: 40,
       name: r'notes',
       type: IsarType.string,
     ),
     r'pressureSensorCount': PropertySchema(
-      id: 39,
+      id: 41,
       name: r'pressureSensorCount',
       type: IsarType.long,
     ),
     r'pressureSensorPositions': PropertySchema(
-      id: 40,
+      id: 42,
       name: r'pressureSensorPositions',
       type: IsarType.string,
     ),
+    r'roofMaterial': PropertySchema(
+      id: 43,
+      name: r'roofMaterial',
+      type: IsarType.byte,
+      enumMap: _BarnDataroofMaterialEnumValueMap,
+    ),
     r'tempSensorCount': PropertySchema(
-      id: 41,
+      id: 44,
       name: r'tempSensorCount',
       type: IsarType.long,
     ),
     r'tempSensorPositions': PropertySchema(
-      id: 42,
+      id: 45,
       name: r'tempSensorPositions',
       type: IsarType.string,
     ),
     r'updatedAt': PropertySchema(
-      id: 43,
+      id: 46,
       name: r'updatedAt',
       type: IsarType.dateTime,
     ),
+    r'wallMaterial': PropertySchema(
+      id: 47,
+      name: r'wallMaterial',
+      type: IsarType.byte,
+      enumMap: _BarnDatawallMaterialEnumValueMap,
+    ),
     r'windowCount': PropertySchema(
-      id: 44,
+      id: 48,
       name: r'windowCount',
       type: IsarType.long,
     ),
     r'windowDistribution': PropertySchema(
-      id: 45,
+      id: 49,
       name: r'windowDistribution',
       type: IsarType.byte,
       enumMap: _BarnDatawindowDistributionEnumValueMap,
     ),
     r'windowHeight': PropertySchema(
-      id: 46,
+      id: 50,
       name: r'windowHeight',
       type: IsarType.double,
     ),
+    r'windowSillHeight': PropertySchema(
+      id: 51,
+      name: r'windowSillHeight',
+      type: IsarType.double,
+    ),
     r'windowWidth': PropertySchema(
-      id: 47,
+      id: 52,
       name: r'windowWidth',
       type: IsarType.double,
     )
@@ -330,32 +359,37 @@ void _barnDataSerialize(
   writer.writeDouble(offsets[19], object.exhaustFanCapacity);
   writer.writeLong(offsets[20], object.exhaustFanCount);
   writer.writeDouble(offsets[21], object.exhaustFanEfficiency);
-  writer.writeByte(offsets[22], object.farmingType.index);
-  writer.writeBool(offsets[23], object.hasAirSpeedSensor);
-  writer.writeBool(offsets[24], object.hasAmmoniaSensor);
-  writer.writeBool(offsets[25], object.hasCO2Sensor);
-  writer.writeBool(offsets[26], object.hasCoolingPad);
-  writer.writeBool(offsets[27], object.hasHumiditySensor);
-  writer.writeBool(offsets[28], object.hasPressureSensor);
-  writer.writeBool(offsets[29], object.hasTempSensor);
-  writer.writeBool(offsets[30], object.hasVariableExhaustCapacity);
-  writer.writeDouble(offsets[31], object.heaterCapacityBTU);
-  writer.writeLong(offsets[32], object.heaterCount);
-  writer.writeString(offsets[33], object.heaterPositions);
-  writer.writeLong(offsets[34], object.humiditySensorCount);
-  writer.writeString(offsets[35], object.humiditySensorPositions);
-  writer.writeByte(offsets[36], object.insulationLevel.index);
-  writer.writeString(offsets[37], object.name);
-  writer.writeString(offsets[38], object.notes);
-  writer.writeLong(offsets[39], object.pressureSensorCount);
-  writer.writeString(offsets[40], object.pressureSensorPositions);
-  writer.writeLong(offsets[41], object.tempSensorCount);
-  writer.writeString(offsets[42], object.tempSensorPositions);
-  writer.writeDateTime(offsets[43], object.updatedAt);
-  writer.writeLong(offsets[44], object.windowCount);
-  writer.writeByte(offsets[45], object.windowDistribution.index);
-  writer.writeDouble(offsets[46], object.windowHeight);
-  writer.writeDouble(offsets[47], object.windowWidth);
+  writer.writeByte(offsets[22], object.fanPlacement.index);
+  writer.writeByte(offsets[23], object.farmingType.index);
+  writer.writeBool(offsets[24], object.hasAirSpeedSensor);
+  writer.writeBool(offsets[25], object.hasAmmoniaSensor);
+  writer.writeBool(offsets[26], object.hasCO2Sensor);
+  writer.writeBool(offsets[27], object.hasCoolingPad);
+  writer.writeBool(offsets[28], object.hasHumiditySensor);
+  writer.writeBool(offsets[29], object.hasPressureSensor);
+  writer.writeBool(offsets[30], object.hasTempSensor);
+  writer.writeBool(offsets[31], object.hasVariableExhaustCapacity);
+  writer.writeDouble(offsets[32], object.heaterCapacityBTU);
+  writer.writeLong(offsets[33], object.heaterCount);
+  writer.writeString(offsets[34], object.heaterPositions);
+  writer.writeByte(offsets[35], object.heaterType.index);
+  writer.writeLong(offsets[36], object.humiditySensorCount);
+  writer.writeString(offsets[37], object.humiditySensorPositions);
+  writer.writeByte(offsets[38], object.insulationLevel.index);
+  writer.writeString(offsets[39], object.name);
+  writer.writeString(offsets[40], object.notes);
+  writer.writeLong(offsets[41], object.pressureSensorCount);
+  writer.writeString(offsets[42], object.pressureSensorPositions);
+  writer.writeByte(offsets[43], object.roofMaterial.index);
+  writer.writeLong(offsets[44], object.tempSensorCount);
+  writer.writeString(offsets[45], object.tempSensorPositions);
+  writer.writeDateTime(offsets[46], object.updatedAt);
+  writer.writeByte(offsets[47], object.wallMaterial.index);
+  writer.writeLong(offsets[48], object.windowCount);
+  writer.writeByte(offsets[49], object.windowDistribution.index);
+  writer.writeDouble(offsets[50], object.windowHeight);
+  writer.writeDouble(offsets[51], object.windowSillHeight);
+  writer.writeDouble(offsets[52], object.windowWidth);
 }
 
 BarnData _barnDataDeserialize(
@@ -391,39 +425,52 @@ BarnData _barnDataDeserialize(
   object.exhaustFanCapacity = reader.readDouble(offsets[19]);
   object.exhaustFanCount = reader.readLong(offsets[20]);
   object.exhaustFanEfficiency = reader.readDouble(offsets[21]);
+  object.fanPlacement =
+      _BarnDatafanPlacementValueEnumMap[reader.readByteOrNull(offsets[22])] ??
+          FanPlacement.endWall;
   object.farmingType =
-      _BarnDatafarmingTypeValueEnumMap[reader.readByteOrNull(offsets[22])] ??
+      _BarnDatafarmingTypeValueEnumMap[reader.readByteOrNull(offsets[23])] ??
           FarmingType.floor;
-  object.hasAirSpeedSensor = reader.readBool(offsets[23]);
-  object.hasAmmoniaSensor = reader.readBool(offsets[24]);
-  object.hasCO2Sensor = reader.readBool(offsets[25]);
-  object.hasCoolingPad = reader.readBool(offsets[26]);
-  object.hasHumiditySensor = reader.readBool(offsets[27]);
-  object.hasPressureSensor = reader.readBool(offsets[28]);
-  object.hasTempSensor = reader.readBool(offsets[29]);
-  object.hasVariableExhaustCapacity = reader.readBool(offsets[30]);
-  object.heaterCapacityBTU = reader.readDouble(offsets[31]);
-  object.heaterCount = reader.readLong(offsets[32]);
-  object.heaterPositions = reader.readString(offsets[33]);
-  object.humiditySensorCount = reader.readLong(offsets[34]);
-  object.humiditySensorPositions = reader.readString(offsets[35]);
+  object.hasAirSpeedSensor = reader.readBool(offsets[24]);
+  object.hasAmmoniaSensor = reader.readBool(offsets[25]);
+  object.hasCO2Sensor = reader.readBool(offsets[26]);
+  object.hasCoolingPad = reader.readBool(offsets[27]);
+  object.hasHumiditySensor = reader.readBool(offsets[28]);
+  object.hasPressureSensor = reader.readBool(offsets[29]);
+  object.hasTempSensor = reader.readBool(offsets[30]);
+  object.hasVariableExhaustCapacity = reader.readBool(offsets[31]);
+  object.heaterCapacityBTU = reader.readDouble(offsets[32]);
+  object.heaterCount = reader.readLong(offsets[33]);
+  object.heaterPositions = reader.readString(offsets[34]);
+  object.heaterType =
+      _BarnDataheaterTypeValueEnumMap[reader.readByteOrNull(offsets[35])] ??
+          HeaterType.directGas;
+  object.humiditySensorCount = reader.readLong(offsets[36]);
+  object.humiditySensorPositions = reader.readString(offsets[37]);
   object.id = id;
   object.insulationLevel = _BarnDatainsulationLevelValueEnumMap[
-          reader.readByteOrNull(offsets[36])] ??
+          reader.readByteOrNull(offsets[38])] ??
       InsulationLevel.excellent;
-  object.name = reader.readString(offsets[37]);
-  object.notes = reader.readStringOrNull(offsets[38]);
-  object.pressureSensorCount = reader.readLong(offsets[39]);
-  object.pressureSensorPositions = reader.readString(offsets[40]);
-  object.tempSensorCount = reader.readLong(offsets[41]);
-  object.tempSensorPositions = reader.readString(offsets[42]);
-  object.updatedAt = reader.readDateTime(offsets[43]);
-  object.windowCount = reader.readLong(offsets[44]);
+  object.name = reader.readString(offsets[39]);
+  object.notes = reader.readStringOrNull(offsets[40]);
+  object.pressureSensorCount = reader.readLong(offsets[41]);
+  object.pressureSensorPositions = reader.readString(offsets[42]);
+  object.roofMaterial =
+      _BarnDataroofMaterialValueEnumMap[reader.readByteOrNull(offsets[43])] ??
+          RoofMaterial.legacy;
+  object.tempSensorCount = reader.readLong(offsets[44]);
+  object.tempSensorPositions = reader.readString(offsets[45]);
+  object.updatedAt = reader.readDateTime(offsets[46]);
+  object.wallMaterial =
+      _BarnDatawallMaterialValueEnumMap[reader.readByteOrNull(offsets[47])] ??
+          WallMaterial.legacy;
+  object.windowCount = reader.readLong(offsets[48]);
   object.windowDistribution = _BarnDatawindowDistributionValueEnumMap[
-          reader.readByteOrNull(offsets[45])] ??
+          reader.readByteOrNull(offsets[49])] ??
       WindowDistribution.equal;
-  object.windowHeight = reader.readDouble(offsets[46]);
-  object.windowWidth = reader.readDouble(offsets[47]);
+  object.windowHeight = reader.readDouble(offsets[50]);
+  object.windowSillHeight = reader.readDoubleOrNull(offsets[51]);
+  object.windowWidth = reader.readDouble(offsets[52]);
   return object;
 }
 
@@ -482,10 +529,12 @@ P _barnDataDeserializeProp<P>(
     case 21:
       return (reader.readDouble(offset)) as P;
     case 22:
+      return (_BarnDatafanPlacementValueEnumMap[
+              reader.readByteOrNull(offset)] ??
+          FanPlacement.endWall) as P;
+    case 23:
       return (_BarnDatafarmingTypeValueEnumMap[reader.readByteOrNull(offset)] ??
           FarmingType.floor) as P;
-    case 23:
-      return (reader.readBool(offset)) as P;
     case 24:
       return (reader.readBool(offset)) as P;
     case 25:
@@ -501,42 +550,57 @@ P _barnDataDeserializeProp<P>(
     case 30:
       return (reader.readBool(offset)) as P;
     case 31:
-      return (reader.readDouble(offset)) as P;
+      return (reader.readBool(offset)) as P;
     case 32:
-      return (reader.readLong(offset)) as P;
+      return (reader.readDouble(offset)) as P;
     case 33:
-      return (reader.readString(offset)) as P;
-    case 34:
       return (reader.readLong(offset)) as P;
-    case 35:
+    case 34:
       return (reader.readString(offset)) as P;
+    case 35:
+      return (_BarnDataheaterTypeValueEnumMap[reader.readByteOrNull(offset)] ??
+          HeaterType.directGas) as P;
     case 36:
-      return (_BarnDatainsulationLevelValueEnumMap[
-              reader.readByteOrNull(offset)] ??
-          InsulationLevel.excellent) as P;
+      return (reader.readLong(offset)) as P;
     case 37:
       return (reader.readString(offset)) as P;
     case 38:
-      return (reader.readStringOrNull(offset)) as P;
+      return (_BarnDatainsulationLevelValueEnumMap[
+              reader.readByteOrNull(offset)] ??
+          InsulationLevel.excellent) as P;
     case 39:
-      return (reader.readLong(offset)) as P;
-    case 40:
       return (reader.readString(offset)) as P;
+    case 40:
+      return (reader.readStringOrNull(offset)) as P;
     case 41:
       return (reader.readLong(offset)) as P;
     case 42:
       return (reader.readString(offset)) as P;
     case 43:
-      return (reader.readDateTime(offset)) as P;
+      return (_BarnDataroofMaterialValueEnumMap[
+              reader.readByteOrNull(offset)] ??
+          RoofMaterial.legacy) as P;
     case 44:
       return (reader.readLong(offset)) as P;
     case 45:
+      return (reader.readString(offset)) as P;
+    case 46:
+      return (reader.readDateTime(offset)) as P;
+    case 47:
+      return (_BarnDatawallMaterialValueEnumMap[
+              reader.readByteOrNull(offset)] ??
+          WallMaterial.legacy) as P;
+    case 48:
+      return (reader.readLong(offset)) as P;
+    case 49:
       return (_BarnDatawindowDistributionValueEnumMap[
               reader.readByteOrNull(offset)] ??
           WindowDistribution.equal) as P;
-    case 46:
+    case 50:
       return (reader.readDouble(offset)) as P;
-    case 47:
+    case 51:
+      return (reader.readDoubleOrNull(offset)) as P;
+    case 52:
       return (reader.readDouble(offset)) as P;
     default:
       throw IsarError('Unknown property with id $propertyId');
@@ -563,6 +627,16 @@ const _BarnDatacoolingPadPlacementValueEnumMap = {
   2: CoolingPadPlacement.rightSide,
   3: CoolingPadPlacement.leftSide,
 };
+const _BarnDatafanPlacementEnumValueMap = {
+  'endWall': 0,
+  'sideWalls': 1,
+  'endAndSide': 2,
+};
+const _BarnDatafanPlacementValueEnumMap = {
+  0: FanPlacement.endWall,
+  1: FanPlacement.sideWalls,
+  2: FanPlacement.endAndSide,
+};
 const _BarnDatafarmingTypeEnumValueMap = {
   'floor': 0,
   'battery': 1,
@@ -570,6 +644,16 @@ const _BarnDatafarmingTypeEnumValueMap = {
 const _BarnDatafarmingTypeValueEnumMap = {
   0: FarmingType.floor,
   1: FarmingType.battery,
+};
+const _BarnDataheaterTypeEnumValueMap = {
+  'directGas': 0,
+  'indirect': 1,
+  'electric': 2,
+};
+const _BarnDataheaterTypeValueEnumMap = {
+  0: HeaterType.directGas,
+  1: HeaterType.indirect,
+  2: HeaterType.electric,
 };
 const _BarnDatainsulationLevelEnumValueMap = {
   'excellent': 0,
@@ -580,6 +664,52 @@ const _BarnDatainsulationLevelValueEnumMap = {
   0: InsulationLevel.excellent,
   1: InsulationLevel.average,
   2: InsulationLevel.weak,
+};
+const _BarnDataroofMaterialEnumValueMap = {
+  'legacy': 0,
+  'metalNoInsulation': 1,
+  'metalWithFoil': 2,
+  'asbestosCement': 3,
+  'sandwich5cm': 4,
+  'sandwich10cm': 5,
+  'metalFiberglass10cm': 6,
+  'puSpray5cm': 7,
+  'concreteSlab': 8,
+  'woodReedStraw': 9,
+};
+const _BarnDataroofMaterialValueEnumMap = {
+  0: RoofMaterial.legacy,
+  1: RoofMaterial.metalNoInsulation,
+  2: RoofMaterial.metalWithFoil,
+  3: RoofMaterial.asbestosCement,
+  4: RoofMaterial.sandwich5cm,
+  5: RoofMaterial.sandwich10cm,
+  6: RoofMaterial.metalFiberglass10cm,
+  7: RoofMaterial.puSpray5cm,
+  8: RoofMaterial.concreteSlab,
+  9: RoofMaterial.woodReedStraw,
+};
+const _BarnDatawallMaterialEnumValueMap = {
+  'legacy': 0,
+  'brick12': 1,
+  'brick25': 2,
+  'brickFoam5cm': 3,
+  'concreteBlock20': 4,
+  'sandwich5cm': 5,
+  'sandwich10cm': 6,
+  'metalSheet': 7,
+  'plasticCurtain': 8,
+};
+const _BarnDatawallMaterialValueEnumMap = {
+  0: WallMaterial.legacy,
+  1: WallMaterial.brick12,
+  2: WallMaterial.brick25,
+  3: WallMaterial.brickFoam5cm,
+  4: WallMaterial.concreteBlock20,
+  5: WallMaterial.sandwich5cm,
+  6: WallMaterial.sandwich10cm,
+  7: WallMaterial.metalSheet,
+  8: WallMaterial.plasticCurtain,
 };
 const _BarnDatawindowDistributionEnumValueMap = {
   'equal': 0,
@@ -2390,6 +2520,60 @@ extension BarnDataQueryFilter
     });
   }
 
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition> fanPlacementEqualTo(
+      FanPlacement value) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.equalTo(
+        property: r'fanPlacement',
+        value: value,
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition>
+      fanPlacementGreaterThan(
+    FanPlacement value, {
+    bool include = false,
+  }) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.greaterThan(
+        include: include,
+        property: r'fanPlacement',
+        value: value,
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition> fanPlacementLessThan(
+    FanPlacement value, {
+    bool include = false,
+  }) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.lessThan(
+        include: include,
+        property: r'fanPlacement',
+        value: value,
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition> fanPlacementBetween(
+    FanPlacement lower,
+    FanPlacement upper, {
+    bool includeLower = true,
+    bool includeUpper = true,
+  }) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.between(
+        property: r'fanPlacement',
+        lower: lower,
+        includeLower: includeLower,
+        upper: upper,
+        includeUpper: includeUpper,
+      ));
+    });
+  }
+
   QueryBuilder<BarnData, BarnData, QAfterFilterCondition> farmingTypeEqualTo(
       FarmingType value) {
     return QueryBuilder.apply(this, (query) {
@@ -2776,6 +2960,59 @@ extension BarnDataQueryFilter
       return query.addFilterCondition(FilterCondition.greaterThan(
         property: r'heaterPositions',
         value: '',
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition> heaterTypeEqualTo(
+      HeaterType value) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.equalTo(
+        property: r'heaterType',
+        value: value,
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition> heaterTypeGreaterThan(
+    HeaterType value, {
+    bool include = false,
+  }) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.greaterThan(
+        include: include,
+        property: r'heaterType',
+        value: value,
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition> heaterTypeLessThan(
+    HeaterType value, {
+    bool include = false,
+  }) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.lessThan(
+        include: include,
+        property: r'heaterType',
+        value: value,
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition> heaterTypeBetween(
+    HeaterType lower,
+    HeaterType upper, {
+    bool includeLower = true,
+    bool includeUpper = true,
+  }) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.between(
+        property: r'heaterType',
+        lower: lower,
+        includeLower: includeLower,
+        upper: upper,
+        includeUpper: includeUpper,
       ));
     });
   }
@@ -3552,6 +3789,60 @@ extension BarnDataQueryFilter
     });
   }
 
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition> roofMaterialEqualTo(
+      RoofMaterial value) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.equalTo(
+        property: r'roofMaterial',
+        value: value,
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition>
+      roofMaterialGreaterThan(
+    RoofMaterial value, {
+    bool include = false,
+  }) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.greaterThan(
+        include: include,
+        property: r'roofMaterial',
+        value: value,
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition> roofMaterialLessThan(
+    RoofMaterial value, {
+    bool include = false,
+  }) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.lessThan(
+        include: include,
+        property: r'roofMaterial',
+        value: value,
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition> roofMaterialBetween(
+    RoofMaterial lower,
+    RoofMaterial upper, {
+    bool includeLower = true,
+    bool includeUpper = true,
+  }) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.between(
+        property: r'roofMaterial',
+        lower: lower,
+        includeLower: includeLower,
+        upper: upper,
+        includeUpper: includeUpper,
+      ));
+    });
+  }
+
   QueryBuilder<BarnData, BarnData, QAfterFilterCondition>
       tempSensorCountEqualTo(int value) {
     return QueryBuilder.apply(this, (query) {
@@ -3797,6 +4088,60 @@ extension BarnDataQueryFilter
     });
   }
 
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition> wallMaterialEqualTo(
+      WallMaterial value) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.equalTo(
+        property: r'wallMaterial',
+        value: value,
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition>
+      wallMaterialGreaterThan(
+    WallMaterial value, {
+    bool include = false,
+  }) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.greaterThan(
+        include: include,
+        property: r'wallMaterial',
+        value: value,
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition> wallMaterialLessThan(
+    WallMaterial value, {
+    bool include = false,
+  }) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.lessThan(
+        include: include,
+        property: r'wallMaterial',
+        value: value,
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition> wallMaterialBetween(
+    WallMaterial lower,
+    WallMaterial upper, {
+    bool includeLower = true,
+    bool includeUpper = true,
+  }) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.between(
+        property: r'wallMaterial',
+        lower: lower,
+        includeLower: includeLower,
+        upper: upper,
+        includeUpper: includeUpper,
+      ));
+    });
+  }
+
   QueryBuilder<BarnData, BarnData, QAfterFilterCondition> windowCountEqualTo(
       int value) {
     return QueryBuilder.apply(this, (query) {
@@ -3961,6 +4306,90 @@ extension BarnDataQueryFilter
     return QueryBuilder.apply(this, (query) {
       return query.addFilterCondition(FilterCondition.between(
         property: r'windowHeight',
+        lower: lower,
+        includeLower: includeLower,
+        upper: upper,
+        includeUpper: includeUpper,
+        epsilon: epsilon,
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition>
+      windowSillHeightIsNull() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(const FilterCondition.isNull(
+        property: r'windowSillHeight',
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition>
+      windowSillHeightIsNotNull() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(const FilterCondition.isNotNull(
+        property: r'windowSillHeight',
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition>
+      windowSillHeightEqualTo(
+    double? value, {
+    double epsilon = Query.epsilon,
+  }) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.equalTo(
+        property: r'windowSillHeight',
+        value: value,
+        epsilon: epsilon,
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition>
+      windowSillHeightGreaterThan(
+    double? value, {
+    bool include = false,
+    double epsilon = Query.epsilon,
+  }) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.greaterThan(
+        include: include,
+        property: r'windowSillHeight',
+        value: value,
+        epsilon: epsilon,
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition>
+      windowSillHeightLessThan(
+    double? value, {
+    bool include = false,
+    double epsilon = Query.epsilon,
+  }) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.lessThan(
+        include: include,
+        property: r'windowSillHeight',
+        value: value,
+        epsilon: epsilon,
+      ));
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterFilterCondition>
+      windowSillHeightBetween(
+    double? lower,
+    double? upper, {
+    bool includeLower = true,
+    bool includeUpper = true,
+    double epsilon = Query.epsilon,
+  }) {
+    return QueryBuilder.apply(this, (query) {
+      return query.addFilterCondition(FilterCondition.between(
+        property: r'windowSillHeight',
         lower: lower,
         includeLower: includeLower,
         upper: upper,
@@ -4321,6 +4750,18 @@ extension BarnDataQuerySortBy on QueryBuilder<BarnData, BarnData, QSortBy> {
     });
   }
 
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> sortByFanPlacement() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'fanPlacement', Sort.asc);
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> sortByFanPlacementDesc() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'fanPlacement', Sort.desc);
+    });
+  }
+
   QueryBuilder<BarnData, BarnData, QAfterSortBy> sortByFarmingType() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'farmingType', Sort.asc);
@@ -4467,6 +4908,18 @@ extension BarnDataQuerySortBy on QueryBuilder<BarnData, BarnData, QSortBy> {
     });
   }
 
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> sortByHeaterType() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'heaterType', Sort.asc);
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> sortByHeaterTypeDesc() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'heaterType', Sort.desc);
+    });
+  }
+
   QueryBuilder<BarnData, BarnData, QAfterSortBy> sortByHumiditySensorCount() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'humiditySensorCount', Sort.asc);
@@ -4557,6 +5010,18 @@ extension BarnDataQuerySortBy on QueryBuilder<BarnData, BarnData, QSortBy> {
     });
   }
 
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> sortByRoofMaterial() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'roofMaterial', Sort.asc);
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> sortByRoofMaterialDesc() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'roofMaterial', Sort.desc);
+    });
+  }
+
   QueryBuilder<BarnData, BarnData, QAfterSortBy> sortByTempSensorCount() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'tempSensorCount', Sort.asc);
@@ -4594,6 +5059,18 @@ extension BarnDataQuerySortBy on QueryBuilder<BarnData, BarnData, QSortBy> {
     });
   }
 
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> sortByWallMaterial() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'wallMaterial', Sort.asc);
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> sortByWallMaterialDesc() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'wallMaterial', Sort.desc);
+    });
+  }
+
   QueryBuilder<BarnData, BarnData, QAfterSortBy> sortByWindowCount() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'windowCount', Sort.asc);
@@ -4628,6 +5105,18 @@ extension BarnDataQuerySortBy on QueryBuilder<BarnData, BarnData, QSortBy> {
   QueryBuilder<BarnData, BarnData, QAfterSortBy> sortByWindowHeightDesc() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'windowHeight', Sort.desc);
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> sortByWindowSillHeight() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'windowSillHeight', Sort.asc);
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> sortByWindowSillHeightDesc() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'windowSillHeight', Sort.desc);
     });
   }
 
@@ -4926,6 +5415,18 @@ extension BarnDataQuerySortThenBy
     });
   }
 
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> thenByFanPlacement() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'fanPlacement', Sort.asc);
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> thenByFanPlacementDesc() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'fanPlacement', Sort.desc);
+    });
+  }
+
   QueryBuilder<BarnData, BarnData, QAfterSortBy> thenByFarmingType() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'farmingType', Sort.asc);
@@ -5072,6 +5573,18 @@ extension BarnDataQuerySortThenBy
     });
   }
 
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> thenByHeaterType() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'heaterType', Sort.asc);
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> thenByHeaterTypeDesc() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'heaterType', Sort.desc);
+    });
+  }
+
   QueryBuilder<BarnData, BarnData, QAfterSortBy> thenByHumiditySensorCount() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'humiditySensorCount', Sort.asc);
@@ -5174,6 +5687,18 @@ extension BarnDataQuerySortThenBy
     });
   }
 
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> thenByRoofMaterial() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'roofMaterial', Sort.asc);
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> thenByRoofMaterialDesc() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'roofMaterial', Sort.desc);
+    });
+  }
+
   QueryBuilder<BarnData, BarnData, QAfterSortBy> thenByTempSensorCount() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'tempSensorCount', Sort.asc);
@@ -5211,6 +5736,18 @@ extension BarnDataQuerySortThenBy
     });
   }
 
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> thenByWallMaterial() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'wallMaterial', Sort.asc);
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> thenByWallMaterialDesc() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'wallMaterial', Sort.desc);
+    });
+  }
+
   QueryBuilder<BarnData, BarnData, QAfterSortBy> thenByWindowCount() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'windowCount', Sort.asc);
@@ -5245,6 +5782,18 @@ extension BarnDataQuerySortThenBy
   QueryBuilder<BarnData, BarnData, QAfterSortBy> thenByWindowHeightDesc() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'windowHeight', Sort.desc);
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> thenByWindowSillHeight() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'windowSillHeight', Sort.asc);
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QAfterSortBy> thenByWindowSillHeightDesc() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addSortBy(r'windowSillHeight', Sort.desc);
     });
   }
 
@@ -5406,6 +5955,12 @@ extension BarnDataQueryWhereDistinct
     });
   }
 
+  QueryBuilder<BarnData, BarnData, QDistinct> distinctByFanPlacement() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addDistinctBy(r'fanPlacement');
+    });
+  }
+
   QueryBuilder<BarnData, BarnData, QDistinct> distinctByFarmingType() {
     return QueryBuilder.apply(this, (query) {
       return query.addDistinctBy(r'farmingType');
@@ -5481,6 +6036,12 @@ extension BarnDataQueryWhereDistinct
     });
   }
 
+  QueryBuilder<BarnData, BarnData, QDistinct> distinctByHeaterType() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addDistinctBy(r'heaterType');
+    });
+  }
+
   QueryBuilder<BarnData, BarnData, QDistinct> distinctByHumiditySensorCount() {
     return QueryBuilder.apply(this, (query) {
       return query.addDistinctBy(r'humiditySensorCount');
@@ -5529,6 +6090,12 @@ extension BarnDataQueryWhereDistinct
     });
   }
 
+  QueryBuilder<BarnData, BarnData, QDistinct> distinctByRoofMaterial() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addDistinctBy(r'roofMaterial');
+    });
+  }
+
   QueryBuilder<BarnData, BarnData, QDistinct> distinctByTempSensorCount() {
     return QueryBuilder.apply(this, (query) {
       return query.addDistinctBy(r'tempSensorCount');
@@ -5549,6 +6116,12 @@ extension BarnDataQueryWhereDistinct
     });
   }
 
+  QueryBuilder<BarnData, BarnData, QDistinct> distinctByWallMaterial() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addDistinctBy(r'wallMaterial');
+    });
+  }
+
   QueryBuilder<BarnData, BarnData, QDistinct> distinctByWindowCount() {
     return QueryBuilder.apply(this, (query) {
       return query.addDistinctBy(r'windowCount');
@@ -5564,6 +6137,12 @@ extension BarnDataQueryWhereDistinct
   QueryBuilder<BarnData, BarnData, QDistinct> distinctByWindowHeight() {
     return QueryBuilder.apply(this, (query) {
       return query.addDistinctBy(r'windowHeight');
+    });
+  }
+
+  QueryBuilder<BarnData, BarnData, QDistinct> distinctByWindowSillHeight() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addDistinctBy(r'windowSillHeight');
     });
   }
 
@@ -5723,6 +6302,13 @@ extension BarnDataQueryProperty
     });
   }
 
+  QueryBuilder<BarnData, FanPlacement, QQueryOperations>
+      fanPlacementProperty() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addPropertyName(r'fanPlacement');
+    });
+  }
+
   QueryBuilder<BarnData, FarmingType, QQueryOperations> farmingTypeProperty() {
     return QueryBuilder.apply(this, (query) {
       return query.addPropertyName(r'farmingType');
@@ -5796,6 +6382,12 @@ extension BarnDataQueryProperty
     });
   }
 
+  QueryBuilder<BarnData, HeaterType, QQueryOperations> heaterTypeProperty() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addPropertyName(r'heaterType');
+    });
+  }
+
   QueryBuilder<BarnData, int, QQueryOperations> humiditySensorCountProperty() {
     return QueryBuilder.apply(this, (query) {
       return query.addPropertyName(r'humiditySensorCount');
@@ -5841,6 +6433,13 @@ extension BarnDataQueryProperty
     });
   }
 
+  QueryBuilder<BarnData, RoofMaterial, QQueryOperations>
+      roofMaterialProperty() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addPropertyName(r'roofMaterial');
+    });
+  }
+
   QueryBuilder<BarnData, int, QQueryOperations> tempSensorCountProperty() {
     return QueryBuilder.apply(this, (query) {
       return query.addPropertyName(r'tempSensorCount');
@@ -5860,6 +6459,13 @@ extension BarnDataQueryProperty
     });
   }
 
+  QueryBuilder<BarnData, WallMaterial, QQueryOperations>
+      wallMaterialProperty() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addPropertyName(r'wallMaterial');
+    });
+  }
+
   QueryBuilder<BarnData, int, QQueryOperations> windowCountProperty() {
     return QueryBuilder.apply(this, (query) {
       return query.addPropertyName(r'windowCount');
@@ -5876,6 +6482,12 @@ extension BarnDataQueryProperty
   QueryBuilder<BarnData, double, QQueryOperations> windowHeightProperty() {
     return QueryBuilder.apply(this, (query) {
       return query.addPropertyName(r'windowHeight');
+    });
+  }
+
+  QueryBuilder<BarnData, double?, QQueryOperations> windowSillHeightProperty() {
+    return QueryBuilder.apply(this, (query) {
+      return query.addPropertyName(r'windowSillHeight');
     });
   }
 

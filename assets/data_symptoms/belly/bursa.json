@@ -2,7 +2,13 @@
   "id": "bursa",
   "label": "غدة فابريشيوس",
   "description": "غدة فابريشيوس عضو مناعي مهم في الطيور الصغيرة، وتغير حجمها أو نزفها أو ضمورها من أهم علامات أمراض كبت المناعة.",
-  "normal_images": [],
+  "normal_images": [
+    {
+      "id": "bursa",
+      "label": "غدة فابريشيوس",
+      "path": "assets/images/belly/bursa/normal_bursa.jpg"
+    }
+  ],
   "diseases": [
     {
       "id": "gumboro_bursa",
@@ -25,7 +31,32 @@
         "contagious": true,
         "incubation_period": "2 - 3 أيام غالبا"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/1.jpg",
+          "label": "مرض جمبورو في غدة فابريشيوس - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/2.jpg",
+          "label": "مرض جمبورو في غدة فابريشيوس - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/3.jpg",
+          "label": "مرض جمبورو في غدة فابريشيوس - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/4.jpg",
+          "label": "مرض جمبورو في غدة فابريشيوس - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/5.jpg",
+          "label": "مرض جمبورو في غدة فابريشيوس - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/gumboro/6.jpg",
+          "label": "مرض جمبورو في غدة فابريشيوس - صورة 6"
+        }
+      ]
     },
     {
       "id": "chicken_anemia_bursa",
@@ -48,7 +79,32 @@
         "contagious": true,
         "incubation_period": "عدة أيام إلى أسبوعين"
       },
-      "images": []
+      "images": [
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/1.jpg",
+          "label": "أنيميا الدجاج وكبت المناعة - صورة 1"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/2.jpg",
+          "label": "أنيميا الدجاج وكبت المناعة - صورة 2"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/3.jpg",
+          "label": "أنيميا الدجاج وكبت المناعة - صورة 3"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/4.jpg",
+          "label": "أنيميا الدجاج وكبت المناعة - صورة 4"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/5.jpg",
+          "label": "أنيميا الدجاج وكبت المناعة - صورة 5"
+        },
+        {
+          "path": "assets/data_diseases/immune/images/chicken_anemia/6.jpg",
+          "label": "أنيميا الدجاج وكبت المناعة - صورة 6"
+        }
+      ]
     }
   ]
 }
